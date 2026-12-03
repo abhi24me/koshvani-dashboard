@@ -5,20 +5,20 @@
   "scheme_code": "2401001090300",
   "district": "G.B.NAGAR",
   "fin_year": "2026-2027",
-  "generated_at": "2026-11-29T20:29:38+00:00",
+  "generated_at": "2026-12-03T21:36:30+00:00",
   "status": "ok",
   "message": null,
-  "prev_month": "October",
-  "current_month": "November",
+  "prev_month": "November",
+  "current_month": "December",
   "column_headers": [
     "Treasury",
     "Standard Object",
     "Plan / Non-Plan",
     "Voted / Charged",
     "Progressive Allotment",
-    "Actual Progressive Expenditure upto month (October)",
-    "Provisional Current Month Expenditure(November)",
-    "Total Expenditure Upto Month (November)",
+    "Actual Progressive Expenditure upto month (November)",
+    "Provisional Current Month Expenditure(December)",
+    "Total Expenditure Upto Month (December)",
     "% A/E"
   ],
   "column_widths": [
@@ -40,10 +40,10 @@
         "N",
         "V",
         "19000000.00",
-        "14324816.00",
-        "406432.00",
-        "14731248.00",
-        "77.53"
+        "16312549.00",
+        "0.00",
+        "16312549.00",
+        "85.86"
       ]
     },
     {
@@ -53,10 +53,10 @@
         "N",
         "V",
         "11500000.00",
-        "8668381.00",
-        "123660.00",
-        "8792041.00",
-        "76.45"
+        "9731202.00",
+        "0.00",
+        "9731202.00",
+        "84.62"
       ]
     },
     {
@@ -92,10 +92,10 @@
         "N",
         "V",
         "75000.00",
-        "50400.00",
+        "56000.00",
         "0.00",
-        "50400.00",
-        "67.20"
+        "56000.00",
+        "74.67"
       ]
     },
     {
@@ -196,10 +196,10 @@
         "N",
         "V",
         "900000.00",
-        "656396.00",
-        "8060.00",
-        "664456.00",
-        "73.83"
+        "746677.00",
+        "0.00",
+        "746677.00",
+        "82.96"
       ]
     },
     {
@@ -231,9 +231,9 @@
   ],
   "totals": {
     "progressive_allotment": 31586372.0,
-    "expenditure_upto_prev_month": 23756593.0,
-    "current_month_expenditure": 538152.0,
-    "total_expenditure_upto_month": 24294745.0,
-    "pct_expenditure_of_allotment": 76.92
+    "expenditure_upto_prev_month": 26903028.0,
+    "current_month_expenditure": 0.0,
+    "total_expenditure_upto_month": 26903028.0,
+    "pct_expenditure_of_allotment": 85.17
   }
 }

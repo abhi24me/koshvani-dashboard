@@ -5,20 +5,20 @@
   "scheme_code": "2401001070300",
   "district": "G.B.NAGAR",
   "fin_year": "2026-2027",
-  "generated_at": "2026-11-29T20:29:07+00:00",
+  "generated_at": "2026-12-03T21:35:34+00:00",
   "status": "ok",
   "message": null,
-  "prev_month": "October",
-  "current_month": "November",
+  "prev_month": "November",
+  "current_month": "December",
   "column_headers": [
     "Treasury",
     "Standard Object",
     "Plan / Non-Plan",
     "Voted / Charged",
     "Progressive Allotment",
-    "Actual Progressive Expenditure upto month (October)",
-    "Provisional Current Month Expenditure(November)",
-    "Total Expenditure Upto Month (November)",
+    "Actual Progressive Expenditure upto month (November)",
+    "Provisional Current Month Expenditure(December)",
+    "Total Expenditure Upto Month (December)",
     "% A/E"
   ],
   "column_widths": [
@@ -40,10 +40,10 @@
         "N",
         "V",
         "6198540.00",
-        "3354200.00",
-        "69080.00",
-        "3423280.00",
-        "55.23"
+        "3886096.00",
+        "0.00",
+        "3886096.00",
+        "62.69"
       ]
     },
     {
@@ -53,10 +53,10 @@
         "N",
         "V",
         "4264080.00",
-        "2029032.00",
+        "2364833.00",
         "0.00",
-        "2029032.00",
-        "47.58"
+        "2364833.00",
+        "55.46"
       ]
     },
     {
@@ -222,10 +222,10 @@
         "N",
         "V",
         "263000.00",
-        "176070.00",
+        "200590.00",
         "0.00",
-        "176070.00",
-        "66.95"
+        "200590.00",
+        "76.27"
       ]
     },
     {
@@ -257,9 +257,9 @@
   ],
   "totals": {
     "progressive_allotment": 10764820.0,
-    "expenditure_upto_prev_month": 5579335.0,
-    "current_month_expenditure": 69080.0,
-    "total_expenditure_upto_month": 5648415.0,
-    "pct_expenditure_of_allotment": 52.47
+    "expenditure_upto_prev_month": 6471552.0,
+    "current_month_expenditure": 0.0,
+    "total_expenditure_upto_month": 6471552.0,
+    "pct_expenditure_of_allotment": 60.12
   }
 }

@@ -5,20 +5,20 @@
   "scheme_code": "2401000010500",
   "district": "G.B.NAGAR",
   "fin_year": "2026-2027",
-  "generated_at": "2026-11-29T20:27:45+00:00",
+  "generated_at": "2026-12-03T21:33:30+00:00",
   "status": "ok",
   "message": null,
-  "prev_month": "October",
-  "current_month": "November",
+  "prev_month": "November",
+  "current_month": "December",
   "column_headers": [
     "Treasury",
     "Standard Object",
     "Plan / Non-Plan",
     "Voted / Charged",
     "Progressive Allotment",
-    "Actual Progressive Expenditure upto month (October)",
-    "Provisional Current Month Expenditure(November)",
-    "Total Expenditure Upto Month (November)",
+    "Actual Progressive Expenditure upto month (November)",
+    "Provisional Current Month Expenditure(December)",
+    "Total Expenditure Upto Month (December)",
     "% A/E"
   ],
   "column_widths": [
@@ -40,10 +40,10 @@
         "N",
         "V",
         "5593000.00",
-        "3215351.00",
-        "62172.00",
-        "3277523.00",
-        "58.60"
+        "3327923.00",
+        "0.00",
+        "3327923.00",
+        "59.50"
       ]
     },
     {
@@ -53,10 +53,10 @@
         "N",
         "V",
         "3635000.00",
-        "1949868.00",
+        "2034144.00",
         "0.00",
-        "1949868.00",
-        "53.64"
+        "2034144.00",
+        "55.96"
       ]
     },
     {
@@ -222,10 +222,10 @@
         "N",
         "V",
         "233000.00",
-        "152756.00",
+        "155156.00",
         "0.00",
-        "152756.00",
-        "65.56"
+        "155156.00",
+        "66.59"
       ]
     },
     {
@@ -257,9 +257,9 @@
   ],
   "totals": {
     "progressive_allotment": 9893000.0,
-    "expenditure_upto_prev_month": 5652948.0,
-    "current_month_expenditure": 62172.0,
-    "total_expenditure_upto_month": 5715120.0,
-    "pct_expenditure_of_allotment": 57.77
+    "expenditure_upto_prev_month": 5852196.0,
+    "current_month_expenditure": 0.0,
+    "total_expenditure_upto_month": 5852196.0,
+    "pct_expenditure_of_allotment": 59.15
   }
 }

@@ -5,20 +5,20 @@
   "scheme_code": "2401001090104",
   "district": "G.B.NAGAR",
   "fin_year": "2026-2027",
-  "generated_at": "2026-11-29T20:28:36+00:00",
+  "generated_at": "2026-12-03T21:34:44+00:00",
   "status": "ok",
   "message": null,
-  "prev_month": "October",
-  "current_month": "November",
+  "prev_month": "November",
+  "current_month": "December",
   "column_headers": [
     "Treasury",
     "Standard Object",
     "Plan / Non-Plan",
     "Voted / Charged",
     "Progressive Allotment",
-    "Actual Progressive Expenditure upto month (October)",
-    "Provisional Current Month Expenditure(November)",
-    "Total Expenditure Upto Month (November)",
+    "Actual Progressive Expenditure upto month (November)",
+    "Provisional Current Month Expenditure(December)",
+    "Total Expenditure Upto Month (December)",
     "% A/E"
   ],
   "column_widths": [
@@ -40,8 +40,8 @@
         "N",
         "V",
         "6000000.00",
-        "968380.00",
-        "465000.00",
+        "1433380.00",
+        "0.00",
         "1433380.00",
         "23.89"
       ]
@@ -62,8 +62,8 @@
   ],
   "totals": {
     "progressive_allotment": 6025000.0,
-    "expenditure_upto_prev_month": 968380.0,
-    "current_month_expenditure": 465000.0,
+    "expenditure_upto_prev_month": 1433380.0,
+    "current_month_expenditure": 0.0,
     "total_expenditure_upto_month": 1433380.0,
     "pct_expenditure_of_allotment": 23.79
   }

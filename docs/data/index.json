@@ -7,12 +7,12 @@
       "scheme_code": "2401000010500",
       "district": "G.B.NAGAR",
       "status": "ok",
-      "generated_at": "2026-11-29T20:27:45+00:00",
+      "generated_at": "2026-12-03T21:33:30+00:00",
       "fin_year": "2026-2027",
       "progressive_allotment": 9893000.0,
-      "total_expenditure": 5715120.0,
-      "pct_expenditure_of_allotment": 57.77,
-      "crawl_status": -1
+      "total_expenditure": 5852196.0,
+      "pct_expenditure_of_allotment": 59.15,
+      "crawl_status": 1
     },
     {
       "id": "agri-011-2401001020103",
@@ -21,12 +21,12 @@
       "scheme_code": "2401001020103",
       "district": "G.B.NAGAR",
       "status": "ok",
-      "generated_at": "2026-11-29T20:27:28+00:00",
+      "generated_at": "2026-12-03T21:33:38+00:00",
       "fin_year": "2026-2027",
       "progressive_allotment": 623900.0,
       "total_expenditure": 410480.0,
       "pct_expenditure_of_allotment": 65.79,
-      "crawl_status": -1
+      "crawl_status": 1
     },
     {
       "id": "agri-011-2401001020129",
@@ -35,12 +35,12 @@
       "scheme_code": "2401001020129",
       "district": "G.B.NAGAR",
       "status": "ok",
-      "generated_at": "2026-11-29T20:27:52+00:00",
+      "generated_at": "2026-12-03T21:33:22+00:00",
       "fin_year": "2026-2027",
       "progressive_allotment": 249225.0,
       "total_expenditure": 12750.0,
       "pct_expenditure_of_allotment": 5.12,
-      "crawl_status": -1
+      "crawl_status": 1
     },
     {
       "id": "agri-011-2401001030300",
@@ -49,12 +49,12 @@
       "scheme_code": "2401001030300",
       "district": "G.B.NAGAR",
       "status": "ok",
-      "generated_at": "2026-11-29T20:28:00+00:00",
+      "generated_at": "2026-12-03T21:33:35+00:00",
       "fin_year": "2026-2027",
       "progressive_allotment": 3870000.0,
-      "total_expenditure": 3618972.0,
-      "pct_expenditure_of_allotment": 93.51,
-      "crawl_status": -1
+      "total_expenditure": 3623412.0,
+      "pct_expenditure_of_allotment": 93.63,
+      "crawl_status": 1
     },
     {
       "id": "agri-011-2401001030500",
@@ -63,12 +63,12 @@
       "scheme_code": "2401001030500",
       "district": "G.B.NAGAR",
       "status": "ok",
-      "generated_at": "2026-11-29T20:28:03+00:00",
+      "generated_at": "2026-12-03T21:34:15+00:00",
       "fin_year": "2026-2027",
       "progressive_allotment": 226951.0,
       "total_expenditure": 30000.0,
       "pct_expenditure_of_allotment": 13.22,
-      "crawl_status": -1
+      "crawl_status": 1
     },
     {
       "id": "agri-011-2401001030600",
@@ -77,12 +77,12 @@
       "scheme_code": "2401001030600",
       "district": "G.B.NAGAR",
       "status": "ok",
-      "generated_at": "2026-11-29T20:28:11+00:00",
+      "generated_at": "2026-12-03T21:34:14+00:00",
       "fin_year": "2026-2027",
-      "progressive_allotment": 560000.0,
+      "progressive_allotment": 650000.0,
       "total_expenditure": 560000.0,
-      "pct_expenditure_of_allotment": 100.0,
-      "crawl_status": -1
+      "pct_expenditure_of_allotment": 86.15,
+      "crawl_status": 1
     },
     {
       "id": "agri-011-2401001070300",
@@ -91,12 +91,12 @@
       "scheme_code": "2401001070300",
       "district": "G.B.NAGAR",
       "status": "ok",
-      "generated_at": "2026-11-29T20:29:07+00:00",
+      "generated_at": "2026-12-03T21:35:34+00:00",
       "fin_year": "2026-2027",
       "progressive_allotment": 10764820.0,
-      "total_expenditure": 5648415.0,
-      "pct_expenditure_of_allotment": 52.47,
-      "crawl_status": -1
+      "total_expenditure": 6471552.0,
+      "pct_expenditure_of_allotment": 60.12,
+      "crawl_status": 1
     },
     {
       "id": "agri-011-2401001070400",
@@ -105,12 +105,12 @@
       "scheme_code": "2401001070400",
       "district": "G.B.NAGAR",
       "status": "ok",
-      "generated_at": "2026-11-29T20:28:34+00:00",
+      "generated_at": "2026-12-03T21:34:45+00:00",
       "fin_year": "2026-2027",
       "progressive_allotment": 1083000.0,
       "total_expenditure": 492344.0,
       "pct_expenditure_of_allotment": 45.46,
-      "crawl_status": -1
+      "crawl_status": 1
     },
     {
       "id": "agri-011-2401001090103",
@@ -119,12 +119,12 @@
       "scheme_code": "2401001090103",
       "district": "G.B.NAGAR",
       "status": "ok",
-      "generated_at": "2026-11-29T20:28:26+00:00",
+      "generated_at": "2026-12-03T21:34:38+00:00",
       "fin_year": "2026-2027",
       "progressive_allotment": 4261883.0,
-      "total_expenditure": 2551257.0,
-      "pct_expenditure_of_allotment": 59.86,
-      "crawl_status": -1
+      "total_expenditure": 2701068.0,
+      "pct_expenditure_of_allotment": 63.38,
+      "crawl_status": 1
     },
     {
       "id": "agri-011-2401001090104",
@@ -133,12 +133,12 @@
       "scheme_code": "2401001090104",
       "district": "G.B.NAGAR",
       "status": "ok",
-      "generated_at": "2026-11-29T20:28:36+00:00",
+      "generated_at": "2026-12-03T21:34:44+00:00",
       "fin_year": "2026-2027",
       "progressive_allotment": 6025000.0,
       "total_expenditure": 1433380.0,
       "pct_expenditure_of_allotment": 23.79,
-      "crawl_status": -1
+      "crawl_status": 1
     },
     {
       "id": "agri-011-2401001090105",
@@ -147,12 +147,12 @@
       "scheme_code": "2401001090105",
       "district": "G.B.NAGAR",
       "status": "ok",
-      "generated_at": "2026-11-29T20:29:07+00:00",
+      "generated_at": "2026-12-03T21:35:20+00:00",
       "fin_year": "2026-2027",
       "progressive_allotment": 874400.0,
       "total_expenditure": 597626.0,
       "pct_expenditure_of_allotment": 68.35,
-      "crawl_status": -1
+      "crawl_status": 1
     },
     {
       "id": "agri-011-2401001090300",
@@ -161,12 +161,12 @@
       "scheme_code": "2401001090300",
       "district": "G.B.NAGAR",
       "status": "ok",
-      "generated_at": "2026-11-29T20:29:38+00:00",
+      "generated_at": "2026-12-03T21:36:30+00:00",
       "fin_year": "2026-2027",
       "progressive_allotment": 31586372.0,
-      "total_expenditure": 24294745.0,
-      "pct_expenditure_of_allotment": 76.92,
-      "crawl_status": -1
+      "total_expenditure": 26903028.0,
+      "pct_expenditure_of_allotment": 85.17,
+      "crawl_status": 1
     },
     {
       "id": "agri-011-2401001090700",
@@ -175,12 +175,12 @@
       "scheme_code": "2401001090700",
       "district": "G.B.NAGAR",
       "status": "ok",
-      "generated_at": "2026-11-29T20:29:19+00:00",
+      "generated_at": "2026-12-03T21:35:43+00:00",
       "fin_year": "2026-2027",
       "progressive_allotment": 655000.0,
       "total_expenditure": 644000.0,
       "pct_expenditure_of_allotment": 98.32,
-      "crawl_status": -1
+      "crawl_status": 1
     },
     {
       "id": "agri-011-2401001090900",
@@ -189,12 +189,12 @@
       "scheme_code": "2401001090900",
       "district": "G.B.NAGAR",
       "status": "ok",
-      "generated_at": "2026-11-29T20:29:29+00:00",
+      "generated_at": "2026-12-03T21:36:20+00:00",
       "fin_year": "2026-2027",
       "progressive_allotment": 235200.0,
       "total_expenditure": 14151.0,
       "pct_expenditure_of_allotment": 6.02,
-      "crawl_status": -1
+      "crawl_status": 1
     },
     {
       "id": "agri-011-2401001130104",
@@ -203,12 +203,12 @@
       "scheme_code": "2401001130104",
       "district": "G.B.NAGAR",
       "status": "ok",
-      "generated_at": "2026-11-29T20:29:37+00:00",
+      "generated_at": "2026-12-03T21:36:30+00:00",
       "fin_year": "2026-2027",
       "progressive_allotment": 10365900.0,
       "total_expenditure": 6134964.0,
       "pct_expenditure_of_allotment": 59.18,
-      "crawl_status": -1
+      "crawl_status": 1
     },
     {
       "id": "agri-011-2401001140101",
@@ -217,12 +217,12 @@
       "scheme_code": "2401001140101",
       "district": "G.B.NAGAR",
       "status": "ok",
-      "generated_at": "2026-11-29T20:29:44+00:00",
+      "generated_at": "2026-12-03T21:36:34+00:00",
       "fin_year": "2026-2027",
       "progressive_allotment": 241250.0,
       "total_expenditure": 200000.0,
       "pct_expenditure_of_allotment": 82.9,
-      "crawl_status": -1
+      "crawl_status": 1
     },
     {
       "id": "agri-011-2401001140300",
@@ -231,12 +231,12 @@
       "scheme_code": "2401001140300",
       "district": "G.B.NAGAR",
       "status": "ok",
-      "generated_at": "2026-11-29T20:30:21+00:00",
+      "generated_at": "2026-12-03T21:36:55+00:00",
       "fin_year": "2026-2027",
       "progressive_allotment": 26000.0,
       "total_expenditure": 26000.0,
       "pct_expenditure_of_allotment": 100.0,
-      "crawl_status": -1
+      "crawl_status": 1
     },
     {
       "id": "agri-011-2401008000203",
@@ -245,12 +245,12 @@
       "scheme_code": "2401008000203",
       "district": "G.B.NAGAR",
       "status": "ok",
-      "generated_at": "2026-11-29T20:30:16+00:00",
+      "generated_at": "2026-12-03T21:37:11+00:00",
       "fin_year": "2026-2027",
       "progressive_allotment": 2604174.0,
       "total_expenditure": 1790448.0,
       "pct_expenditure_of_allotment": 68.75,
-      "crawl_status": -1
+      "crawl_status": 1
     },
     {
       "id": "agri-011-2401008000400",
@@ -259,12 +259,12 @@
       "scheme_code": "2401008000400",
       "district": "G.B.NAGAR",
       "status": "ok",
-      "generated_at": "2026-11-29T20:30:26+00:00",
+      "generated_at": "2026-12-03T21:37:15+00:00",
       "fin_year": "2026-2027",
       "progressive_allotment": 645000.0,
       "total_expenditure": 338823.0,
       "pct_expenditure_of_allotment": 52.53,
-      "crawl_status": -1
+      "crawl_status": 1
     },
     {
       "id": "agri-011-2402001020109",
@@ -273,12 +273,12 @@
       "scheme_code": "2402001020109",
       "district": "G.B.NAGAR",
       "status": "ok",
-      "generated_at": "2026-11-29T20:30:26+00:00",
+      "generated_at": "2026-12-03T21:37:17+00:00",
       "fin_year": "2026-2027",
       "progressive_allotment": 53700.0,
       "total_expenditure": 53400.0,
       "pct_expenditure_of_allotment": 99.44,
-      "crawl_status": -1
+      "crawl_status": 1
     },
     {
       "id": "agri-011-2402001020111",
@@ -287,12 +287,12 @@
       "scheme_code": "2402001020111",
       "district": "G.B.NAGAR",
       "status": "ok",
-      "generated_at": "2026-11-29T20:30:48+00:00",
+      "generated_at": "2026-12-03T21:37:27+00:00",
       "fin_year": "2026-2027",
       "progressive_allotment": 3984943.0,
       "total_expenditure": 1482000.0,
       "pct_expenditure_of_allotment": 37.19,
-      "crawl_status": -1
+      "crawl_status": 1
     },
     {
       "id": "agri-011-4401001030300",
@@ -301,12 +301,12 @@
       "scheme_code": "4401001030300",
       "district": "G.B.NAGAR",
       "status": "ok",
-      "generated_at": "2026-11-29T20:31:01+00:00",
+      "generated_at": "2026-12-03T21:37:30+00:00",
       "fin_year": "2026-2027",
       "progressive_allotment": 200000.0,
       "total_expenditure": 199950.0,
       "pct_expenditure_of_allotment": 99.98,
-      "crawl_status": -1
+      "crawl_status": 1
     },
     {
       "id": "agri-011-4401001030401",
@@ -315,12 +315,12 @@
       "scheme_code": "4401001030401",
       "district": "G.B.NAGAR",
       "status": "ok",
-      "generated_at": "2026-11-29T20:30:53+00:00",
+      "generated_at": "2026-12-03T21:37:33+00:00",
       "fin_year": "2026-2027",
       "progressive_allotment": 7173000.0,
       "total_expenditure": 2266478.0,
       "pct_expenditure_of_allotment": 31.6,
-      "crawl_status": -1
+      "crawl_status": 1
     },
     {
       "id": "agri-011-4401001030403",
@@ -329,19 +329,19 @@
       "scheme_code": "4401001030403",
       "district": "G.B.NAGAR",
       "status": "ok",
-      "generated_at": "2026-11-29T20:31:02+00:00",
+      "generated_at": "2026-12-03T21:37:38+00:00",
       "fin_year": "2026-2027",
       "progressive_allotment": 52000.0,
       "total_expenditure": 21665.0,
       "pct_expenditure_of_allotment": 41.66,
-      "crawl_status": -1
+      "crawl_status": 1
     }
   ],
-  "generated_at": "2026-12-02T15:19:43+00:00",
-  "execution_id": "20261202-195402-29611d",
-  "overall_status": "WARNING",
+  "generated_at": "2026-12-03T21:37:38+00:00",
+  "execution_id": "20261204-013534-244591",
+  "overall_status": "SUCCESS",
   "expected_scheme_count": 24,
-  "successful_scheme_count": 0,
-  "failed_scheme_count": 24,
+  "successful_scheme_count": 24,
+  "failed_scheme_count": 0,
   "unprocessed_scheme_count": 0
 }
