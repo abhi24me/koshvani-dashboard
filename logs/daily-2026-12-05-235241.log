@@ -1,0 +1,532 @@
+
+2026-12-05 23:52:41 INFO  [run_daily] ========================================
+2026-12-05 23:52:41 INFO  [run_daily] KOSHVANI JOB STARTED
+2026-12-05 23:52:42 INFO  [run_daily] execution_id=20261205-235241-201287 log=logs/daily-2026-12-05-235241.log
+2026-12-05 23:52:42 INFO  [run_daily] host: Linux 5.15.178-android13-8-g8805f47e70a8-ab36 | Python 3.14.6 | git version 2.55.0
+2026-12-05 23:52:42 INFO  [run_daily] wake lock: held (the phone cannot suspend this run)
+2026-12-05 23:52:43 INFO  [run_daily] repo: branch=main HEAD=cb85adf dir=/data/data/com.termux/files/home/koshvani-dashboard
+2026-12-05 23:52:43 INFO  [run_daily] ========================================
+
+2026-12-05 23:52:43 INFO  [run_daily] [1/6] Checking Git status...
+?? logs/daily-2026-12-05-235241.log
+
+2026-12-05 23:52:43 INFO  [run_daily] [2/6] Pulling latest code from GitHub...
+2026-12-05 23:52:43 INFO  [run_daily] GIT pull --rebase: START
+From https://github.com/abhi24me/koshvani-dashboard
+ * branch            main       -> FETCH_HEAD
+Already up to date.
+2026-12-05 23:52:44 INFO  [run_daily] GIT pull --rebase: END exit_code=0 elapsed=1s
+2026-12-05 23:52:44 INFO  [run_daily] Git pull successful.
+
+2026-12-05 23:52:44 INFO  [run_daily] [3/6] Starting Koshvani scraper...
+2026-12-05 23:52:46.681 INFO  [MainThread] ==================================================
+2026-12-05 23:52:46.687 INFO  [MainThread] KOSHVANI CRAWLER START
+2026-12-05 23:52:46.688 INFO  [MainThread] Execution ID: 20261205-235241-201287
+2026-12-05 23:52:46.688 INFO  [MainThread] Python 3.14.6 | requests 2.34.2 | time zone offset +0530
+2026-12-05 23:52:46.692 INFO  [MainThread] Config: schemes=24 workers=4 max_attempts=3 retry_delays=5-15s/15-30s request_timeout=45s stagger=4+0-2s bounce_hold=60-120s cooldown_rounds=2x300s
+2026-12-05 23:52:46.697 INFO  [MainThread] STATUS RESET execution_id=20261205-235241-201287 schemes=24 all set to status=0 [crawler_status.json 2366 bytes, 4 ms]
+2026-12-05 23:52:46.735 INFO  [MainThread] FILE WRITE index.json 14363 bytes 5 ms | overall=RUNNING successful=0 failed=0 unprocessed=24
+2026-12-05 23:52:46.738 INFO  [worker_0] [01/24 2401000010500] SCHEME START कृषि विभाग — जिला संगठन (Grant 011) (worker=worker_0)
+2026-12-05 23:52:46.740 INFO  [worker_0] [01/24 2401000010500] Attempt 1/3 START
+2026-12-05 23:52:46.745 INFO  [worker_1] [02/24 2401001020103] SCHEME START फूड एण्ड न्यूट्रिशन सिक्यूरिटी (कृषि उन्नति योजना) (के.60/रा.40-के.+ रा.) (Grant 011) (worker=worker_1)
+2026-12-05 23:52:46.749 INFO  [worker_1] [02/24 2401001020103] Start stagger: waiting 4.8s so workers do not hit the portal together
+2026-12-05 23:52:46.750 INFO  [worker_2] [03/24 2401001020129] SCHEME START मिशन फार आत्मनिर्भरता इन पल्सेस (के.60/रा.40-के.+रा.) (Grant 011) (worker=worker_2)
+2026-12-05 23:52:46.753 INFO  [worker_3] [04/24 2401001030300] SCHEME START प्रयोगात्मक प्रक्षेत्र प्रदर्शन और बीज बर्द्धन प्रक्षेत्र (Grant 011) (worker=worker_3)
+2026-12-05 23:52:46.756 INFO  [worker_2] [03/24 2401001020129] Start stagger: waiting 10.5s so workers do not hit the portal together
+2026-12-05 23:52:46.759 INFO  [worker_3] [04/24 2401001030300] Start stagger: waiting 14.8s so workers do not hit the portal together
+2026-12-05 23:52:46.792 INFO  [worker_0] [01/24 2401000010500] HTTP GET main page (KoshvaniStatic.aspx) START
+2026-12-05 23:52:49.167 INFO  [worker_0] [01/24 2401000010500] HTTP GET main page (KoshvaniStatic.aspx) END status=200 bytes=32533 elapsed=2.37s
+2026-12-05 23:52:49.327 INFO  [worker_0] [01/24 2401000010500] HTTP GET grant list (ExpGrant.aspx) START
+2026-12-05 23:52:49.724 INFO  [worker_0] [01/24 2401000010500] HTTP GET grant list (ExpGrant.aspx) END status=200 bytes=112813 elapsed=0.40s
+2026-12-05 23:52:49.969 INFO  [worker_0] [01/24 2401000010500] HTTP GET scheme list (Extra_plnDept.aspx) START
+2026-12-05 23:52:51.539 INFO  [worker_1] [02/24 2401001020103] Attempt 1/3 START
+2026-12-05 23:52:51.570 INFO  [worker_1] [02/24 2401001020103] HTTP GET main page (KoshvaniStatic.aspx) START
+2026-12-05 23:52:52.596 INFO  [worker_1] [02/24 2401001020103] HTTP GET main page (KoshvaniStatic.aspx) END status=200 bytes=32533 elapsed=1.03s
+2026-12-05 23:52:52.647 INFO  [worker_1] [02/24 2401001020103] HTTP GET grant list (ExpGrant.aspx) START
+2026-12-05 23:52:55.099 INFO  [worker_1] [02/24 2401001020103] HTTP GET grant list (ExpGrant.aspx) END status=200 bytes=112813 elapsed=2.45s
+2026-12-05 23:52:55.336 INFO  [worker_1] [02/24 2401001020103] HTTP GET scheme list (Extra_plnDept.aspx) START
+2026-12-05 23:52:57.070 INFO  [worker_0] [01/24 2401000010500] HTTP GET scheme list (Extra_plnDept.aspx) END status=200 bytes=729430 elapsed=7.10s redirects=1 final=ExpHead.aspx
+2026-12-05 23:52:57.240 INFO  [worker_2] [03/24 2401001020129] Attempt 1/3 START
+2026-12-05 23:52:57.308 INFO  [worker_2] [03/24 2401001020129] HTTP GET main page (KoshvaniStatic.aspx) START
+2026-12-05 23:52:58.849 INFO  [worker_2] [03/24 2401001020129] HTTP GET main page (KoshvaniStatic.aspx) END status=200 bytes=32533 elapsed=1.54s
+2026-12-05 23:52:59.068 INFO  [worker_2] [03/24 2401001020129] HTTP GET grant list (ExpGrant.aspx) START
+2026-12-05 23:52:59.329 INFO  [worker_0] [01/24 2401000010500] HTTP GET scheme report (Extra_plnDept.aspx) START
+2026-12-05 23:53:01.298 INFO  [worker_2] [03/24 2401001020129] HTTP GET grant list (ExpGrant.aspx) END status=200 bytes=112813 elapsed=2.22s
+2026-12-05 23:53:01.550 INFO  [worker_2] [03/24 2401001020129] HTTP GET scheme list (Extra_plnDept.aspx) START
+2026-12-05 23:53:01.580 INFO  [worker_3] [04/24 2401001030300] Attempt 1/3 START
+2026-12-05 23:53:01.611 INFO  [worker_3] [04/24 2401001030300] HTTP GET main page (KoshvaniStatic.aspx) START
+2026-12-05 23:53:03.877 INFO  [worker_3] [04/24 2401001030300] HTTP GET main page (KoshvaniStatic.aspx) END status=200 bytes=32533 elapsed=2.27s
+2026-12-05 23:53:03.947 INFO  [worker_3] [04/24 2401001030300] HTTP GET grant list (ExpGrant.aspx) START
+2026-12-05 23:53:04.294 INFO  [worker_1] [02/24 2401001020103] HTTP GET scheme list (Extra_plnDept.aspx) END status=200 bytes=729430 elapsed=8.96s redirects=1 final=ExpHead.aspx
+2026-12-05 23:53:05.312 INFO  [worker_3] [04/24 2401001030300] HTTP GET grant list (ExpGrant.aspx) END status=200 bytes=112813 elapsed=1.36s
+2026-12-05 23:53:07.186 INFO  [worker_3] [04/24 2401001030300] HTTP GET scheme list (Extra_plnDept.aspx) START
+2026-12-05 23:53:07.904 INFO  [worker_1] [02/24 2401001020103] HTTP GET scheme report (Extra_plnDept.aspx) START
+2026-12-05 23:53:12.837 INFO  [worker_1] [02/24 2401001020103] HTTP GET scheme report (Extra_plnDept.aspx) END status=200 bytes=170646 elapsed=4.93s redirects=1 final=ExpTreas.aspx
+2026-12-05 23:53:13.381 INFO  [worker_1] [02/24 2401001020103] PARSE report table: columns=9 district_rows=2 fin_year=2026-2027 months={'prev_month': 'November', 'current_month': 'December'}
+2026-12-05 23:53:13.383 INFO  [worker_1] [02/24 2401001020103] VALIDATE ok status=ok rows=2
+2026-12-05 23:53:13.396 INFO  [worker_1] [02/24 2401001020103] FILE WRITE agri-011-2401001020103.json 1586 bytes 7 ms (status=ok, rows=2)
+2026-12-05 23:53:13.399 INFO  [worker_1] [02/24 2401001020103] STATUS UPDATE scheme=2401001020103 status=1 attempts=1 remark='' [crawler_status.json 2366 bytes, 2 ms]
+2026-12-05 23:53:13.399 INFO  [worker_1] [02/24 2401001020103] Attempt 1/3 succeeded in 21.86s
+2026-12-05 23:53:13.400 INFO  [worker_1] [02/24 2401001020103] SCHEME DONE status=1 attempts=1 elapsed=26.65s worker=worker_1
+2026-12-05 23:53:13.400 INFO  [worker_1] [05/24 2401001030500] SCHEME START संकर बीजों के उपयोग को बढ़ावा देने की योजना (Grant 011) (worker=worker_1)
+2026-12-05 23:53:13.400 INFO  [worker_1] [05/24 2401001030500] Attempt 1/3 START
+2026-12-05 23:53:13.412 INFO  [MainThread] FILE WRITE index.json 14363 bytes 3 ms | overall=RUNNING successful=1 failed=0 unprocessed=23
+2026-12-05 23:53:13.425 INFO  [worker_1] [05/24 2401001030500] HTTP GET main page (KoshvaniStatic.aspx) START
+2026-12-05 23:53:14.256 INFO  [worker_1] [05/24 2401001030500] HTTP GET main page (KoshvaniStatic.aspx) END status=200 bytes=32533 elapsed=0.83s
+2026-12-05 23:53:14.321 INFO  [worker_1] [05/24 2401001030500] HTTP GET grant list (ExpGrant.aspx) START
+2026-12-05 23:53:14.698 INFO  [worker_1] [05/24 2401001030500] HTTP GET grant list (ExpGrant.aspx) END status=200 bytes=112813 elapsed=0.38s
+2026-12-05 23:53:14.970 INFO  [worker_1] [05/24 2401001030500] HTTP GET scheme list (Extra_plnDept.aspx) START
+2026-12-05 23:53:16.842 INFO  [worker_2] [03/24 2401001020129] HTTP GET scheme list (Extra_plnDept.aspx) END status=200 bytes=729430 elapsed=15.29s redirects=1 final=ExpHead.aspx
+2026-12-05 23:53:18.738 INFO  [worker_3] [04/24 2401001030300] HTTP GET scheme list (Extra_plnDept.aspx) END status=200 bytes=729430 elapsed=11.54s redirects=1 final=ExpHead.aspx
+2026-12-05 23:53:19.134 INFO  [worker_2] [03/24 2401001020129] HTTP GET scheme report (Extra_plnDept.aspx) START
+2026-12-05 23:53:21.630 INFO  [worker_0] [01/24 2401000010500] HTTP GET scheme report (Extra_plnDept.aspx) END status=200 bytes=603488 elapsed=22.30s redirects=1 final=ExpTreas.aspx
+2026-12-05 23:53:21.860 INFO  [worker_3] [04/24 2401001030300] HTTP GET scheme report (Extra_plnDept.aspx) START
+2026-12-05 23:53:22.268 INFO  [worker_1] [05/24 2401001030500] HTTP GET scheme list (Extra_plnDept.aspx) END status=200 bytes=729430 elapsed=7.30s redirects=1 final=ExpHead.aspx
+2026-12-05 23:53:24.629 INFO  [worker_2] [03/24 2401001020129] HTTP GET scheme report (Extra_plnDept.aspx) END status=200 bytes=161969 elapsed=5.49s redirects=1 final=ExpTreas.aspx
+2026-12-05 23:53:30.708 INFO  [worker_2] [03/24 2401001020129] PARSE report table: columns=9 district_rows=3 fin_year=2026-2027 months={'prev_month': 'November', 'current_month': 'December'}
+2026-12-05 23:53:30.727 INFO  [worker_2] [03/24 2401001020129] VALIDATE ok status=ok rows=3
+2026-12-05 23:53:30.933 INFO  [worker_2] [03/24 2401001020129] FILE WRITE agri-011-2401001020129.json 1817 bytes 142 ms (status=ok, rows=3)
+2026-12-05 23:53:31.055 INFO  [worker_2] [03/24 2401001020129] STATUS UPDATE scheme=2401001020129 status=1 attempts=1 remark='' [crawler_status.json 2366 bytes, 109 ms]
+2026-12-05 23:53:31.077 INFO  [worker_2] [03/24 2401001020129] Attempt 1/3 succeeded in 33.83s
+2026-12-05 23:53:31.094 INFO  [worker_2] [03/24 2401001020129] SCHEME DONE status=1 attempts=1 elapsed=44.33s worker=worker_2
+2026-12-05 23:53:31.112 INFO  [worker_2] [06/24 2401001030600] SCHEME START उत्तर प्रदेश मिलेट्स पुनरोद्धार कार्यक्रम (Grant 011) (worker=worker_2)
+2026-12-05 23:53:31.126 INFO  [worker_2] [06/24 2401001030600] Attempt 1/3 START
+2026-12-05 23:53:31.208 INFO  [worker_2] [06/24 2401001030600] HTTP GET main page (KoshvaniStatic.aspx) START
+2026-12-05 23:53:32.109 INFO  [worker_2] [06/24 2401001030600] HTTP GET main page (KoshvaniStatic.aspx) END status=200 bytes=32533 elapsed=0.88s
+2026-12-05 23:53:32.661 INFO  [worker_2] [06/24 2401001030600] HTTP GET grant list (ExpGrant.aspx) START
+2026-12-05 23:53:32.818 INFO  [MainThread] FILE WRITE index.json 14363 bytes 79 ms | overall=RUNNING successful=2 failed=0 unprocessed=22
+2026-12-05 23:53:33.202 INFO  [worker_2] [06/24 2401001030600] HTTP GET grant list (ExpGrant.aspx) END status=200 bytes=112813 elapsed=0.52s
+2026-12-05 23:53:35.726 INFO  [worker_2] [06/24 2401001030600] HTTP GET scheme list (Extra_plnDept.aspx) START
+2026-12-05 23:53:36.818 INFO  [worker_0] [01/24 2401000010500] PARSE report table: columns=9 district_rows=17 fin_year=2026-2027 months={'prev_month': 'November', 'current_month': 'December'}
+2026-12-05 23:53:36.826 INFO  [worker_0] [01/24 2401000010500] VALIDATE ok status=ok rows=17
+2026-12-05 23:53:36.934 INFO  [worker_0] [01/24 2401000010500] FILE WRITE agri-011-2401000010500.json 5004 bytes 81 ms (status=ok, rows=17)
+2026-12-05 23:53:37.039 INFO  [worker_0] [01/24 2401000010500] STATUS UPDATE scheme=2401000010500 status=1 attempts=1 remark='' [crawler_status.json 2366 bytes, 98 ms]
+2026-12-05 23:53:37.047 INFO  [worker_0] [01/24 2401000010500] Attempt 1/3 succeeded in 50.31s
+2026-12-05 23:53:37.060 INFO  [worker_0] [01/24 2401000010500] SCHEME DONE status=1 attempts=1 elapsed=50.31s worker=worker_0
+2026-12-05 23:53:37.084 INFO  [worker_0] [07/24 2401001070300] SCHEME START पौध संरक्षण सेवा तथा कृषि रक्षा सेवा (Grant 011) (worker=worker_0)
+2026-12-05 23:53:37.090 INFO  [worker_0] [07/24 2401001070300] Attempt 1/3 START
+2026-12-05 23:53:37.163 INFO  [worker_0] [07/24 2401001070300] HTTP GET main page (KoshvaniStatic.aspx) START
+2026-12-05 23:53:37.261 INFO  [worker_1] [05/24 2401001030500] HTTP GET scheme report (Extra_plnDept.aspx) START
+2026-12-05 23:53:37.303 INFO  [MainThread] FILE WRITE index.json 14363 bytes 12 ms | overall=RUNNING successful=3 failed=0 unprocessed=21
+2026-12-05 23:53:37.348 INFO  [worker_3] [04/24 2401001030300] HTTP GET scheme report (Extra_plnDept.aspx) END status=200 bytes=353975 elapsed=15.49s redirects=1 final=ExpTreas.aspx
+2026-12-05 23:53:38.838 INFO  [worker_0] [07/24 2401001070300] HTTP GET main page (KoshvaniStatic.aspx) END status=200 bytes=32533 elapsed=1.67s
+2026-12-05 23:53:38.912 INFO  [worker_1] [05/24 2401001030500] HTTP GET scheme report (Extra_plnDept.aspx) END status=200 bytes=83674 elapsed=1.65s redirects=1 final=ExpTreas.aspx
+2026-12-05 23:53:39.515 INFO  [worker_0] [07/24 2401001070300] HTTP GET grant list (ExpGrant.aspx) START
+2026-12-05 23:53:40.078 INFO  [worker_0] [07/24 2401001070300] HTTP GET grant list (ExpGrant.aspx) END status=200 bytes=112813 elapsed=0.54s
+2026-12-05 23:53:40.975 INFO  [worker_1] [05/24 2401001030500] PARSE report table: columns=9 district_rows=1 fin_year=2026-2027 months={'prev_month': 'November', 'current_month': 'December'}
+2026-12-05 23:53:40.994 INFO  [worker_1] [05/24 2401001030500] VALIDATE ok status=ok rows=1
+2026-12-05 23:53:41.176 INFO  [worker_1] [05/24 2401001030500] FILE WRITE agri-011-2401001030500.json 1313 bytes 124 ms (status=ok, rows=1)
+2026-12-05 23:53:41.292 INFO  [worker_1] [05/24 2401001030500] STATUS UPDATE scheme=2401001030500 status=1 attempts=1 remark='' [crawler_status.json 2366 bytes, 99 ms]
+2026-12-05 23:53:41.293 INFO  [worker_1] [05/24 2401001030500] Attempt 1/3 succeeded in 27.89s
+2026-12-05 23:53:41.299 INFO  [worker_1] [05/24 2401001030500] SCHEME DONE status=1 attempts=1 elapsed=27.89s worker=worker_1
+2026-12-05 23:53:41.311 INFO  [worker_1] [08/24 2401001070400] SCHEME START विभिन्न परिस्थितिकी संसाधनों द्वारा कीट / रोग नियंत्रण (Grant 011) (worker=worker_1)
+2026-12-05 23:53:41.324 INFO  [worker_1] [08/24 2401001070400] Attempt 1/3 START
+2026-12-05 23:53:41.390 INFO  [worker_1] [08/24 2401001070400] HTTP GET main page (KoshvaniStatic.aspx) START
+2026-12-05 23:53:41.696 INFO  [worker_0] [07/24 2401001070300] HTTP GET scheme list (Extra_plnDept.aspx) START
+2026-12-05 23:53:42.427 INFO  [worker_3] [04/24 2401001030300] PARSE report table: columns=9 district_rows=11 fin_year=2026-2027 months={'prev_month': 'November', 'current_month': 'December'}
+2026-12-05 23:53:42.431 INFO  [worker_3] [04/24 2401001030300] VALIDATE ok status=ok rows=11
+2026-12-05 23:53:42.430 INFO  [worker_1] [08/24 2401001070400] HTTP GET main page (KoshvaniStatic.aspx) END status=200 bytes=32533 elapsed=1.04s
+2026-12-05 23:53:42.443 INFO  [MainThread] FILE WRITE index.json 14363 bytes 92 ms | overall=RUNNING successful=4 failed=0 unprocessed=20
+2026-12-05 23:53:42.466 INFO  [worker_3] [04/24 2401001030300] FILE WRITE agri-011-2401001030300.json 3503 bytes 29 ms (status=ok, rows=11)
+2026-12-05 23:53:42.492 INFO  [worker_3] [04/24 2401001030300] STATUS UPDATE scheme=2401001030300 status=1 attempts=1 remark='' [crawler_status.json 2366 bytes, 25 ms]
+2026-12-05 23:53:42.493 INFO  [worker_3] [04/24 2401001030300] Attempt 1/3 succeeded in 40.91s
+2026-12-05 23:53:42.493 INFO  [worker_3] [04/24 2401001030300] SCHEME DONE status=1 attempts=1 elapsed=55.74s worker=worker_3
+2026-12-05 23:53:42.493 INFO  [worker_3] [09/24 2401001090103] SCHEME START नेशनल मिशन ऑन एग्रीकल्चर एक्सटेंशन एण्ड टेक्नोलाजी (एन.एम.ए.ई.टी.) के अर्न्तगत सबमिशन ऑन एग्रीकल्चर एक्स्टेंशन (के.60/रा.40-के.+ रा.) (Grant 011) (worker=worker_3)
+2026-12-05 23:53:42.494 INFO  [worker_3] [09/24 2401001090103] Start stagger: waiting 3.4s so workers do not hit the portal together
+2026-12-05 23:53:42.578 INFO  [worker_1] [08/24 2401001070400] HTTP GET grant list (ExpGrant.aspx) START
+2026-12-05 23:53:42.629 INFO  [MainThread] FILE WRITE index.json 14363 bytes 8 ms | overall=RUNNING successful=5 failed=0 unprocessed=19
+2026-12-05 23:53:43.064 INFO  [worker_2] [06/24 2401001030600] HTTP GET scheme list (Extra_plnDept.aspx) END status=200 bytes=729430 elapsed=7.33s redirects=1 final=ExpHead.aspx
+2026-12-05 23:53:43.230 INFO  [worker_1] [08/24 2401001070400] HTTP GET grant list (ExpGrant.aspx) END status=200 bytes=112813 elapsed=0.65s
+2026-12-05 23:53:44.915 INFO  [worker_1] [08/24 2401001070400] HTTP GET scheme list (Extra_plnDept.aspx) START
+2026-12-05 23:53:45.893 INFO  [worker_3] [09/24 2401001090103] Attempt 1/3 START
+2026-12-05 23:53:45.933 INFO  [worker_3] [09/24 2401001090103] HTTP GET main page (KoshvaniStatic.aspx) START
+2026-12-05 23:53:46.549 INFO  [worker_2] [06/24 2401001030600] HTTP GET scheme report (Extra_plnDept.aspx) START
+2026-12-05 23:53:47.159 INFO  [worker_3] [09/24 2401001090103] HTTP GET main page (KoshvaniStatic.aspx) END status=200 bytes=32533 elapsed=1.22s
+2026-12-05 23:53:47.223 INFO  [worker_3] [09/24 2401001090103] HTTP GET grant list (ExpGrant.aspx) START
+2026-12-05 23:53:47.840 INFO  [worker_3] [09/24 2401001090103] HTTP GET grant list (ExpGrant.aspx) END status=200 bytes=112813 elapsed=0.62s
+2026-12-05 23:53:48.086 INFO  [worker_3] [09/24 2401001090103] HTTP GET scheme list (Extra_plnDept.aspx) START
+2026-12-05 23:53:49.257 INFO  [worker_0] [07/24 2401001070300] HTTP GET scheme list (Extra_plnDept.aspx) END status=200 bytes=729430 elapsed=7.55s redirects=1 final=ExpHead.aspx
+2026-12-05 23:53:50.011 INFO  [worker_2] [06/24 2401001030600] HTTP GET scheme report (Extra_plnDept.aspx) END status=200 bytes=131015 elapsed=3.46s redirects=1 final=ExpTreas.aspx
+2026-12-05 23:53:51.932 INFO  [worker_2] [06/24 2401001030600] PARSE report table: columns=9 district_rows=2 fin_year=2026-2027 months={'prev_month': 'November', 'current_month': 'December'}
+2026-12-05 23:53:51.948 INFO  [worker_2] [06/24 2401001030600] VALIDATE ok status=ok rows=2
+2026-12-05 23:53:52.063 INFO  [worker_2] [06/24 2401001030600] FILE WRITE agri-011-2401001030600.json 1631 bytes 77 ms (status=ok, rows=2)
+2026-12-05 23:53:52.174 INFO  [worker_2] [06/24 2401001030600] STATUS UPDATE scheme=2401001030600 status=1 attempts=1 remark='' [crawler_status.json 2366 bytes, 103 ms]
+2026-12-05 23:53:52.181 INFO  [worker_2] [06/24 2401001030600] Attempt 1/3 succeeded in 21.05s
+2026-12-05 23:53:53.284 INFO  [worker_2] [06/24 2401001030600] SCHEME DONE status=1 attempts=1 elapsed=21.07s worker=worker_2
+2026-12-05 23:53:53.299 INFO  [worker_2] [10/24 2401001090104] SCHEME START नेशनल मिशन ऑन एग्रीकल्चर एक्सटेंशन एण्ड टेक्नोलाजी (एन.एम.ए.ई.टी.) के अर्न्तगत सबमिशन आफ एग्रीकल्चर मेकेनाइजेशन (के.60/रा.40-के.+ रा.) (Grant 011) (worker=worker_2)
+2026-12-05 23:53:53.308 INFO  [worker_2] [10/24 2401001090104] Attempt 1/3 START
+2026-12-05 23:53:53.370 INFO  [worker_2] [10/24 2401001090104] HTTP GET main page (KoshvaniStatic.aspx) START
+2026-12-05 23:53:54.040 INFO  [worker_1] [08/24 2401001070400] HTTP GET scheme list (Extra_plnDept.aspx) END status=200 bytes=729430 elapsed=9.12s redirects=1 final=ExpHead.aspx
+2026-12-05 23:53:54.344 INFO  [worker_2] [10/24 2401001090104] HTTP GET main page (KoshvaniStatic.aspx) END status=200 bytes=32533 elapsed=0.97s
+2026-12-05 23:53:54.653 INFO  [worker_2] [10/24 2401001090104] HTTP GET grant list (ExpGrant.aspx) START
+2026-12-05 23:53:54.944 INFO  [MainThread] FILE WRITE index.json 14363 bytes 124 ms | overall=RUNNING successful=6 failed=0 unprocessed=18
+2026-12-05 23:53:55.213 INFO  [worker_2] [10/24 2401001090104] HTTP GET grant list (ExpGrant.aspx) END status=200 bytes=112813 elapsed=0.55s
+2026-12-05 23:53:55.762 INFO  [worker_0] [07/24 2401001070300] HTTP GET scheme report (Extra_plnDept.aspx) START
+2026-12-05 23:53:56.259 INFO  [worker_3] [09/24 2401001090103] HTTP GET scheme list (Extra_plnDept.aspx) END status=200 bytes=729430 elapsed=8.17s redirects=1 final=ExpHead.aspx
+2026-12-05 23:53:57.612 INFO  [worker_2] [10/24 2401001090104] HTTP GET scheme list (Extra_plnDept.aspx) START
+2026-12-05 23:54:07.312 INFO  [worker_1] [08/24 2401001070400] HTTP GET scheme report (Extra_plnDept.aspx) START
+2026-12-05 23:54:07.978 INFO  [worker_3] [09/24 2401001090103] HTTP GET scheme report (Extra_plnDept.aspx) START
+2026-12-05 23:54:08.210 INFO  [worker_2] [10/24 2401001090104] HTTP GET scheme list (Extra_plnDept.aspx) END status=200 bytes=729430 elapsed=10.58s redirects=1 final=ExpHead.aspx
+2026-12-05 23:54:10.731 INFO  [worker_2] [10/24 2401001090104] HTTP GET scheme report (Extra_plnDept.aspx) START
+2026-12-05 23:54:13.037 INFO  [worker_3] [09/24 2401001090103] HTTP GET scheme report (Extra_plnDept.aspx) END status=200 bytes=165832 elapsed=5.06s redirects=1 final=ExpTreas.aspx
+2026-12-05 23:54:13.549 INFO  [worker_3] [09/24 2401001090103] PARSE report table: columns=9 district_rows=3 fin_year=2026-2027 months={'prev_month': 'November', 'current_month': 'December'}
+2026-12-05 23:54:13.550 INFO  [worker_3] [09/24 2401001090103] VALIDATE ok status=ok rows=3
+2026-12-05 23:54:13.563 INFO  [worker_3] [09/24 2401001090103] FILE WRITE agri-011-2401001090103.json 2061 bytes 8 ms (status=ok, rows=3)
+2026-12-05 23:54:13.567 INFO  [worker_3] [09/24 2401001090103] STATUS UPDATE scheme=2401001090103 status=1 attempts=1 remark='' [crawler_status.json 2366 bytes, 2 ms]
+2026-12-05 23:54:13.567 INFO  [worker_3] [09/24 2401001090103] Attempt 1/3 succeeded in 27.67s
+2026-12-05 23:54:13.567 INFO  [worker_3] [09/24 2401001090103] SCHEME DONE status=1 attempts=1 elapsed=31.07s worker=worker_3
+2026-12-05 23:54:13.568 INFO  [worker_3] [11/24 2401001090105] SCHEME START नेशनल मिशन ऑन एग्रीकल्चर एक्सटेंशन एण्ड टेक्नोलाजी (एन.एम.ए.ई.टी.) के अर्न्तगत नेशनल ई-गर्वनेन्स प्रोग्राम (के.60/रा.40-के.+ रा.) (Grant 011) (worker=worker_3)
+2026-12-05 23:54:13.568 INFO  [worker_3] [11/24 2401001090105] Attempt 1/3 START
+2026-12-05 23:54:13.593 INFO  [worker_3] [11/24 2401001090105] HTTP GET main page (KoshvaniStatic.aspx) START
+2026-12-05 23:54:13.609 INFO  [MainThread] FILE WRITE index.json 14363 bytes 6 ms | overall=RUNNING successful=7 failed=0 unprocessed=17
+2026-12-05 23:54:13.763 INFO  [worker_2] [10/24 2401001090104] HTTP GET scheme report (Extra_plnDept.aspx) END status=200 bytes=120199 elapsed=3.03s redirects=1 final=ExpTreas.aspx
+2026-12-05 23:54:14.097 INFO  [worker_2] [10/24 2401001090104] PARSE report table: columns=9 district_rows=2 fin_year=2026-2027 months={'prev_month': 'November', 'current_month': 'December'}
+2026-12-05 23:54:14.098 INFO  [worker_2] [10/24 2401001090104] VALIDATE ok status=ok rows=2
+2026-12-05 23:54:14.111 INFO  [worker_2] [10/24 2401001090104] FILE WRITE agri-011-2401001090104.json 1740 bytes 8 ms (status=ok, rows=2)
+2026-12-05 23:54:14.114 INFO  [worker_2] [10/24 2401001090104] STATUS UPDATE scheme=2401001090104 status=1 attempts=1 remark='' [crawler_status.json 2366 bytes, 2 ms]
+2026-12-05 23:54:14.115 INFO  [worker_2] [10/24 2401001090104] Attempt 1/3 succeeded in 20.79s
+2026-12-05 23:54:14.115 INFO  [worker_2] [10/24 2401001090104] SCHEME DONE status=1 attempts=1 elapsed=20.82s worker=worker_2
+2026-12-05 23:54:14.116 INFO  [worker_2] [12/24 2401001090300] SCHEME START कृषि प्रसार प्रायोजना तथा प्रदर्शनियां (Grant 011) (worker=worker_2)
+2026-12-05 23:54:14.116 INFO  [worker_2] [12/24 2401001090300] Start stagger: waiting 5.2s so workers do not hit the portal together
+2026-12-05 23:54:14.135 INFO  [MainThread] FILE WRITE index.json 14363 bytes 5 ms | overall=RUNNING successful=8 failed=0 unprocessed=16
+2026-12-05 23:54:14.572 INFO  [worker_3] [11/24 2401001090105] HTTP GET main page (KoshvaniStatic.aspx) END status=200 bytes=32533 elapsed=0.98s
+2026-12-05 23:54:14.635 INFO  [worker_3] [11/24 2401001090105] HTTP GET grant list (ExpGrant.aspx) START
+2026-12-05 23:54:15.288 INFO  [worker_3] [11/24 2401001090105] HTTP GET grant list (ExpGrant.aspx) END status=200 bytes=112813 elapsed=0.65s
+2026-12-05 23:54:15.518 INFO  [worker_3] [11/24 2401001090105] HTTP GET scheme list (Extra_plnDept.aspx) START
+2026-12-05 23:54:19.292 INFO  [worker_2] [12/24 2401001090300] Attempt 1/3 START
+2026-12-05 23:54:19.317 INFO  [worker_2] [12/24 2401001090300] HTTP GET main page (KoshvaniStatic.aspx) START
+2026-12-05 23:54:20.284 INFO  [worker_2] [12/24 2401001090300] HTTP GET main page (KoshvaniStatic.aspx) END status=200 bytes=32533 elapsed=0.97s
+2026-12-05 23:54:20.347 INFO  [worker_2] [12/24 2401001090300] HTTP GET grant list (ExpGrant.aspx) START
+2026-12-05 23:54:20.960 INFO  [worker_2] [12/24 2401001090300] HTTP GET grant list (ExpGrant.aspx) END status=200 bytes=112813 elapsed=0.61s
+2026-12-05 23:54:21.232 INFO  [worker_2] [12/24 2401001090300] HTTP GET scheme list (Extra_plnDept.aspx) START
+2026-12-05 23:54:21.490 INFO  [worker_1] [08/24 2401001070400] HTTP GET scheme report (Extra_plnDept.aspx) END status=200 bytes=446783 elapsed=14.17s redirects=1 final=ExpTreas.aspx
+2026-12-05 23:54:23.119 INFO  [worker_1] [08/24 2401001070400] PARSE report table: columns=9 district_rows=10 fin_year=2026-2027 months={'prev_month': 'November', 'current_month': 'December'}
+2026-12-05 23:54:23.120 INFO  [worker_1] [08/24 2401001070400] VALIDATE ok status=ok rows=10
+2026-12-05 23:54:23.133 INFO  [worker_1] [08/24 2401001070400] FILE WRITE agri-011-2401001070400.json 3646 bytes 7 ms (status=ok, rows=10)
+2026-12-05 23:54:23.136 INFO  [worker_1] [08/24 2401001070400] STATUS UPDATE scheme=2401001070400 status=1 attempts=1 remark='' [crawler_status.json 2366 bytes, 2 ms]
+2026-12-05 23:54:23.136 INFO  [worker_1] [08/24 2401001070400] Attempt 1/3 succeeded in 41.80s
+2026-12-05 23:54:23.137 INFO  [worker_1] [08/24 2401001070400] SCHEME DONE status=1 attempts=1 elapsed=41.83s worker=worker_1
+2026-12-05 23:54:23.137 INFO  [worker_1] [13/24 2401001090700] SCHEME START कृषि उत्पादन में वृद्धि के लिए कृषि प्रसार, कृषि निवेश तथा तकनीकी प्रबंधन (Grant 011) (worker=worker_1)
+2026-12-05 23:54:23.139 INFO  [worker_1] [13/24 2401001090700] Start stagger: waiting 0.4s so workers do not hit the portal together
+2026-12-05 23:54:23.150 INFO  [MainThread] FILE WRITE index.json 14363 bytes 3 ms | overall=RUNNING successful=9 failed=0 unprocessed=15
+2026-12-05 23:54:23.495 INFO  [worker_0] [07/24 2401001070300] HTTP GET scheme report (Extra_plnDept.aspx) END status=200 bytes=693676 elapsed=27.72s redirects=1 final=ExpTreas.aspx
+2026-12-05 23:54:23.540 INFO  [worker_1] [13/24 2401001090700] Attempt 1/3 START
+2026-12-05 23:54:23.559 INFO  [worker_3] [11/24 2401001090105] HTTP GET scheme list (Extra_plnDept.aspx) END status=200 bytes=729430 elapsed=8.04s redirects=1 final=ExpHead.aspx
+2026-12-05 23:54:23.581 INFO  [worker_1] [13/24 2401001090700] HTTP GET main page (KoshvaniStatic.aspx) START
+2026-12-05 23:54:24.696 INFO  [worker_1] [13/24 2401001090700] HTTP GET main page (KoshvaniStatic.aspx) END status=200 bytes=32533 elapsed=1.10s
+2026-12-05 23:54:25.020 INFO  [worker_1] [13/24 2401001090700] HTTP GET grant list (ExpGrant.aspx) START
+2026-12-05 23:54:26.756 INFO  [worker_1] [13/24 2401001090700] HTTP GET grant list (ExpGrant.aspx) END status=200 bytes=112813 elapsed=1.73s
+2026-12-05 23:54:29.802 INFO  [worker_2] [12/24 2401001090300] HTTP GET scheme list (Extra_plnDept.aspx) END status=200 bytes=729430 elapsed=8.57s redirects=1 final=ExpHead.aspx
+2026-12-05 23:54:30.094 INFO  [worker_1] [13/24 2401001090700] HTTP GET scheme list (Extra_plnDept.aspx) START
+2026-12-05 23:54:43.676 INFO  [worker_1] [13/24 2401001090700] HTTP GET scheme list (Extra_plnDept.aspx) END status=200 bytes=729430 elapsed=13.57s redirects=1 final=ExpHead.aspx
+2026-12-05 23:54:49.665 INFO  [worker_3] [11/24 2401001090105] HTTP GET scheme report (Extra_plnDept.aspx) START
+2026-12-05 23:54:54.906 INFO  [worker_3] [11/24 2401001090105] HTTP GET scheme report (Extra_plnDept.aspx) END status=200 bytes=174925 elapsed=5.22s redirects=1 final=ExpTreas.aspx
+2026-12-05 23:55:00.554 INFO  [worker_0] [07/24 2401001070300] PARSE report table: columns=9 district_rows=17 fin_year=2026-2027 months={'prev_month': 'November', 'current_month': 'December'}
+2026-12-05 23:55:00.569 INFO  [worker_0] [07/24 2401001070300] VALIDATE ok status=ok rows=17
+2026-12-05 23:55:00.822 INFO  [worker_0] [07/24 2401001070300] FILE WRITE agri-011-2401001070300.json 5068 bytes 212 ms (status=ok, rows=17)
+2026-12-05 23:55:01.090 INFO  [worker_0] [07/24 2401001070300] STATUS UPDATE scheme=2401001070300 status=1 attempts=1 remark='' [crawler_status.json 2366 bytes, 218 ms]
+2026-12-05 23:55:01.108 INFO  [worker_0] [07/24 2401001070300] Attempt 1/3 succeeded in 84.00s
+2026-12-05 23:55:01.125 INFO  [worker_0] [07/24 2401001070300] SCHEME DONE status=1 attempts=1 elapsed=84.02s worker=worker_0
+2026-12-05 23:55:01.127 INFO  [worker_0] [14/24 2401001090900] SCHEME START प्रशिक्षित कृषि उद्यमी स्वावलंबन योजना (Grant 011) (worker=worker_0)
+2026-12-05 23:55:01.128 INFO  [worker_0] [14/24 2401001090900] Attempt 1/3 START
+2026-12-05 23:55:01.188 INFO  [worker_0] [14/24 2401001090900] HTTP GET main page (KoshvaniStatic.aspx) START
+2026-12-05 23:55:02.282 INFO  [worker_0] [14/24 2401001090900] HTTP GET main page (KoshvaniStatic.aspx) END status=200 bytes=32533 elapsed=1.09s
+2026-12-05 23:55:02.633 INFO  [worker_3] [11/24 2401001090105] PARSE report table: columns=9 district_rows=3 fin_year=2026-2027 months={'prev_month': 'November', 'current_month': 'December'}
+2026-12-05 23:55:02.657 INFO  [worker_3] [11/24 2401001090105] VALIDATE ok status=ok rows=3
+2026-12-05 23:55:02.884 INFO  [worker_3] [11/24 2401001090105] FILE WRITE agri-011-2401001090105.json 2149 bytes 167 ms (status=ok, rows=3)
+2026-12-05 23:55:02.999 INFO  [worker_0] [14/24 2401001090900] HTTP GET grant list (ExpGrant.aspx) START
+2026-12-05 23:55:03.049 INFO  [worker_3] [11/24 2401001090105] STATUS UPDATE scheme=2401001090105 status=1 attempts=1 remark='' [crawler_status.json 2366 bytes, 157 ms]
+2026-12-05 23:55:03.056 INFO  [worker_3] [11/24 2401001090105] Attempt 1/3 succeeded in 49.49s
+2026-12-05 23:55:03.070 INFO  [worker_3] [11/24 2401001090105] SCHEME DONE status=1 attempts=1 elapsed=49.49s worker=worker_3
+2026-12-05 23:55:03.092 INFO  [worker_3] [15/24 2401001130104] SCHEME START प्रमोशन ऑफ एग्रीमल्चर मैकेनाइजेशन फार इनसीटू मैनेजमेंट ऑफ क्राप रेजडयू (CRM) (के.60/रा.40-के.+ रा.) (Grant 011) (worker=worker_3)
+2026-12-05 23:55:03.110 INFO  [worker_3] [15/24 2401001130104] Start stagger: waiting 2.8s so workers do not hit the portal together
+2026-12-05 23:55:03.190 INFO  [MainThread] FILE WRITE index.json 14364 bytes 156 ms | overall=RUNNING successful=10 failed=0 unprocessed=14
+2026-12-05 23:55:03.541 INFO  [worker_0] [14/24 2401001090900] HTTP GET grant list (ExpGrant.aspx) END status=200 bytes=112813 elapsed=0.52s
+2026-12-05 23:55:04.428 INFO  [worker_2] [12/24 2401001090300] HTTP GET scheme report (Extra_plnDept.aspx) START
+2026-12-05 23:55:05.079 INFO  [MainThread] FILE WRITE index.json 14364 bytes 122 ms | overall=RUNNING successful=11 failed=0 unprocessed=13
+2026-12-05 23:55:05.433 INFO  [worker_0] [14/24 2401001090900] HTTP GET scheme list (Extra_plnDept.aspx) START
+2026-12-05 23:55:05.911 INFO  [worker_3] [15/24 2401001130104] Attempt 1/3 START
+2026-12-05 23:55:05.975 INFO  [worker_3] [15/24 2401001130104] HTTP GET main page (KoshvaniStatic.aspx) START
+2026-12-05 23:55:06.373 INFO  [worker_1] [13/24 2401001090700] HTTP GET scheme report (Extra_plnDept.aspx) START
+2026-12-05 23:55:07.006 INFO  [worker_3] [15/24 2401001130104] HTTP GET main page (KoshvaniStatic.aspx) END status=200 bytes=32533 elapsed=1.03s
+2026-12-05 23:55:07.072 INFO  [worker_3] [15/24 2401001130104] HTTP GET grant list (ExpGrant.aspx) START
+2026-12-05 23:55:07.632 INFO  [worker_3] [15/24 2401001130104] HTTP GET grant list (ExpGrant.aspx) END status=200 bytes=112813 elapsed=0.56s
+2026-12-05 23:55:07.893 INFO  [worker_3] [15/24 2401001130104] HTTP GET scheme list (Extra_plnDept.aspx) START
+2026-12-05 23:55:13.052 INFO  [worker_0] [14/24 2401001090900] HTTP GET scheme list (Extra_plnDept.aspx) END status=200 bytes=729430 elapsed=7.61s redirects=1 final=ExpHead.aspx
+2026-12-05 23:55:15.200 INFO  [worker_0] [14/24 2401001090900] HTTP GET scheme report (Extra_plnDept.aspx) START
+2026-12-05 23:55:15.205 INFO  [worker_1] [13/24 2401001090700] HTTP GET scheme report (Extra_plnDept.aspx) END status=200 bytes=250282 elapsed=8.83s redirects=1 final=ExpTreas.aspx
+2026-12-05 23:55:16.959 INFO  [worker_3] [15/24 2401001130104] HTTP GET scheme list (Extra_plnDept.aspx) END status=200 bytes=729430 elapsed=9.06s redirects=1 final=ExpHead.aspx
+2026-12-05 23:55:18.493 INFO  [worker_0] [14/24 2401001090900] HTTP GET scheme report (Extra_plnDept.aspx) END status=200 bytes=118485 elapsed=3.29s redirects=1 final=ExpTreas.aspx
+2026-12-05 23:55:23.417 INFO  [worker_1] [13/24 2401001090700] PARSE report table: columns=9 district_rows=5 fin_year=2026-2027 months={'prev_month': 'November', 'current_month': 'December'}
+2026-12-05 23:55:23.426 INFO  [worker_1] [13/24 2401001090700] VALIDATE ok status=ok rows=5
+2026-12-05 23:55:23.593 INFO  [worker_1] [13/24 2401001090700] FILE WRITE agri-011-2401001090700.json 2373 bytes 104 ms (status=ok, rows=5)
+2026-12-05 23:55:23.645 INFO  [worker_0] [14/24 2401001090900] PARSE report table: columns=9 district_rows=2 fin_year=2026-2027 months={'prev_month': 'November', 'current_month': 'December'}
+2026-12-05 23:55:23.653 INFO  [worker_0] [14/24 2401001090900] VALIDATE ok status=ok rows=2
+2026-12-05 23:55:23.695 INFO  [worker_1] [13/24 2401001090700] STATUS UPDATE scheme=2401001090700 status=1 attempts=1 remark='' [crawler_status.json 2366 bytes, 95 ms]
+2026-12-05 23:55:23.703 INFO  [worker_1] [13/24 2401001090700] Attempt 1/3 succeeded in 60.15s
+2026-12-05 23:55:23.709 INFO  [worker_1] [13/24 2401001090700] SCHEME DONE status=1 attempts=1 elapsed=60.57s worker=worker_1
+2026-12-05 23:55:23.717 INFO  [worker_1] [16/24 2401001140101] SCHEME START नेशनल फूड सिक्योरिटी मिशन (ओ0एस0 / टी0बी0ओ0) (के.60/रा.40-के.+ रा.) (Grant 011) (worker=worker_1)
+2026-12-05 23:55:23.733 INFO  [worker_1] [16/24 2401001140101] Attempt 1/3 START
+2026-12-05 23:55:23.771 INFO  [worker_0] [14/24 2401001090900] FILE WRITE agri-011-2401001090900.json 1510 bytes 82 ms (status=ok, rows=2)
+2026-12-05 23:55:23.784 INFO  [worker_1] [16/24 2401001140101] HTTP GET main page (KoshvaniStatic.aspx) START
+2026-12-05 23:55:23.936 INFO  [worker_0] [14/24 2401001090900] STATUS UPDATE scheme=2401001090900 status=1 attempts=1 remark='' [crawler_status.json 2366 bytes, 142 ms]
+2026-12-05 23:55:23.946 INFO  [worker_0] [14/24 2401001090900] Attempt 1/3 succeeded in 22.82s
+2026-12-05 23:55:23.953 INFO  [worker_0] [14/24 2401001090900] SCHEME DONE status=1 attempts=1 elapsed=22.82s worker=worker_0
+2026-12-05 23:55:23.961 INFO  [worker_0] [17/24 2401001140300] SCHEME START तिलहन बीज मिनीकिट वितरण योजना (Grant 011) (worker=worker_0)
+2026-12-05 23:55:23.969 INFO  [worker_0] [17/24 2401001140300] Start stagger: waiting 4.5s so workers do not hit the portal together
+2026-12-05 23:55:24.801 INFO  [worker_1] [16/24 2401001140101] HTTP GET main page (KoshvaniStatic.aspx) END status=200 bytes=32533 elapsed=1.00s
+2026-12-05 23:55:25.004 INFO  [MainThread] FILE WRITE index.json 14364 bytes 189 ms | overall=RUNNING successful=12 failed=0 unprocessed=12
+2026-12-05 23:55:25.297 INFO  [worker_1] [16/24 2401001140101] HTTP GET grant list (ExpGrant.aspx) START
+2026-12-05 23:55:25.384 INFO  [worker_2] [12/24 2401001090300] HTTP GET scheme report (Extra_plnDept.aspx) END status=200 bytes=580916 elapsed=20.94s redirects=1 final=ExpTreas.aspx
+2026-12-05 23:55:25.878 INFO  [worker_1] [16/24 2401001140101] HTTP GET grant list (ExpGrant.aspx) END status=200 bytes=112813 elapsed=0.57s
+2026-12-05 23:55:26.524 INFO  [MainThread] FILE WRITE index.json 14364 bytes 127 ms | overall=RUNNING successful=13 failed=0 unprocessed=11
+2026-12-05 23:55:28.455 INFO  [worker_0] [17/24 2401001140300] Attempt 1/3 START
+2026-12-05 23:55:28.560 INFO  [worker_0] [17/24 2401001140300] HTTP GET main page (KoshvaniStatic.aspx) START
+2026-12-05 23:55:29.083 INFO  [worker_3] [15/24 2401001130104] HTTP GET scheme report (Extra_plnDept.aspx) START
+2026-12-05 23:55:29.134 INFO  [worker_1] [16/24 2401001140101] HTTP GET scheme list (Extra_plnDept.aspx) START
+2026-12-05 23:55:29.858 INFO  [worker_0] [17/24 2401001140300] HTTP GET main page (KoshvaniStatic.aspx) END status=200 bytes=32533 elapsed=1.30s
+2026-12-05 23:55:30.273 INFO  [worker_0] [17/24 2401001140300] HTTP GET grant list (ExpGrant.aspx) START
+2026-12-05 23:55:31.232 INFO  [worker_0] [17/24 2401001140300] HTTP GET grant list (ExpGrant.aspx) END status=200 bytes=112813 elapsed=0.95s
+2026-12-05 23:55:32.101 INFO  [worker_2] [12/24 2401001090300] PARSE report table: columns=9 district_rows=15 fin_year=2026-2027 months={'prev_month': 'November', 'current_month': 'December'}
+2026-12-05 23:55:32.109 INFO  [worker_2] [12/24 2401001090300] VALIDATE ok status=ok rows=15
+2026-12-05 23:55:32.215 INFO  [worker_2] [12/24 2401001090300] FILE WRITE agri-011-2401001090300.json 4491 bytes 78 ms (status=ok, rows=15)
+2026-12-05 23:55:32.297 INFO  [worker_2] [12/24 2401001090300] STATUS UPDATE scheme=2401001090300 status=1 attempts=1 remark='' [crawler_status.json 2366 bytes, 70 ms]
+2026-12-05 23:55:32.306 INFO  [worker_2] [12/24 2401001090300] Attempt 1/3 succeeded in 73.01s
+2026-12-05 23:55:32.318 INFO  [worker_2] [12/24 2401001090300] SCHEME DONE status=1 attempts=1 elapsed=78.19s worker=worker_2
+2026-12-05 23:55:32.326 INFO  [worker_2] [18/24 2401008000203] SCHEME START कृषि विकास योजनायें (के.60/रा.40-के.) (Grant 011) (worker=worker_2)
+2026-12-05 23:55:32.330 INFO  [worker_0] [17/24 2401001140300] HTTP GET scheme list (Extra_plnDept.aspx) START
+2026-12-05 23:55:32.331 INFO  [worker_2] [18/24 2401008000203] Start stagger: waiting 1.4s so workers do not hit the portal together
+2026-12-05 23:55:32.350 INFO  [worker_3] [15/24 2401001130104] HTTP GET scheme report (Extra_plnDept.aspx) END status=200 bytes=121703 elapsed=3.26s redirects=1 final=ExpTreas.aspx
+2026-12-05 23:55:34.157 INFO  [worker_2] [18/24 2401008000203] Attempt 1/3 START
+2026-12-05 23:55:34.229 INFO  [worker_2] [18/24 2401008000203] HTTP GET main page (KoshvaniStatic.aspx) START
+2026-12-05 23:55:34.392 INFO  [worker_3] [15/24 2401001130104] PARSE report table: columns=9 district_rows=2 fin_year=2026-2027 months={'prev_month': 'November', 'current_month': 'December'}
+2026-12-05 23:55:34.393 INFO  [worker_3] [15/24 2401001130104] VALIDATE ok status=ok rows=2
+2026-12-05 23:55:34.408 INFO  [worker_3] [15/24 2401001130104] FILE WRITE agri-011-2401001130104.json 1662 bytes 8 ms (status=ok, rows=2)
+2026-12-05 23:55:34.413 INFO  [worker_3] [15/24 2401001130104] STATUS UPDATE scheme=2401001130104 status=1 attempts=1 remark='' [crawler_status.json 2366 bytes, 4 ms]
+2026-12-05 23:55:34.414 INFO  [worker_3] [15/24 2401001130104] Attempt 1/3 succeeded in 28.50s
+2026-12-05 23:55:34.414 INFO  [worker_3] [15/24 2401001130104] SCHEME DONE status=1 attempts=1 elapsed=31.32s worker=worker_3
+2026-12-05 23:55:34.414 INFO  [worker_3] [19/24 2401008000400] SCHEME START कृषि क्षेत्र की क्षमता एवं कौशल विकास तथा उत्पादन वृद्धि की योजना (Grant 011) (worker=worker_3)
+2026-12-05 23:55:34.415 INFO  [worker_3] [19/24 2401008000400] Start stagger: waiting 5.3s so workers do not hit the portal together
+2026-12-05 23:55:34.428 INFO  [MainThread] FILE WRITE index.json 14364 bytes 9 ms | overall=RUNNING successful=14 failed=0 unprocessed=10
+2026-12-05 23:55:34.455 INFO  [MainThread] FILE WRITE index.json 14363 bytes 6 ms | overall=RUNNING successful=15 failed=0 unprocessed=9
+2026-12-05 23:55:35.181 INFO  [worker_2] [18/24 2401008000203] HTTP GET main page (KoshvaniStatic.aspx) END status=200 bytes=32533 elapsed=0.95s
+2026-12-05 23:55:35.246 INFO  [worker_2] [18/24 2401008000203] HTTP GET grant list (ExpGrant.aspx) START
+2026-12-05 23:55:35.816 INFO  [worker_2] [18/24 2401008000203] HTTP GET grant list (ExpGrant.aspx) END status=200 bytes=112813 elapsed=0.57s
+2026-12-05 23:55:36.080 INFO  [worker_2] [18/24 2401008000203] HTTP GET scheme list (Extra_plnDept.aspx) START
+2026-12-05 23:55:39.494 INFO  [worker_1] [16/24 2401001140101] HTTP GET scheme list (Extra_plnDept.aspx) END status=200 bytes=729430 elapsed=10.36s redirects=1 final=ExpHead.aspx
+2026-12-05 23:55:39.744 INFO  [worker_3] [19/24 2401008000400] Attempt 1/3 START
+2026-12-05 23:55:39.779 INFO  [worker_3] [19/24 2401008000400] HTTP GET main page (KoshvaniStatic.aspx) START
+2026-12-05 23:55:40.577 INFO  [worker_0] [17/24 2401001140300] HTTP GET scheme list (Extra_plnDept.aspx) END status=200 bytes=729430 elapsed=8.24s redirects=1 final=ExpHead.aspx
+2026-12-05 23:55:40.596 INFO  [worker_3] [19/24 2401008000400] HTTP GET main page (KoshvaniStatic.aspx) END status=200 bytes=32533 elapsed=0.81s
+2026-12-05 23:55:41.194 INFO  [worker_3] [19/24 2401008000400] HTTP GET grant list (ExpGrant.aspx) START
+2026-12-05 23:55:41.714 INFO  [worker_3] [19/24 2401008000400] HTTP GET grant list (ExpGrant.aspx) END status=200 bytes=112813 elapsed=0.50s
+2026-12-05 23:55:44.429 INFO  [worker_2] [18/24 2401008000203] HTTP GET scheme list (Extra_plnDept.aspx) END status=200 bytes=729430 elapsed=8.35s redirects=1 final=ExpHead.aspx
+2026-12-05 23:55:46.016 INFO  [worker_3] [19/24 2401008000400] HTTP GET scheme list (Extra_plnDept.aspx) START
+2026-12-05 23:55:54.303 INFO  [worker_3] [19/24 2401008000400] HTTP GET scheme list (Extra_plnDept.aspx) END status=200 bytes=729430 elapsed=8.26s redirects=1 final=ExpHead.aspx
+2026-12-05 23:55:59.424 INFO  [worker_1] [16/24 2401001140101] HTTP GET scheme report (Extra_plnDept.aspx) START
+2026-12-05 23:56:04.031 INFO  [worker_1] [16/24 2401001140101] HTTP GET scheme report (Extra_plnDept.aspx) END status=200 bytes=128337 elapsed=4.57s redirects=1 final=ExpTreas.aspx
+2026-12-05 23:56:10.829 INFO  [worker_1] [16/24 2401001140101] PARSE report table: columns=9 district_rows=2 fin_year=2026-2027 months={'prev_month': 'November', 'current_month': 'December'}
+2026-12-05 23:56:10.860 INFO  [worker_1] [16/24 2401001140101] VALIDATE ok status=ok rows=2
+2026-12-05 23:56:11.194 INFO  [worker_1] [16/24 2401001140101] FILE WRITE agri-011-2401001140101.json 1643 bytes 265 ms (status=ok, rows=2)
+2026-12-05 23:56:11.447 INFO  [worker_1] [16/24 2401001140101] STATUS UPDATE scheme=2401001140101 status=1 attempts=1 remark='' [crawler_status.json 2366 bytes, 224 ms]
+2026-12-05 23:56:11.478 INFO  [worker_1] [16/24 2401001140101] Attempt 1/3 succeeded in 47.74s
+2026-12-05 23:56:11.490 INFO  [worker_1] [16/24 2401001140101] SCHEME DONE status=1 attempts=1 elapsed=47.76s worker=worker_1
+2026-12-05 23:56:11.514 INFO  [worker_1] [20/24 2402001020109] SCHEME START नेशनल प्रोजेक्ट ऑन स्वायल हेल्थ फर्टिलिटी (के.60/रा.40-के.+ रा.) (Grant 011) (worker=worker_1)
+2026-12-05 23:56:11.520 INFO  [worker_1] [20/24 2402001020109] Attempt 1/3 START
+2026-12-05 23:56:11.606 INFO  [worker_1] [20/24 2402001020109] HTTP GET main page (KoshvaniStatic.aspx) START
+2026-12-05 23:56:12.508 INFO  [worker_1] [20/24 2402001020109] HTTP GET main page (KoshvaniStatic.aspx) END status=200 bytes=32533 elapsed=0.90s
+2026-12-05 23:56:13.031 INFO  [worker_1] [20/24 2402001020109] HTTP GET grant list (ExpGrant.aspx) START
+2026-12-05 23:56:13.772 INFO  [worker_1] [20/24 2402001020109] HTTP GET grant list (ExpGrant.aspx) END status=200 bytes=112813 elapsed=0.71s
+2026-12-05 23:56:13.973 INFO  [MainThread] FILE WRITE index.json 14363 bytes 306 ms | overall=RUNNING successful=16 failed=0 unprocessed=8
+2026-12-05 23:56:18.552 INFO  [worker_0] [17/24 2401001140300] HTTP GET scheme report (Extra_plnDept.aspx) START
+2026-12-05 23:56:19.337 INFO  [worker_1] [20/24 2402001020109] HTTP GET scheme list (Extra_plnDept.aspx) START
+2026-12-05 23:56:20.597 INFO  [worker_2] [18/24 2401008000203] HTTP GET scheme report (Extra_plnDept.aspx) START
+2026-12-05 23:56:20.670 INFO  [worker_0] [17/24 2401001140300] HTTP GET scheme report (Extra_plnDept.aspx) END status=200 bytes=91199 elapsed=2.08s redirects=1 final=ExpTreas.aspx
+2026-12-05 23:56:21.897 INFO  [worker_0] [17/24 2401001140300] PARSE report table: columns=9 district_rows=1 fin_year=2026-2027 months={'prev_month': 'November', 'current_month': 'December'}
+2026-12-05 23:56:21.906 INFO  [worker_0] [17/24 2401001140300] VALIDATE ok status=ok rows=1
+2026-12-05 23:56:21.986 INFO  [worker_0] [17/24 2401001140300] FILE WRITE agri-011-2401001140300.json 1380 bytes 52 ms (status=ok, rows=1)
+2026-12-05 23:56:22.052 INFO  [worker_0] [17/24 2401001140300] STATUS UPDATE scheme=2401001140300 status=1 attempts=1 remark='' [crawler_status.json 2366 bytes, 59 ms]
+2026-12-05 23:56:22.060 INFO  [worker_0] [17/24 2401001140300] Attempt 1/3 succeeded in 53.59s
+2026-12-05 23:56:22.067 INFO  [worker_0] [17/24 2401001140300] SCHEME DONE status=1 attempts=1 elapsed=58.10s worker=worker_0
+2026-12-05 23:56:22.074 INFO  [worker_0] [21/24 2402001020111] SCHEME START नेशनल मिशन ऑन नेचुरल फार्मिग (के.60/रा.40-के.+ रा.) (Grant 011) (worker=worker_0)
+2026-12-05 23:56:22.082 INFO  [worker_0] [21/24 2402001020111] Attempt 1/3 START
+2026-12-05 23:56:22.147 INFO  [worker_0] [21/24 2402001020111] HTTP GET main page (KoshvaniStatic.aspx) START
+2026-12-05 23:56:22.376 INFO  [worker_3] [19/24 2401008000400] HTTP GET scheme report (Extra_plnDept.aspx) START
+2026-12-05 23:56:22.413 INFO  [MainThread] FILE WRITE index.json 14363 bytes 12 ms | overall=RUNNING successful=17 failed=0 unprocessed=7
+2026-12-05 23:56:22.919 INFO  [worker_0] [21/24 2402001020111] HTTP GET main page (KoshvaniStatic.aspx) END status=200 bytes=32533 elapsed=0.77s
+2026-12-05 23:56:22.985 INFO  [worker_0] [21/24 2402001020111] HTTP GET grant list (ExpGrant.aspx) START
+2026-12-05 23:56:23.433 INFO  [worker_0] [21/24 2402001020111] HTTP GET grant list (ExpGrant.aspx) END status=200 bytes=112813 elapsed=0.45s
+2026-12-05 23:56:23.660 INFO  [worker_0] [21/24 2402001020111] HTTP GET scheme list (Extra_plnDept.aspx) START
+2026-12-05 23:56:25.155 INFO  [worker_3] [19/24 2401008000400] HTTP GET scheme report (Extra_plnDept.aspx) END status=200 bytes=110625 elapsed=2.78s redirects=1 final=ExpTreas.aspx
+2026-12-05 23:56:25.230 INFO  [worker_2] [18/24 2401008000203] HTTP GET scheme report (Extra_plnDept.aspx) END status=200 bytes=164691 elapsed=4.62s redirects=1 final=ExpTreas.aspx
+2026-12-05 23:56:26.476 INFO  [worker_3] [19/24 2401008000400] PARSE report table: columns=9 district_rows=2 fin_year=2026-2027 months={'prev_month': 'November', 'current_month': 'December'}
+2026-12-05 23:56:26.490 INFO  [worker_3] [19/24 2401008000400] VALIDATE ok status=ok rows=2
+2026-12-05 23:56:26.577 INFO  [worker_3] [19/24 2401008000400] FILE WRITE agri-011-2401008000400.json 1668 bytes 58 ms (status=ok, rows=2)
+2026-12-05 23:56:26.638 INFO  [worker_3] [19/24 2401008000400] STATUS UPDATE scheme=2401008000400 status=1 attempts=1 remark='' [crawler_status.json 2366 bytes, 54 ms]
+2026-12-05 23:56:26.663 INFO  [worker_3] [19/24 2401008000400] Attempt 1/3 succeeded in 46.91s
+2026-12-05 23:56:26.670 INFO  [worker_3] [19/24 2401008000400] SCHEME DONE status=1 attempts=1 elapsed=52.25s worker=worker_3
+2026-12-05 23:56:26.677 INFO  [worker_3] [22/24 4401001030300] SCHEME START प्रयोगात्मक प्रक्षेत्र प्रदर्शन और बीज वर्द्धन प्रक्षेत्र (जिला योजना) (Grant 011) (worker=worker_3)
+2026-12-05 23:56:26.692 INFO  [worker_3] [22/24 4401001030300] Start stagger: waiting 0.7s so workers do not hit the portal together
+2026-12-05 23:56:26.952 INFO  [worker_2] [18/24 2401008000203] PARSE report table: columns=9 district_rows=3 fin_year=2026-2027 months={'prev_month': 'November', 'current_month': 'December'}
+2026-12-05 23:56:26.953 INFO  [worker_2] [18/24 2401008000203] VALIDATE ok status=ok rows=3
+2026-12-05 23:56:26.970 INFO  [worker_2] [18/24 2401008000203] FILE WRITE agri-011-2401008000203.json 1810 bytes 11 ms (status=ok, rows=3)
+2026-12-05 23:56:26.975 INFO  [worker_2] [18/24 2401008000203] STATUS UPDATE scheme=2401008000203 status=1 attempts=1 remark='' [crawler_status.json 2366 bytes, 4 ms]
+2026-12-05 23:56:26.976 INFO  [worker_2] [18/24 2401008000203] Attempt 1/3 succeeded in 52.81s
+2026-12-05 23:56:26.976 INFO  [worker_2] [18/24 2401008000203] SCHEME DONE status=1 attempts=1 elapsed=54.65s worker=worker_2
+2026-12-05 23:56:26.976 INFO  [worker_2] [23/24 4401001030401] SCHEME START खाद्यान्न/दलहन/तिलहन/बीज की लागत और प्रासंगिक व्यय (Grant 011) (worker=worker_2)
+2026-12-05 23:56:26.977 INFO  [worker_2] [23/24 4401001030401] Start stagger: waiting 4.9s so workers do not hit the portal together
+2026-12-05 23:56:27.002 INFO  [MainThread] FILE WRITE index.json 14363 bytes 12 ms | overall=RUNNING successful=18 failed=0 unprocessed=6
+2026-12-05 23:56:27.028 INFO  [MainThread] FILE WRITE index.json 14363 bytes 5 ms | overall=RUNNING successful=19 failed=0 unprocessed=5
+2026-12-05 23:56:27.371 INFO  [worker_3] [22/24 4401001030300] Attempt 1/3 START
+2026-12-05 23:56:27.421 INFO  [worker_3] [22/24 4401001030300] HTTP GET main page (KoshvaniStatic.aspx) START
+2026-12-05 23:56:27.561 INFO  [worker_1] [20/24 2402001020109] HTTP GET scheme list (Extra_plnDept.aspx) END status=200 bytes=729430 elapsed=8.22s redirects=1 final=ExpHead.aspx
+2026-12-05 23:56:29.390 INFO  [worker_3] [22/24 4401001030300] HTTP GET main page (KoshvaniStatic.aspx) END status=200 bytes=32533 elapsed=1.97s
+2026-12-05 23:56:29.809 INFO  [worker_3] [22/24 4401001030300] HTTP GET grant list (ExpGrant.aspx) START
+2026-12-05 23:56:30.238 INFO  [worker_3] [22/24 4401001030300] HTTP GET grant list (ExpGrant.aspx) END status=200 bytes=112813 elapsed=0.42s
+2026-12-05 23:56:31.421 INFO  [worker_3] [22/24 4401001030300] HTTP GET scheme list (Extra_plnDept.aspx) START
+2026-12-05 23:56:31.928 INFO  [worker_2] [23/24 4401001030401] Attempt 1/3 START
+2026-12-05 23:56:31.963 INFO  [worker_2] [23/24 4401001030401] HTTP GET main page (KoshvaniStatic.aspx) START
+2026-12-05 23:56:32.402 INFO  [worker_0] [21/24 2402001020111] HTTP GET scheme list (Extra_plnDept.aspx) END status=200 bytes=729430 elapsed=8.74s redirects=1 final=ExpHead.aspx
+2026-12-05 23:56:32.916 INFO  [worker_1] [20/24 2402001020109] HTTP GET scheme report (Extra_plnDept.aspx) START
+2026-12-05 23:56:33.145 INFO  [worker_2] [23/24 4401001030401] HTTP GET main page (KoshvaniStatic.aspx) END status=200 bytes=32533 elapsed=1.18s
+2026-12-05 23:56:33.561 INFO  [worker_2] [23/24 4401001030401] HTTP GET grant list (ExpGrant.aspx) START
+2026-12-05 23:56:34.047 INFO  [worker_2] [23/24 4401001030401] HTTP GET grant list (ExpGrant.aspx) END status=200 bytes=112813 elapsed=0.48s
+2026-12-05 23:56:35.236 INFO  [worker_1] [20/24 2402001020109] HTTP GET scheme report (Extra_plnDept.aspx) END status=200 bytes=104501 elapsed=2.31s redirects=1 final=ExpTreas.aspx
+2026-12-05 23:56:36.291 INFO  [worker_2] [23/24 4401001030401] HTTP GET scheme list (Extra_plnDept.aspx) START
+2026-12-05 23:56:37.254 INFO  [worker_1] [20/24 2402001020109] PARSE report table: columns=9 district_rows=1 fin_year=2026-2027 months={'prev_month': 'November', 'current_month': 'December'}
+2026-12-05 23:56:37.268 INFO  [worker_1] [20/24 2402001020109] VALIDATE ok status=ok rows=1
+2026-12-05 23:56:37.358 INFO  [worker_1] [20/24 2402001020109] FILE WRITE agri-011-2402001020109.json 1354 bytes 63 ms (status=ok, rows=1)
+2026-12-05 23:56:37.441 INFO  [worker_1] [20/24 2402001020109] STATUS UPDATE scheme=2402001020109 status=1 attempts=1 remark='' [crawler_status.json 2366 bytes, 76 ms]
+2026-12-05 23:56:37.449 INFO  [worker_1] [20/24 2402001020109] Attempt 1/3 succeeded in 25.90s
+2026-12-05 23:56:37.456 INFO  [worker_1] [20/24 2402001020109] SCHEME DONE status=1 attempts=1 elapsed=25.93s worker=worker_1
+2026-12-05 23:56:37.463 INFO  [worker_1] [24/24 4401001030403] SCHEME START कपास और बिनोले के बीजों की लागत(प्रासंगिक व्यय सहित) (Grant 011) (worker=worker_1)
+2026-12-05 23:56:37.476 INFO  [worker_1] [24/24 4401001030403] Attempt 1/3 START
+2026-12-05 23:56:37.534 INFO  [worker_1] [24/24 4401001030403] HTTP GET main page (KoshvaniStatic.aspx) START
+2026-12-05 23:56:38.299 INFO  [worker_0] [21/24 2402001020111] HTTP GET scheme report (Extra_plnDept.aspx) START
+2026-12-05 23:56:38.326 INFO  [MainThread] FILE WRITE index.json 14363 bytes 16 ms | overall=RUNNING successful=20 failed=0 unprocessed=4
+2026-12-05 23:56:38.544 INFO  [worker_1] [24/24 4401001030403] HTTP GET main page (KoshvaniStatic.aspx) END status=200 bytes=32533 elapsed=1.00s
+2026-12-05 23:56:38.647 INFO  [worker_1] [24/24 4401001030403] HTTP GET grant list (ExpGrant.aspx) START
+2026-12-05 23:56:38.652 INFO  [worker_3] [22/24 4401001030300] HTTP GET scheme list (Extra_plnDept.aspx) END status=200 bytes=729430 elapsed=7.22s redirects=1 final=ExpHead.aspx
+2026-12-05 23:56:39.089 INFO  [worker_1] [24/24 4401001030403] HTTP GET grant list (ExpGrant.aspx) END status=200 bytes=112813 elapsed=0.44s
+2026-12-05 23:56:41.468 INFO  [worker_1] [24/24 4401001030403] HTTP GET scheme list (Extra_plnDept.aspx) START
+2026-12-05 23:56:42.607 INFO  [worker_0] [21/24 2402001020111] HTTP GET scheme report (Extra_plnDept.aspx) END status=200 bytes=121713 elapsed=4.31s redirects=1 final=ExpTreas.aspx
+2026-12-05 23:56:43.355 INFO  [worker_3] [22/24 4401001030300] HTTP GET scheme report (Extra_plnDept.aspx) START
+2026-12-05 23:56:43.710 INFO  [worker_0] [21/24 2402001020111] PARSE report table: columns=9 district_rows=2 fin_year=2026-2027 months={'prev_month': 'November', 'current_month': 'December'}
+2026-12-05 23:56:43.711 INFO  [worker_0] [21/24 2402001020111] VALIDATE ok status=ok rows=2
+2026-12-05 23:56:43.727 INFO  [worker_0] [21/24 2402001020111] FILE WRITE agri-011-2402001020111.json 1546 bytes 9 ms (status=ok, rows=2)
+2026-12-05 23:56:43.730 INFO  [worker_0] [21/24 2402001020111] STATUS UPDATE scheme=2402001020111 status=1 attempts=1 remark='' [crawler_status.json 2366 bytes, 2 ms]
+2026-12-05 23:56:43.731 INFO  [worker_0] [21/24 2402001020111] Attempt 1/3 succeeded in 21.63s
+2026-12-05 23:56:43.731 INFO  [worker_0] [21/24 2402001020111] SCHEME DONE status=1 attempts=1 elapsed=21.66s worker=worker_0
+2026-12-05 23:56:43.776 INFO  [MainThread] FILE WRITE index.json 14363 bytes 7 ms | overall=RUNNING successful=21 failed=0 unprocessed=3
+2026-12-05 23:56:43.862 INFO  [worker_2] [23/24 4401001030401] HTTP GET scheme list (Extra_plnDept.aspx) END status=200 bytes=729430 elapsed=7.56s redirects=1 final=ExpHead.aspx
+2026-12-05 23:56:44.582 INFO  [worker_3] [22/24 4401001030300] HTTP GET scheme report (Extra_plnDept.aspx) END status=200 bytes=52127 elapsed=1.22s redirects=1 final=ExpTreas.aspx
+2026-12-05 23:56:45.433 INFO  [worker_3] [22/24 4401001030300] PARSE report table: columns=9 district_rows=1 fin_year=2026-2027 months={'prev_month': 'November', 'current_month': 'December'}
+2026-12-05 23:56:45.441 INFO  [worker_3] [22/24 4401001030300] VALIDATE ok status=ok rows=1
+2026-12-05 23:56:45.526 INFO  [worker_3] [22/24 4401001030300] FILE WRITE agri-011-4401001030300.json 1460 bytes 57 ms (status=ok, rows=1)
+2026-12-05 23:56:45.603 INFO  [worker_3] [22/24 4401001030300] STATUS UPDATE scheme=4401001030300 status=1 attempts=1 remark='' [crawler_status.json 2366 bytes, 70 ms]
+2026-12-05 23:56:45.611 INFO  [worker_3] [22/24 4401001030300] Attempt 1/3 succeeded in 18.24s
+2026-12-05 23:56:45.618 INFO  [worker_3] [22/24 4401001030300] SCHEME DONE status=1 attempts=1 elapsed=18.93s worker=worker_3
+2026-12-05 23:56:46.486 INFO  [MainThread] FILE WRITE index.json 14363 bytes 77 ms | overall=RUNNING successful=22 failed=0 unprocessed=2
+2026-12-05 23:56:46.796 INFO  [worker_2] [23/24 4401001030401] HTTP GET scheme report (Extra_plnDept.aspx) START
+2026-12-05 23:56:48.458 INFO  [worker_2] [23/24 4401001030401] HTTP GET scheme report (Extra_plnDept.aspx) END status=200 bytes=88112 elapsed=1.66s redirects=1 final=ExpTreas.aspx
+2026-12-05 23:56:48.674 INFO  [worker_2] [23/24 4401001030401] PARSE report table: columns=9 district_rows=1 fin_year=2026-2027 months={'prev_month': 'November', 'current_month': 'December'}
+2026-12-05 23:56:48.675 INFO  [worker_2] [23/24 4401001030401] VALIDATE ok status=ok rows=1
+2026-12-05 23:56:48.690 INFO  [worker_2] [23/24 4401001030401] FILE WRITE agri-011-4401001030401.json 1381 bytes 8 ms (status=ok, rows=1)
+2026-12-05 23:56:48.693 INFO  [worker_2] [23/24 4401001030401] STATUS UPDATE scheme=4401001030401 status=1 attempts=1 remark='' [crawler_status.json 2366 bytes, 3 ms]
+2026-12-05 23:56:48.694 INFO  [worker_2] [23/24 4401001030401] Attempt 1/3 succeeded in 16.76s
+2026-12-05 23:56:48.694 INFO  [worker_2] [23/24 4401001030401] SCHEME DONE status=1 attempts=1 elapsed=21.72s worker=worker_2
+2026-12-05 23:56:48.739 INFO  [MainThread] FILE WRITE index.json 14363 bytes 7 ms | overall=RUNNING successful=23 failed=0 unprocessed=1
+2026-12-05 23:56:48.825 INFO  [worker_1] [24/24 4401001030403] HTTP GET scheme list (Extra_plnDept.aspx) END status=200 bytes=729430 elapsed=7.35s redirects=1 final=ExpHead.aspx
+2026-12-05 23:56:51.756 INFO  [worker_1] [24/24 4401001030403] HTTP GET scheme report (Extra_plnDept.aspx) START
+2026-12-05 23:56:53.303 INFO  [worker_1] [24/24 4401001030403] HTTP GET scheme report (Extra_plnDept.aspx) END status=200 bytes=85011 elapsed=1.55s redirects=1 final=ExpTreas.aspx
+2026-12-05 23:56:53.479 INFO  [worker_1] [24/24 4401001030403] PARSE report table: columns=9 district_rows=1 fin_year=2026-2027 months={'prev_month': 'November', 'current_month': 'December'}
+2026-12-05 23:56:53.481 INFO  [worker_1] [24/24 4401001030403] VALIDATE ok status=ok rows=1
+2026-12-05 23:56:53.495 INFO  [worker_1] [24/24 4401001030403] FILE WRITE agri-011-4401001030403.json 1338 bytes 8 ms (status=ok, rows=1)
+2026-12-05 23:56:53.498 INFO  [worker_1] [24/24 4401001030403] STATUS UPDATE scheme=4401001030403 status=1 attempts=1 remark='' [crawler_status.json 2366 bytes, 2 ms]
+2026-12-05 23:56:53.499 INFO  [worker_1] [24/24 4401001030403] Attempt 1/3 succeeded in 16.02s
+2026-12-05 23:56:53.499 INFO  [worker_1] [24/24 4401001030403] SCHEME DONE status=1 attempts=1 elapsed=16.04s worker=worker_1
+2026-12-05 23:56:53.518 INFO  [MainThread] FILE WRITE index.json 14363 bytes 5 ms | overall=RUNNING successful=24 failed=0 unprocessed=0
+2026-12-05 23:56:53.524 INFO  [MainThread] STATUS FINAL overall=SUCCESS fatal=no [crawler_status.json 2389 bytes, 3 ms]
+2026-12-05 23:56:53.539 INFO  [MainThread] FILE WRITE index.json 14363 bytes 4 ms | overall=SUCCESS successful=24 failed=0 unprocessed=0
+2026-12-05 23:56:53.540 INFO  [MainThread] ==================================================
+2026-12-05 23:56:53.540 INFO  [MainThread] KOSHVANI CRAWLER SUMMARY
+2026-12-05 23:56:53.540 INFO  [MainThread] ==================================================
+2026-12-05 23:56:53.541 INFO  [MainThread] Execution ID: 20261205-235241-201287
+2026-12-05 23:56:53.541 INFO  [MainThread] Total schemes: 24
+2026-12-05 23:56:53.541 INFO  [MainThread] Successful: 24
+2026-12-05 23:56:53.541 INFO  [MainThread] Failed: 0
+2026-12-05 23:56:53.542 INFO  [MainThread] Unprocessed: 0
+2026-12-05 23:56:53.542 INFO  [MainThread] Recovered by retry: 0
+2026-12-05 23:56:53.542 INFO  [MainThread] Fatal crawler error: No
+2026-12-05 23:56:53.542 INFO  [MainThread] Execution status: SUCCESS
+2026-12-05 23:56:53.543 INFO  [MainThread] Wall time: 246.9s | workers: 4 | max attempts per scheme: 3
+2026-12-05 23:56:53.543 INFO  [MainThread] Scheme time: min 16.0s | avg 40.1s | max 84.0s
+2026-12-05 23:56:53.544 INFO  [MainThread] Slowest schemes: 2401001070300 84.0s (attempts 1, worker_0), 2401001090300 78.2s (attempts 1, worker_2), 2401001090700 60.6s (attempts 1, worker_1)
+2026-12-05 23:56:53.544 INFO  [MainThread] Worker utilisation: 98% | worker_0: 5 schemes 237s, worker_1: 7 schemes 247s, worker_2: 6 schemes 241s, worker_3: 6 schemes 239s
+2026-12-05 23:56:53.544 INFO  [MainThread] HTTP requests: 96 (ok 96, failed 0) | downloaded 25506 KB
+2026-12-05 23:56:53.545 INFO  [MainThread] Request latency: avg 4.50s | p95 15.29s | max 27.72s
+2026-12-05 23:56:53.545 INFO  [MainThread] Time spent waiting between retries: 0.0s (summed over workers)
+2026-12-05 23:56:53.545 INFO  [MainThread] Start stagger / bounce hold: 12 waits, 59.1s (summed over workers) | portal bounces seen: 0
+2026-12-05 23:56:53.546 INFO  [MainThread] ==================================================
+2026-12-05 23:56:54 INFO  [run_daily] SCRAPER END exit_code=0 elapsed=250s
+
+2026-12-05 23:56:54 INFO  [run_daily] Koshvani scraper completed.
+
+2026-12-05 23:56:54 INFO  [run_daily] [4/6] Checking for data changes...
+2026-12-05 23:56:54 INFO  [run_daily] Data changes detected:
+ M docs/data/agri-011-2401000010500.json
+ M docs/data/agri-011-2401001020103.json
+ M docs/data/agri-011-2401001020129.json
+ M docs/data/agri-011-2401001030300.json
+ M docs/data/agri-011-2401001030500.json
+ M docs/data/agri-011-2401001030600.json
+ M docs/data/agri-011-2401001070300.json
+ M docs/data/agri-011-2401001070400.json
+ M docs/data/agri-011-2401001090103.json
+ M docs/data/agri-011-2401001090104.json
+ M docs/data/agri-011-2401001090105.json
+ M docs/data/agri-011-2401001090300.json
+ M docs/data/agri-011-2401001090700.json
+ M docs/data/agri-011-2401001090900.json
+ M docs/data/agri-011-2401001130104.json
+ M docs/data/agri-011-2401001140101.json
+ M docs/data/agri-011-2401001140300.json
+ M docs/data/agri-011-2401008000203.json
+ M docs/data/agri-011-2401008000400.json
+ M docs/data/agri-011-2402001020109.json
+ M docs/data/agri-011-2402001020111.json
+ M docs/data/agri-011-4401001030300.json
+ M docs/data/agri-011-4401001030401.json
+ M docs/data/agri-011-4401001030403.json
+ M docs/data/crawler_status.json
+ M docs/data/index.json
+
+2026-12-05 23:56:54 INFO  [run_daily] [5/6] Committing updated Koshvani data...
+2026-12-05 23:56:54 INFO  [run_daily] GIT add data: START
+2026-12-05 23:56:54 INFO  [run_daily] GIT add data: END exit_code=0 elapsed=0s
+2026-12-05 23:56:54 INFO  [run_daily] GIT commit data: START
+[main d272e05] Update Koshvani data
+ 26 files changed, 64 insertions(+), 64 deletions(-)
+2026-12-05 23:56:54 INFO  [run_daily] GIT commit data: END exit_code=0 elapsed=0s
+2026-12-05 23:56:54 INFO  [run_daily] Commit successful: d272e05 Update Koshvani data
+ 26 files changed, 64 insertions(+), 64 deletions(-)
+
+2026-12-05 23:56:55 INFO  [run_daily] Pushing to GitHub...
+2026-12-05 23:56:55 INFO  [run_daily] GIT push data: START
+To https://github.com/abhi24me/koshvani-dashboard.git
+   cb85adf..d272e05  main -> main
+2026-12-05 23:56:57 INFO  [run_daily] GIT push data: END exit_code=0 elapsed=2s
+
+2026-12-05 23:56:57 INFO  [run_daily] GitHub push successful: HEAD=d272e05 origin/main=d272e05
+
+2026-12-05 23:56:57 INFO  [run_daily] [6/6] Validating scheme results and sending the Gmail report...
+2026-12-05 23:57:02.989 INFO  [gmail_alert] Email notification sent successfully to 2 recipient(s).
+2026-12-05 23:57:03.050 INFO  [gmail_alert] Report e-mailed (success).
+2026-12-05 23:57:03 INFO  [run_daily] GMAIL report step finished (exit_code=0)
+
+2026-12-05 23:57:03 INFO  [run_daily] ========================================
+2026-12-05 23:57:03 INFO  [run_daily] KOSHVANI JOB COMPLETED
+2026-12-05 23:57:03 INFO  [run_daily] FINAL STATUS: SUCCESS
+2026-12-05 23:57:03 INFO  [run_daily] elapsed=262s
+2026-12-05 23:57:03 INFO  [run_daily] ========================================
+2026-12-05 23:57:03 INFO  [run_daily] LOG PUBLISH: workflow_exit_code=0 - this log is now being committed and pushed (that outcome is on screen only)
