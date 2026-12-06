@@ -1,0 +1,784 @@
+
+2026-12-06 20:07:23 INFO  [run_daily] ========================================
+2026-12-06 20:07:23 INFO  [run_daily] KOSHVANI JOB STARTED
+2026-12-06 20:07:23 INFO  [run_daily] execution_id=20261206-200722-52b9eb log=logs/daily-2026-12-06-200722.log
+2026-12-06 20:07:23 INFO  [run_daily] host: Linux 5.15.178-android13-8-g8805f47e70a8-ab36 | Python 3.14.6 | git version 2.55.0
+2026-12-06 20:07:23 INFO  [run_daily] wake lock: held (the phone cannot suspend this run)
+2026-12-06 20:07:23 INFO  [run_daily] repo: branch=main HEAD=3c8a0fc dir=/data/data/com.termux/files/home/koshvani-dashboard
+2026-12-06 20:07:23 INFO  [run_daily] ========================================
+
+2026-12-06 20:07:23 INFO  [run_daily] [1/6] Checking Git status...
+?? logs/daily-2026-12-06-200722.log
+
+2026-12-06 20:07:23 INFO  [run_daily] [2/6] Pulling latest code from GitHub...
+2026-12-06 20:07:23 INFO  [run_daily] GIT pull --rebase: START
+From https://github.com/abhi24me/koshvani-dashboard
+ * branch            main       -> FETCH_HEAD
+Already up to date.
+2026-12-06 20:07:25 INFO  [run_daily] GIT pull --rebase: END exit_code=0 elapsed=2s
+2026-12-06 20:07:25 INFO  [run_daily] Git pull successful.
+
+2026-12-06 20:07:25 INFO  [run_daily] [3/6] Starting Koshvani scraper...
+2026-12-06 20:07:26.314 INFO  [MainThread] ==================================================
+2026-12-06 20:07:26.317 INFO  [MainThread] KOSHVANI CRAWLER START
+2026-12-06 20:07:26.318 INFO  [MainThread] Execution ID: 20261206-200722-52b9eb
+2026-12-06 20:07:26.318 INFO  [MainThread] Python 3.14.6 | requests 2.34.2 | time zone offset +0530
+2026-12-06 20:07:26.321 INFO  [MainThread] Config: schemes=24 workers=4 max_attempts=3 retry_delays=5-15s/15-30s request_timeout=45s stagger=4+0-2s bounce_hold=60-120s cooldown_rounds=2x300s
+2026-12-06 20:07:26.324 INFO  [MainThread] STATUS RESET execution_id=20261206-200722-52b9eb schemes=24 all set to status=0 [crawler_status.json 2366 bytes, 3 ms]
+2026-12-06 20:07:26.345 INFO  [MainThread] FILE WRITE index.json 14363 bytes 3 ms | overall=RUNNING successful=0 failed=0 unprocessed=24
+2026-12-06 20:07:26.347 INFO  [worker_0] [01/24 2401000010500] SCHEME START कृषि विभाग — जिला संगठन (Grant 011) (worker=worker_0)
+2026-12-06 20:07:26.350 INFO  [worker_0] [01/24 2401000010500] Attempt 1/3 START
+2026-12-06 20:07:26.351 INFO  [worker_1] [02/24 2401001020103] SCHEME START फूड एण्ड न्यूट्रिशन सिक्यूरिटी (कृषि उन्नति योजना) (के.60/रा.40-के.+ रा.) (Grant 011) (worker=worker_1)
+2026-12-06 20:07:26.356 INFO  [worker_1] [02/24 2401001020103] Start stagger: waiting 4.2s so workers do not hit the portal together
+2026-12-06 20:07:26.356 INFO  [worker_2] [03/24 2401001020129] SCHEME START मिशन फार आत्मनिर्भरता इन पल्सेस (के.60/रा.40-के.+रा.) (Grant 011) (worker=worker_2)
+2026-12-06 20:07:26.362 INFO  [worker_2] [03/24 2401001020129] Start stagger: waiting 8.8s so workers do not hit the portal together
+2026-12-06 20:07:26.364 INFO  [worker_3] [04/24 2401001030300] SCHEME START प्रयोगात्मक प्रक्षेत्र प्रदर्शन और बीज बर्द्धन प्रक्षेत्र (Grant 011) (worker=worker_3)
+2026-12-06 20:07:26.368 INFO  [worker_3] [04/24 2401001030300] Start stagger: waiting 13.7s so workers do not hit the portal together
+2026-12-06 20:07:26.409 INFO  [worker_0] [01/24 2401000010500] HTTP GET main page (KoshvaniStatic.aspx) START
+2026-12-06 20:07:28.984 INFO  [worker_0] [01/24 2401000010500] HTTP GET main page (KoshvaniStatic.aspx) END status=200 bytes=32533 elapsed=2.57s
+2026-12-06 20:07:29.148 INFO  [worker_0] [01/24 2401000010500] HTTP GET grant list (ExpGrant.aspx) START
+2026-12-06 20:07:29.808 INFO  [worker_0] [01/24 2401000010500] HTTP GET grant list (ExpGrant.aspx) END status=200 bytes=112813 elapsed=0.66s
+2026-12-06 20:07:30.057 INFO  [worker_0] [01/24 2401000010500] HTTP GET scheme list (Extra_plnDept.aspx) START
+2026-12-06 20:07:30.523 INFO  [worker_1] [02/24 2401001020103] Attempt 1/3 START
+2026-12-06 20:07:30.557 INFO  [worker_1] [02/24 2401001020103] HTTP GET main page (KoshvaniStatic.aspx) START
+2026-12-06 20:07:31.685 INFO  [worker_1] [02/24 2401001020103] HTTP GET main page (KoshvaniStatic.aspx) END status=200 bytes=32533 elapsed=1.13s
+2026-12-06 20:07:31.750 INFO  [worker_1] [02/24 2401001020103] HTTP GET grant list (ExpGrant.aspx) START
+2026-12-06 20:07:32.417 INFO  [worker_1] [02/24 2401001020103] HTTP GET grant list (ExpGrant.aspx) END status=200 bytes=112813 elapsed=0.67s
+2026-12-06 20:07:32.663 INFO  [worker_1] [02/24 2401001020103] HTTP GET scheme list (Extra_plnDept.aspx) START
+2026-12-06 20:07:35.153 INFO  [worker_2] [03/24 2401001020129] Attempt 1/3 START
+2026-12-06 20:07:35.202 INFO  [worker_2] [03/24 2401001020129] HTTP GET main page (KoshvaniStatic.aspx) START
+2026-12-06 20:07:36.071 INFO  [worker_2] [03/24 2401001020129] HTTP GET main page (KoshvaniStatic.aspx) END status=200 bytes=32533 elapsed=0.87s
+2026-12-06 20:07:36.139 INFO  [worker_2] [03/24 2401001020129] HTTP GET grant list (ExpGrant.aspx) START
+2026-12-06 20:07:36.621 INFO  [worker_2] [03/24 2401001020129] HTTP GET grant list (ExpGrant.aspx) END status=200 bytes=112813 elapsed=0.48s
+2026-12-06 20:07:36.882 INFO  [worker_2] [03/24 2401001020129] HTTP GET scheme list (Extra_plnDept.aspx) START
+2026-12-06 20:07:39.280 INFO  [worker_0] [01/24 2401000010500] HTTP GET scheme list (Extra_plnDept.aspx) END status=200 bytes=729430 elapsed=9.22s redirects=1 final=ExpHead.aspx
+2026-12-06 20:07:40.120 INFO  [worker_3] [04/24 2401001030300] Attempt 1/3 START
+2026-12-06 20:07:40.185 INFO  [worker_3] [04/24 2401001030300] HTTP GET main page (KoshvaniStatic.aspx) START
+2026-12-06 20:07:41.278 INFO  [worker_3] [04/24 2401001030300] HTTP GET main page (KoshvaniStatic.aspx) END status=200 bytes=32533 elapsed=1.09s
+2026-12-06 20:07:41.665 INFO  [worker_0] [01/24 2401000010500] HTTP GET scheme report (Extra_plnDept.aspx) START
+2026-12-06 20:07:41.676 INFO  [worker_3] [04/24 2401001030300] HTTP GET grant list (ExpGrant.aspx) START
+2026-12-06 20:07:42.216 INFO  [worker_3] [04/24 2401001030300] HTTP GET grant list (ExpGrant.aspx) END status=200 bytes=112813 elapsed=0.54s
+2026-12-06 20:07:42.467 INFO  [worker_3] [04/24 2401001030300] HTTP GET scheme list (Extra_plnDept.aspx) START
+2026-12-06 20:07:44.974 INFO  [worker_2] [03/24 2401001020129] HTTP GET scheme list (Extra_plnDept.aspx) END status=200 bytes=729430 elapsed=8.09s redirects=1 final=ExpHead.aspx
+2026-12-06 20:07:45.849 INFO  [worker_1] [02/24 2401001020103] HTTP GET scheme list (Extra_plnDept.aspx) END status=200 bytes=729430 elapsed=13.19s redirects=1 final=ExpHead.aspx
+2026-12-06 20:07:51.180 INFO  [worker_3] [04/24 2401001030300] HTTP GET scheme list (Extra_plnDept.aspx) END status=200 bytes=729430 elapsed=8.71s redirects=1 final=ExpHead.aspx
+2026-12-06 20:07:52.339 INFO  [worker_2] [03/24 2401001020129] HTTP GET scheme report (Extra_plnDept.aspx) START
+2026-12-06 20:07:57.581 INFO  [worker_2] [03/24 2401001020129] HTTP GET scheme report (Extra_plnDept.aspx) END status=200 bytes=161969 elapsed=5.23s redirects=1 final=ExpTreas.aspx
+2026-12-06 20:08:00.890 INFO  [worker_1] [02/24 2401001020103] HTTP GET scheme report (Extra_plnDept.aspx) START
+2026-12-06 20:08:02.443 INFO  [worker_2] [03/24 2401001020129] PARSE report table: columns=9 district_rows=3 fin_year=2026-2027 months={'prev_month': 'November', 'current_month': 'December'}
+2026-12-06 20:08:02.451 INFO  [worker_2] [03/24 2401001020129] VALIDATE ok status=ok rows=3
+2026-12-06 20:08:02.529 INFO  [worker_2] [03/24 2401001020129] FILE WRITE agri-011-2401001020129.json 1817 bytes 52 ms (status=ok, rows=3)
+2026-12-06 20:08:02.614 INFO  [worker_2] [03/24 2401001020129] STATUS UPDATE scheme=2401001020129 status=1 attempts=1 remark='' [crawler_status.json 2366 bytes, 77 ms]
+2026-12-06 20:08:02.622 INFO  [worker_2] [03/24 2401001020129] Attempt 1/3 succeeded in 27.47s
+2026-12-06 20:08:02.629 INFO  [worker_2] [03/24 2401001020129] SCHEME DONE status=1 attempts=1 elapsed=36.27s worker=worker_2
+2026-12-06 20:08:02.637 INFO  [worker_2] [05/24 2401001030500] SCHEME START संकर बीजों के उपयोग को बढ़ावा देने की योजना (Grant 011) (worker=worker_2)
+2026-12-06 20:08:02.644 INFO  [worker_2] [05/24 2401001030500] Attempt 1/3 START
+2026-12-06 20:08:02.708 INFO  [worker_2] [05/24 2401001030500] HTTP GET main page (KoshvaniStatic.aspx) START
+2026-12-06 20:08:03.781 INFO  [worker_3] [04/24 2401001030300] HTTP GET scheme report (Extra_plnDept.aspx) START
+2026-12-06 20:08:03.826 INFO  [MainThread] FILE WRITE index.json 14363 bytes 17 ms | overall=RUNNING successful=1 failed=0 unprocessed=23
+2026-12-06 20:08:03.866 INFO  [worker_0] [01/24 2401000010500] HTTP GET scheme report (Extra_plnDept.aspx) END status=200 bytes=603488 elapsed=22.19s redirects=1 final=ExpTreas.aspx
+2026-12-06 20:08:04.152 INFO  [worker_2] [05/24 2401001030500] HTTP GET main page (KoshvaniStatic.aspx) END status=200 bytes=32533 elapsed=1.44s
+2026-12-06 20:08:04.582 INFO  [worker_2] [05/24 2401001030500] HTTP GET grant list (ExpGrant.aspx) START
+2026-12-06 20:08:05.121 INFO  [worker_2] [05/24 2401001030500] HTTP GET grant list (ExpGrant.aspx) END status=200 bytes=112813 elapsed=0.53s
+2026-12-06 20:08:06.947 INFO  [worker_2] [05/24 2401001030500] HTTP GET scheme list (Extra_plnDept.aspx) START
+2026-12-06 20:08:08.050 INFO  [worker_0] [01/24 2401000010500] PARSE report table: columns=9 district_rows=17 fin_year=2026-2027 months={'prev_month': 'November', 'current_month': 'December'}
+2026-12-06 20:08:08.052 INFO  [worker_0] [01/24 2401000010500] VALIDATE ok status=ok rows=17
+2026-12-06 20:08:08.065 INFO  [worker_0] [01/24 2401000010500] FILE WRITE agri-011-2401000010500.json 5004 bytes 8 ms (status=ok, rows=17)
+2026-12-06 20:08:08.068 INFO  [worker_0] [01/24 2401000010500] STATUS UPDATE scheme=2401000010500 status=1 attempts=1 remark='' [crawler_status.json 2366 bytes, 3 ms]
+2026-12-06 20:08:08.069 INFO  [worker_0] [01/24 2401000010500] Attempt 1/3 succeeded in 41.72s
+2026-12-06 20:08:08.069 INFO  [worker_0] [01/24 2401000010500] SCHEME DONE status=1 attempts=1 elapsed=41.72s worker=worker_0
+2026-12-06 20:08:08.070 INFO  [worker_0] [06/24 2401001030600] SCHEME START उत्तर प्रदेश मिलेट्स पुनरोद्धार कार्यक्रम (Grant 011) (worker=worker_0)
+2026-12-06 20:08:08.070 INFO  [worker_0] [06/24 2401001030600] Attempt 1/3 START
+2026-12-06 20:08:08.095 INFO  [worker_0] [06/24 2401001030600] HTTP GET main page (KoshvaniStatic.aspx) START
+2026-12-06 20:08:08.107 INFO  [MainThread] FILE WRITE index.json 14363 bytes 7 ms | overall=RUNNING successful=2 failed=0 unprocessed=22
+2026-12-06 20:08:08.529 INFO  [worker_1] [02/24 2401001020103] HTTP GET scheme report (Extra_plnDept.aspx) END status=200 bytes=170646 elapsed=7.63s redirects=1 final=ExpTreas.aspx
+2026-12-06 20:08:09.069 INFO  [worker_0] [06/24 2401001030600] HTTP GET main page (KoshvaniStatic.aspx) END status=200 bytes=32533 elapsed=0.97s
+2026-12-06 20:08:09.072 INFO  [worker_1] [02/24 2401001020103] PARSE report table: columns=9 district_rows=2 fin_year=2026-2027 months={'prev_month': 'November', 'current_month': 'December'}
+2026-12-06 20:08:09.078 INFO  [worker_1] [02/24 2401001020103] VALIDATE ok status=ok rows=2
+2026-12-06 20:08:09.130 INFO  [worker_1] [02/24 2401001020103] FILE WRITE agri-011-2401001020103.json 1586 bytes 40 ms (status=ok, rows=2)
+2026-12-06 20:08:09.176 INFO  [worker_1] [02/24 2401001020103] STATUS UPDATE scheme=2401001020103 status=1 attempts=1 remark='' [crawler_status.json 2366 bytes, 45 ms]
+2026-12-06 20:08:09.179 INFO  [worker_1] [02/24 2401001020103] Attempt 1/3 succeeded in 38.66s
+2026-12-06 20:08:09.180 INFO  [worker_1] [02/24 2401001020103] SCHEME DONE status=1 attempts=1 elapsed=42.83s worker=worker_1
+2026-12-06 20:08:09.180 INFO  [worker_1] [07/24 2401001070300] SCHEME START पौध संरक्षण सेवा तथा कृषि रक्षा सेवा (Grant 011) (worker=worker_1)
+2026-12-06 20:08:09.179 INFO  [worker_0] [06/24 2401001030600] HTTP GET grant list (ExpGrant.aspx) START
+2026-12-06 20:08:09.182 INFO  [worker_1] [07/24 2401001070300] Start stagger: waiting 4.6s so workers do not hit the portal together
+2026-12-06 20:08:09.208 INFO  [MainThread] FILE WRITE index.json 14363 bytes 6 ms | overall=RUNNING successful=3 failed=0 unprocessed=21
+2026-12-06 20:08:09.630 INFO  [worker_0] [06/24 2401001030600] HTTP GET grant list (ExpGrant.aspx) END status=200 bytes=112813 elapsed=0.45s
+2026-12-06 20:08:09.893 INFO  [worker_0] [06/24 2401001030600] HTTP GET scheme list (Extra_plnDept.aspx) START
+2026-12-06 20:08:13.781 INFO  [worker_1] [07/24 2401001070300] Attempt 1/3 START
+2026-12-06 20:08:13.827 INFO  [worker_1] [07/24 2401001070300] HTTP GET main page (KoshvaniStatic.aspx) START
+2026-12-06 20:08:14.735 INFO  [worker_1] [07/24 2401001070300] HTTP GET main page (KoshvaniStatic.aspx) END status=200 bytes=32533 elapsed=0.91s
+2026-12-06 20:08:14.803 INFO  [worker_1] [07/24 2401001070300] HTTP GET grant list (ExpGrant.aspx) START
+2026-12-06 20:08:15.273 INFO  [worker_1] [07/24 2401001070300] HTTP GET grant list (ExpGrant.aspx) END status=200 bytes=112813 elapsed=0.47s
+2026-12-06 20:08:15.554 INFO  [worker_1] [07/24 2401001070300] HTTP GET scheme list (Extra_plnDept.aspx) START
+2026-12-06 20:08:17.248 INFO  [worker_2] [05/24 2401001030500] HTTP GET scheme list (Extra_plnDept.aspx) END status=200 bytes=729430 elapsed=10.29s redirects=1 final=ExpHead.aspx
+2026-12-06 20:08:17.621 INFO  [worker_3] [04/24 2401001030300] HTTP GET scheme report (Extra_plnDept.aspx) END status=200 bytes=353975 elapsed=13.84s redirects=1 final=ExpTreas.aspx
+2026-12-06 20:08:18.464 INFO  [worker_0] [06/24 2401001030600] HTTP GET scheme list (Extra_plnDept.aspx) END status=200 bytes=729430 elapsed=8.57s redirects=1 final=ExpHead.aspx
+2026-12-06 20:08:25.737 INFO  [worker_1] [07/24 2401001070300] HTTP GET scheme list (Extra_plnDept.aspx) END status=200 bytes=729430 elapsed=10.18s redirects=1 final=ExpHead.aspx
+2026-12-06 20:08:39.706 INFO  [worker_3] [04/24 2401001030300] PARSE report table: columns=9 district_rows=11 fin_year=2026-2027 months={'prev_month': 'November', 'current_month': 'December'}
+2026-12-06 20:08:39.736 INFO  [worker_3] [04/24 2401001030300] VALIDATE ok status=ok rows=11
+2026-12-06 20:08:40.024 INFO  [worker_3] [04/24 2401001030300] FILE WRITE agri-011-2401001030300.json 3503 bytes 218 ms (status=ok, rows=11)
+2026-12-06 20:08:40.228 INFO  [worker_3] [04/24 2401001030300] STATUS UPDATE scheme=2401001030300 status=1 attempts=1 remark='' [crawler_status.json 2366 bytes, 144 ms]
+2026-12-06 20:08:40.242 INFO  [worker_3] [04/24 2401001030300] Attempt 1/3 succeeded in 60.12s
+2026-12-06 20:08:40.260 INFO  [worker_3] [04/24 2401001030300] SCHEME DONE status=1 attempts=1 elapsed=73.88s worker=worker_3
+2026-12-06 20:08:40.279 INFO  [worker_3] [08/24 2401001070400] SCHEME START विभिन्न परिस्थितिकी संसाधनों द्वारा कीट / रोग नियंत्रण (Grant 011) (worker=worker_3)
+2026-12-06 20:08:40.305 INFO  [worker_3] [08/24 2401001070400] Attempt 1/3 START
+2026-12-06 20:08:40.465 INFO  [worker_3] [08/24 2401001070400] HTTP GET main page (KoshvaniStatic.aspx) START
+2026-12-06 20:08:41.917 INFO  [worker_3] [08/24 2401001070400] HTTP GET main page (KoshvaniStatic.aspx) END status=200 bytes=32533 elapsed=1.45s
+2026-12-06 20:08:42.519 INFO  [worker_3] [08/24 2401001070400] HTTP GET grant list (ExpGrant.aspx) START
+2026-12-06 20:08:42.672 INFO  [MainThread] FILE WRITE index.json 14363 bytes 182 ms | overall=RUNNING successful=4 failed=0 unprocessed=20
+2026-12-06 20:08:43.323 INFO  [worker_3] [08/24 2401001070400] HTTP GET grant list (ExpGrant.aspx) END status=200 bytes=112813 elapsed=0.79s
+2026-12-06 20:08:45.128 INFO  [worker_2] [05/24 2401001030500] HTTP GET scheme report (Extra_plnDept.aspx) START
+2026-12-06 20:08:47.379 INFO  [worker_2] [05/24 2401001030500] HTTP GET scheme report (Extra_plnDept.aspx) END status=200 bytes=83674 elapsed=2.23s redirects=1 final=ExpTreas.aspx
+2026-12-06 20:08:47.436 INFO  [worker_3] [08/24 2401001070400] HTTP GET scheme list (Extra_plnDept.aspx) START
+2026-12-06 20:08:49.889 INFO  [worker_2] [05/24 2401001030500] PARSE report table: columns=9 district_rows=1 fin_year=2026-2027 months={'prev_month': 'November', 'current_month': 'December'}
+2026-12-06 20:08:49.908 INFO  [worker_2] [05/24 2401001030500] VALIDATE ok status=ok rows=1
+2026-12-06 20:08:50.130 INFO  [worker_2] [05/24 2401001030500] FILE WRITE agri-011-2401001030500.json 1313 bytes 178 ms (status=ok, rows=1)
+2026-12-06 20:08:50.289 INFO  [worker_2] [05/24 2401001030500] STATUS UPDATE scheme=2401001030500 status=1 attempts=1 remark='' [crawler_status.json 2366 bytes, 146 ms]
+2026-12-06 20:08:50.301 INFO  [worker_2] [05/24 2401001030500] Attempt 1/3 succeeded in 47.64s
+2026-12-06 20:08:50.313 INFO  [worker_2] [05/24 2401001030500] SCHEME DONE status=1 attempts=1 elapsed=47.66s worker=worker_2
+2026-12-06 20:08:50.325 INFO  [worker_2] [09/24 2401001090103] SCHEME START नेशनल मिशन ऑन एग्रीकल्चर एक्सटेंशन एण्ड टेक्नोलाजी (एन.एम.ए.ई.टी.) के अर्न्तगत सबमिशन ऑन एग्रीकल्चर एक्स्टेंशन (के.60/रा.40-के.+ रा.) (Grant 011) (worker=worker_2)
+2026-12-06 20:08:50.352 INFO  [worker_2] [09/24 2401001090103] Attempt 1/3 START
+2026-12-06 20:08:50.409 INFO  [worker_2] [09/24 2401001090103] HTTP GET main page (KoshvaniStatic.aspx) START
+2026-12-06 20:08:51.493 INFO  [worker_2] [09/24 2401001090103] HTTP GET main page (KoshvaniStatic.aspx) END status=200 bytes=32533 elapsed=1.08s
+2026-12-06 20:08:52.672 INFO  [MainThread] FILE WRITE index.json 14363 bytes 1156 ms | overall=RUNNING successful=5 failed=0 unprocessed=19
+2026-12-06 20:08:52.716 INFO  [worker_2] [09/24 2401001090103] HTTP GET grant list (ExpGrant.aspx) START
+2026-12-06 20:08:53.120 INFO  [worker_0] [06/24 2401001030600] HTTP GET scheme report (Extra_plnDept.aspx) START
+2026-12-06 20:08:53.199 INFO  [worker_2] [09/24 2401001090103] HTTP GET grant list (ExpGrant.aspx) END status=200 bytes=112813 elapsed=0.48s
+2026-12-06 20:08:54.708 INFO  [worker_2] [09/24 2401001090103] HTTP GET scheme list (Extra_plnDept.aspx) START
+2026-12-06 20:08:54.947 INFO  [worker_1] [07/24 2401001070300] HTTP GET scheme report (Extra_plnDept.aspx) START
+2026-12-06 20:08:54.966 INFO  [worker_3] [08/24 2401001070400] HTTP GET scheme list (Extra_plnDept.aspx) END status=200 bytes=729430 elapsed=7.49s redirects=1 final=ExpHead.aspx
+2026-12-06 20:08:56.491 INFO  [worker_0] [06/24 2401001030600] HTTP GET scheme report (Extra_plnDept.aspx) END status=200 bytes=131015 elapsed=3.36s redirects=1 final=ExpTreas.aspx
+2026-12-06 20:08:58.336 INFO  [worker_0] [06/24 2401001030600] PARSE report table: columns=9 district_rows=2 fin_year=2026-2027 months={'prev_month': 'November', 'current_month': 'December'}
+2026-12-06 20:08:58.345 INFO  [worker_0] [06/24 2401001030600] VALIDATE ok status=ok rows=2
+2026-12-06 20:08:58.433 INFO  [worker_0] [06/24 2401001030600] FILE WRITE agri-011-2401001030600.json 1631 bytes 60 ms (status=ok, rows=2)
+2026-12-06 20:08:58.509 INFO  [worker_0] [06/24 2401001030600] STATUS UPDATE scheme=2401001030600 status=1 attempts=1 remark='' [crawler_status.json 2366 bytes, 69 ms]
+2026-12-06 20:08:58.516 INFO  [worker_0] [06/24 2401001030600] Attempt 1/3 succeeded in 50.45s
+2026-12-06 20:08:58.522 INFO  [worker_0] [06/24 2401001030600] SCHEME DONE status=1 attempts=1 elapsed=50.45s worker=worker_0
+2026-12-06 20:08:58.528 INFO  [worker_0] [10/24 2401001090104] SCHEME START नेशनल मिशन ऑन एग्रीकल्चर एक्सटेंशन एण्ड टेक्नोलाजी (एन.एम.ए.ई.टी.) के अर्न्तगत सबमिशन आफ एग्रीकल्चर मेकेनाइजेशन (के.60/रा.40-के.+ रा.) (Grant 011) (worker=worker_0)
+2026-12-06 20:08:58.542 INFO  [worker_0] [10/24 2401001090104] Attempt 1/3 START
+2026-12-06 20:08:58.600 INFO  [worker_0] [10/24 2401001090104] HTTP GET main page (KoshvaniStatic.aspx) START
+2026-12-06 20:08:58.801 INFO  [worker_3] [08/24 2401001070400] HTTP GET scheme report (Extra_plnDept.aspx) START
+2026-12-06 20:08:58.826 INFO  [MainThread] FILE WRITE index.json 14363 bytes 7 ms | overall=RUNNING successful=6 failed=0 unprocessed=18
+2026-12-06 20:08:59.507 INFO  [worker_0] [10/24 2401001090104] HTTP GET main page (KoshvaniStatic.aspx) END status=200 bytes=32533 elapsed=0.91s
+2026-12-06 20:08:59.571 INFO  [worker_0] [10/24 2401001090104] HTTP GET grant list (ExpGrant.aspx) START
+2026-12-06 20:09:00.009 INFO  [worker_0] [10/24 2401001090104] HTTP GET grant list (ExpGrant.aspx) END status=200 bytes=112813 elapsed=0.44s
+2026-12-06 20:09:00.289 INFO  [worker_0] [10/24 2401001090104] HTTP GET scheme list (Extra_plnDept.aspx) START
+2026-12-06 20:09:04.982 INFO  [worker_2] [09/24 2401001090103] HTTP GET scheme list (Extra_plnDept.aspx) END status=200 bytes=729430 elapsed=10.27s redirects=1 final=ExpHead.aspx
+2026-12-06 20:09:07.148 INFO  [worker_2] [09/24 2401001090103] HTTP GET scheme report (Extra_plnDept.aspx) START
+2026-12-06 20:09:09.704 INFO  [worker_0] [10/24 2401001090104] HTTP GET scheme list (Extra_plnDept.aspx) END status=200 bytes=729430 elapsed=9.41s redirects=1 final=ExpHead.aspx
+2026-12-06 20:09:12.240 INFO  [worker_2] [09/24 2401001090103] HTTP GET scheme report (Extra_plnDept.aspx) END status=200 bytes=165833 elapsed=5.09s redirects=1 final=ExpTreas.aspx
+2026-12-06 20:09:13.014 INFO  [worker_3] [08/24 2401001070400] HTTP GET scheme report (Extra_plnDept.aspx) END status=200 bytes=446783 elapsed=14.21s redirects=1 final=ExpTreas.aspx
+2026-12-06 20:09:15.729 INFO  [worker_2] [09/24 2401001090103] PARSE report table: columns=9 district_rows=3 fin_year=2026-2027 months={'prev_month': 'November', 'current_month': 'December'}
+2026-12-06 20:09:15.742 INFO  [worker_2] [09/24 2401001090103] VALIDATE ok status=ok rows=3
+2026-12-06 20:09:15.887 INFO  [worker_2] [09/24 2401001090103] FILE WRITE agri-011-2401001090103.json 2061 bytes 102 ms (status=ok, rows=3)
+2026-12-06 20:09:16.063 INFO  [worker_2] [09/24 2401001090103] STATUS UPDATE scheme=2401001090103 status=1 attempts=1 remark='' [crawler_status.json 2366 bytes, 159 ms]
+2026-12-06 20:09:16.081 INFO  [worker_2] [09/24 2401001090103] Attempt 1/3 succeeded in 25.72s
+2026-12-06 20:09:16.098 INFO  [worker_2] [09/24 2401001090103] SCHEME DONE status=1 attempts=1 elapsed=25.76s worker=worker_2
+2026-12-06 20:09:16.111 INFO  [worker_2] [11/24 2401001090105] SCHEME START नेशनल मिशन ऑन एग्रीकल्चर एक्सटेंशन एण्ड टेक्नोलाजी (एन.एम.ए.ई.टी.) के अर्न्तगत नेशनल ई-गर्वनेन्स प्रोग्राम (के.60/रा.40-के.+ रा.) (Grant 011) (worker=worker_2)
+2026-12-06 20:09:16.131 INFO  [worker_2] [11/24 2401001090105] Attempt 1/3 START
+2026-12-06 20:09:16.146 INFO  [worker_0] [10/24 2401001090104] HTTP GET scheme report (Extra_plnDept.aspx) START
+2026-12-06 20:09:16.202 INFO  [worker_2] [11/24 2401001090105] HTTP GET main page (KoshvaniStatic.aspx) START
+2026-12-06 20:09:16.976 INFO  [MainThread] FILE WRITE index.json 14363 bytes 80 ms | overall=RUNNING successful=7 failed=0 unprocessed=17
+2026-12-06 20:09:17.188 INFO  [worker_2] [11/24 2401001090105] HTTP GET main page (KoshvaniStatic.aspx) END status=200 bytes=32533 elapsed=0.98s
+2026-12-06 20:09:17.594 INFO  [worker_2] [11/24 2401001090105] HTTP GET grant list (ExpGrant.aspx) START
+2026-12-06 20:09:17.817 INFO  [worker_3] [08/24 2401001070400] PARSE report table: columns=9 district_rows=10 fin_year=2026-2027 months={'prev_month': 'November', 'current_month': 'December'}
+2026-12-06 20:09:17.818 INFO  [worker_3] [08/24 2401001070400] VALIDATE ok status=ok rows=10
+2026-12-06 20:09:17.832 INFO  [worker_3] [08/24 2401001070400] FILE WRITE agri-011-2401001070400.json 3646 bytes 8 ms (status=ok, rows=10)
+2026-12-06 20:09:17.835 INFO  [worker_3] [08/24 2401001070400] STATUS UPDATE scheme=2401001070400 status=1 attempts=1 remark='' [crawler_status.json 2366 bytes, 2 ms]
+2026-12-06 20:09:17.836 INFO  [worker_3] [08/24 2401001070400] Attempt 1/3 succeeded in 37.48s
+2026-12-06 20:09:17.836 INFO  [worker_3] [08/24 2401001070400] SCHEME DONE status=1 attempts=1 elapsed=37.56s worker=worker_3
+2026-12-06 20:09:17.836 INFO  [worker_3] [12/24 2401001090300] SCHEME START कृषि प्रसार प्रायोजना तथा प्रदर्शनियां (Grant 011) (worker=worker_3)
+2026-12-06 20:09:17.837 INFO  [worker_3] [12/24 2401001090300] Start stagger: waiting 3.2s so workers do not hit the portal together
+2026-12-06 20:09:17.871 INFO  [MainThread] FILE WRITE index.json 14363 bytes 6 ms | overall=RUNNING successful=8 failed=0 unprocessed=16
+2026-12-06 20:09:18.033 INFO  [worker_2] [11/24 2401001090105] HTTP GET grant list (ExpGrant.aspx) END status=200 bytes=112813 elapsed=0.43s
+2026-12-06 20:09:18.283 INFO  [worker_2] [11/24 2401001090105] HTTP GET scheme list (Extra_plnDept.aspx) START
+2026-12-06 20:09:19.293 INFO  [worker_0] [10/24 2401001090104] HTTP GET scheme report (Extra_plnDept.aspx) END status=200 bytes=120199 elapsed=3.14s redirects=1 final=ExpTreas.aspx
+2026-12-06 20:09:19.643 INFO  [worker_0] [10/24 2401001090104] PARSE report table: columns=9 district_rows=2 fin_year=2026-2027 months={'prev_month': 'November', 'current_month': 'December'}
+2026-12-06 20:09:19.644 INFO  [worker_0] [10/24 2401001090104] VALIDATE ok status=ok rows=2
+2026-12-06 20:09:19.657 INFO  [worker_0] [10/24 2401001090104] FILE WRITE agri-011-2401001090104.json 1740 bytes 8 ms (status=ok, rows=2)
+2026-12-06 20:09:19.660 INFO  [worker_0] [10/24 2401001090104] STATUS UPDATE scheme=2401001090104 status=1 attempts=1 remark='' [crawler_status.json 2366 bytes, 2 ms]
+2026-12-06 20:09:19.661 INFO  [worker_0] [10/24 2401001090104] Attempt 1/3 succeeded in 21.11s
+2026-12-06 20:09:19.661 INFO  [worker_0] [10/24 2401001090104] SCHEME DONE status=1 attempts=1 elapsed=21.13s worker=worker_0
+2026-12-06 20:09:19.662 INFO  [worker_0] [13/24 2401001090700] SCHEME START कृषि उत्पादन में वृद्धि के लिए कृषि प्रसार, कृषि निवेश तथा तकनीकी प्रबंधन (Grant 011) (worker=worker_0)
+2026-12-06 20:09:19.662 INFO  [worker_0] [13/24 2401001090700] Start stagger: waiting 6.2s so workers do not hit the portal together
+2026-12-06 20:09:19.680 INFO  [MainThread] FILE WRITE index.json 14363 bytes 5 ms | overall=RUNNING successful=9 failed=0 unprocessed=15
+2026-12-06 20:09:20.992 INFO  [worker_3] [12/24 2401001090300] Attempt 1/3 START
+2026-12-06 20:09:21.016 INFO  [worker_3] [12/24 2401001090300] HTTP GET main page (KoshvaniStatic.aspx) START
+2026-12-06 20:09:21.089 INFO  [worker_1] [07/24 2401001070300] HTTP GET scheme report (Extra_plnDept.aspx) END status=200 bytes=693676 elapsed=26.14s redirects=1 final=ExpTreas.aspx
+2026-12-06 20:09:21.908 INFO  [worker_3] [12/24 2401001090300] HTTP GET main page (KoshvaniStatic.aspx) END status=200 bytes=32533 elapsed=0.89s
+2026-12-06 20:09:22.324 INFO  [worker_3] [12/24 2401001090300] HTTP GET grant list (ExpGrant.aspx) START
+2026-12-06 20:09:24.075 INFO  [worker_3] [12/24 2401001090300] HTTP GET grant list (ExpGrant.aspx) END status=200 bytes=112813 elapsed=1.75s
+2026-12-06 20:09:25.470 INFO  [worker_3] [12/24 2401001090300] HTTP GET scheme list (Extra_plnDept.aspx) START
+2026-12-06 20:09:25.902 INFO  [worker_0] [13/24 2401001090700] Attempt 1/3 START
+2026-12-06 20:09:25.939 INFO  [worker_0] [13/24 2401001090700] HTTP GET main page (KoshvaniStatic.aspx) START
+2026-12-06 20:09:26.762 INFO  [worker_1] [07/24 2401001070300] PARSE report table: columns=9 district_rows=17 fin_year=2026-2027 months={'prev_month': 'November', 'current_month': 'December'}
+2026-12-06 20:09:26.764 INFO  [worker_1] [07/24 2401001070300] VALIDATE ok status=ok rows=17
+2026-12-06 20:09:26.777 INFO  [worker_1] [07/24 2401001070300] FILE WRITE agri-011-2401001070300.json 5068 bytes 8 ms (status=ok, rows=17)
+2026-12-06 20:09:26.781 INFO  [worker_1] [07/24 2401001070300] STATUS UPDATE scheme=2401001070300 status=1 attempts=1 remark='' [crawler_status.json 2366 bytes, 3 ms]
+2026-12-06 20:09:26.781 INFO  [worker_1] [07/24 2401001070300] Attempt 1/3 succeeded in 73.00s
+2026-12-06 20:09:26.782 INFO  [worker_1] [07/24 2401001070300] SCHEME DONE status=1 attempts=1 elapsed=77.60s worker=worker_1
+2026-12-06 20:09:26.782 INFO  [worker_1] [14/24 2401001090900] SCHEME START प्रशिक्षित कृषि उद्यमी स्वावलंबन योजना (Grant 011) (worker=worker_1)
+2026-12-06 20:09:26.783 INFO  [worker_1] [14/24 2401001090900] Start stagger: waiting 5.0s so workers do not hit the portal together
+2026-12-06 20:09:26.794 INFO  [MainThread] FILE WRITE index.json 14364 bytes 4 ms | overall=RUNNING successful=10 failed=0 unprocessed=14
+2026-12-06 20:09:27.144 INFO  [worker_0] [13/24 2401001090700] HTTP GET main page (KoshvaniStatic.aspx) END status=200 bytes=32533 elapsed=1.20s
+2026-12-06 20:09:27.206 INFO  [worker_0] [13/24 2401001090700] HTTP GET grant list (ExpGrant.aspx) START
+2026-12-06 20:09:27.340 INFO  [worker_2] [11/24 2401001090105] HTTP GET scheme list (Extra_plnDept.aspx) END status=200 bytes=729430 elapsed=9.06s redirects=1 final=ExpHead.aspx
+2026-12-06 20:09:28.349 INFO  [worker_0] [13/24 2401001090700] HTTP GET grant list (ExpGrant.aspx) END status=200 bytes=112813 elapsed=1.14s
+2026-12-06 20:09:29.527 INFO  [worker_0] [13/24 2401001090700] HTTP GET scheme list (Extra_plnDept.aspx) START
+2026-12-06 20:09:30.591 INFO  [worker_2] [11/24 2401001090105] HTTP GET scheme report (Extra_plnDept.aspx) START
+2026-12-06 20:09:31.829 INFO  [worker_1] [14/24 2401001090900] Attempt 1/3 START
+2026-12-06 20:09:31.853 INFO  [worker_1] [14/24 2401001090900] HTTP GET main page (KoshvaniStatic.aspx) START
+2026-12-06 20:09:32.886 INFO  [worker_1] [14/24 2401001090900] HTTP GET main page (KoshvaniStatic.aspx) END status=200 bytes=32533 elapsed=1.03s
+2026-12-06 20:09:32.952 INFO  [worker_1] [14/24 2401001090900] HTTP GET grant list (ExpGrant.aspx) START
+2026-12-06 20:09:33.564 INFO  [worker_1] [14/24 2401001090900] HTTP GET grant list (ExpGrant.aspx) END status=200 bytes=112813 elapsed=0.61s
+2026-12-06 20:09:33.815 INFO  [worker_1] [14/24 2401001090900] HTTP GET scheme list (Extra_plnDept.aspx) START
+2026-12-06 20:09:34.693 INFO  [worker_3] [12/24 2401001090300] HTTP GET scheme list (Extra_plnDept.aspx) END status=200 bytes=729430 elapsed=9.22s redirects=1 final=ExpHead.aspx
+2026-12-06 20:09:37.269 INFO  [worker_2] [11/24 2401001090105] HTTP GET scheme report (Extra_plnDept.aspx) END status=200 bytes=174925 elapsed=6.68s redirects=1 final=ExpTreas.aspx
+2026-12-06 20:09:39.269 INFO  [worker_2] [11/24 2401001090105] PARSE report table: columns=9 district_rows=3 fin_year=2026-2027 months={'prev_month': 'November', 'current_month': 'December'}
+2026-12-06 20:09:39.287 INFO  [worker_2] [11/24 2401001090105] VALIDATE ok status=ok rows=3
+2026-12-06 20:09:39.410 INFO  [worker_2] [11/24 2401001090105] FILE WRITE agri-011-2401001090105.json 2149 bytes 95 ms (status=ok, rows=3)
+2026-12-06 20:09:39.432 INFO  [worker_3] [12/24 2401001090300] HTTP GET scheme report (Extra_plnDept.aspx) START
+2026-12-06 20:09:39.441 INFO  [worker_2] [11/24 2401001090105] STATUS UPDATE scheme=2401001090105 status=1 attempts=1 remark='' [crawler_status.json 2366 bytes, 24 ms]
+2026-12-06 20:09:39.443 INFO  [worker_2] [11/24 2401001090105] Attempt 1/3 succeeded in 23.30s
+2026-12-06 20:09:39.444 INFO  [worker_2] [11/24 2401001090105] SCHEME DONE status=1 attempts=1 elapsed=23.33s worker=worker_2
+2026-12-06 20:09:39.447 INFO  [worker_2] [15/24 2401001130104] SCHEME START प्रमोशन ऑफ एग्रीमल्चर मैकेनाइजेशन फार इनसीटू मैनेजमेंट ऑफ क्राप रेजडयू (CRM) (के.60/रा.40-के.+ रा.) (Grant 011) (worker=worker_2)
+2026-12-06 20:09:39.450 INFO  [worker_2] [15/24 2401001130104] Attempt 1/3 START
+2026-12-06 20:09:39.469 INFO  [MainThread] FILE WRITE index.json 14364 bytes 5 ms | overall=RUNNING successful=11 failed=0 unprocessed=13
+2026-12-06 20:09:39.506 INFO  [worker_2] [15/24 2401001130104] HTTP GET main page (KoshvaniStatic.aspx) START
+2026-12-06 20:09:40.199 INFO  [worker_2] [15/24 2401001130104] HTTP GET main page (KoshvaniStatic.aspx) END status=200 bytes=32533 elapsed=0.69s
+2026-12-06 20:09:40.271 INFO  [worker_2] [15/24 2401001130104] HTTP GET grant list (ExpGrant.aspx) START
+2026-12-06 20:09:40.459 INFO  [worker_0] [13/24 2401001090700] HTTP GET scheme list (Extra_plnDept.aspx) END status=200 bytes=729430 elapsed=10.92s redirects=1 final=ExpHead.aspx
+2026-12-06 20:09:40.729 INFO  [worker_2] [15/24 2401001130104] HTTP GET grant list (ExpGrant.aspx) END status=200 bytes=112813 elapsed=0.46s
+2026-12-06 20:09:40.971 INFO  [worker_1] [14/24 2401001090900] HTTP GET scheme list (Extra_plnDept.aspx) END status=200 bytes=729430 elapsed=7.16s redirects=1 final=ExpHead.aspx
+2026-12-06 20:09:44.576 INFO  [worker_2] [15/24 2401001130104] HTTP GET scheme list (Extra_plnDept.aspx) START
+2026-12-06 20:09:52.218 INFO  [worker_2] [15/24 2401001130104] HTTP GET scheme list (Extra_plnDept.aspx) END status=200 bytes=729430 elapsed=7.59s redirects=1 final=ExpHead.aspx
+2026-12-06 20:09:57.001 INFO  [worker_0] [13/24 2401001090700] HTTP GET scheme report (Extra_plnDept.aspx) START
+2026-12-06 20:10:00.752 INFO  [worker_3] [12/24 2401001090300] HTTP GET scheme report (Extra_plnDept.aspx) END status=200 bytes=580916 elapsed=18.65s redirects=1 final=ExpTreas.aspx
+2026-12-06 20:10:06.360 INFO  [worker_0] [13/24 2401001090700] HTTP GET scheme report (Extra_plnDept.aspx) END status=200 bytes=250282 elapsed=5.66s redirects=1 final=ExpTreas.aspx
+2026-12-06 20:10:36.261 INFO  [worker_1] [14/24 2401001090900] HTTP GET scheme report (Extra_plnDept.aspx) START
+2026-12-06 20:10:40.627 INFO  [worker_1] [14/24 2401001090900] HTTP GET scheme report (Extra_plnDept.aspx) END status=200 bytes=118485 elapsed=2.00s redirects=1 final=ExpTreas.aspx
+2026-12-06 20:11:27.740 INFO  [worker_1] [14/24 2401001090900] PARSE report table: columns=9 district_rows=2 fin_year=2026-2027 months={'prev_month': 'November', 'current_month': 'December'}
+2026-12-06 20:11:27.759 INFO  [worker_1] [14/24 2401001090900] VALIDATE ok status=ok rows=2
+2026-12-06 20:11:28.243 INFO  [worker_1] [14/24 2401001090900] FILE WRITE agri-011-2401001090900.json 1510 bytes 410 ms (status=ok, rows=2)
+2026-12-06 20:11:29.874 INFO  [worker_1] [14/24 2401001090900] STATUS UPDATE scheme=2401001090900 status=1 attempts=1 remark='' [crawler_status.json 2366 bytes, 475 ms]
+2026-12-06 20:11:29.891 INFO  [worker_1] [14/24 2401001090900] Attempt 1/3 succeeded in 49.12s
+2026-12-06 20:11:29.903 INFO  [worker_1] [14/24 2401001090900] SCHEME DONE status=1 attempts=1 elapsed=54.17s worker=worker_1
+2026-12-06 20:11:29.905 INFO  [worker_1] [16/24 2401001140101] SCHEME START नेशनल फूड सिक्योरिटी मिशन (ओ0एस0 / टी0बी0ओ0) (के.60/रा.40-के.+ रा.) (Grant 011) (worker=worker_1)
+2026-12-06 20:11:29.911 INFO  [worker_1] [16/24 2401001140101] Attempt 1/3 START
+2026-12-06 20:11:29.990 INFO  [worker_1] [16/24 2401001140101] HTTP GET main page (KoshvaniStatic.aspx) START
+2026-12-06 20:11:30.018 WARNING [worker_1] [16/24 2401001140101] HTTP GET main page (KoshvaniStatic.aspx) FAILED after 0.03s kind=connection-error: ConnectionError: HTTPSConnectionPool(host='koshvani.up.nic.in', port=443): Max retries exceeded with url: KoshvaniStatic.aspx (Caused by NameResolutionError("HTTPSConnection(host='koshvani.up.nic.in', port=443): Failed to resolve 'koshvani.up.nic.in' ([Errno 7] No address associated with hostname)"…
+2026-12-06 20:11:30.019 WARNING [worker_1] [16/24 2401001140101] Attempt 1/3 failed after 0.09s kind=connection-error: ConnectionError: HTTPSConnectionPool(host='koshvani.up.nic.in', port=443): Max retries exceeded with url: KoshvaniStatic.aspx (Caused by NameResolutionError("HTTPSConnection(host='koshvani.up.nic.in', port=443): Failed to resolve 'koshvani.up.nic.in' ([Errno 7] No address associated with hostname)"…
+2026-12-06 20:11:37.488 INFO  [worker_1] [16/24 2401001140101] STATUS UPDATE scheme=2401001140101 status=-1 attempts=1 remark='ConnectionError: HTTPSConnectionPool(host=\'koshvani.up.nic.in\', port=443): Max retries exceeded with url: KoshvaniStatic.aspx (Caused by NameResolutionError("HTTPSConnection(host=\'koshvani.up.nic.in\', port=443): Failed to resolve \'koshvani.up.nic.in\' ([Errno 7] No address associated with hostname)"…' [crawler_status.json 2671 bytes, 782 ms]
+2026-12-06 20:11:37.499 INFO  [worker_1] [16/24 2401001140101] Waiting 14.5 seconds before retry...
+2026-12-06 20:11:43.707 INFO  [worker_0] [13/24 2401001090700] PARSE report table: columns=9 district_rows=5 fin_year=2026-2027 months={'prev_month': 'November', 'current_month': 'December'}
+2026-12-06 20:11:43.716 INFO  [worker_0] [13/24 2401001090700] VALIDATE ok status=ok rows=5
+2026-12-06 20:11:45.568 INFO  [worker_0] [13/24 2401001090700] FILE WRITE agri-011-2401001090700.json 2373 bytes 368 ms (status=ok, rows=5)
+2026-12-06 20:11:46.155 INFO  [worker_0] [13/24 2401001090700] STATUS UPDATE scheme=2401001090700 status=1 attempts=1 remark='' [crawler_status.json 2671 bytes, 356 ms]
+2026-12-06 20:11:46.161 INFO  [MainThread] FILE WRITE index.json 14364 bytes 449 ms | overall=RUNNING successful=12 failed=0 unprocessed=12
+2026-12-06 20:11:46.177 INFO  [worker_0] [13/24 2401001090700] Attempt 1/3 succeeded in 58.58s
+2026-12-06 20:11:46.226 INFO  [worker_0] [13/24 2401001090700] SCHEME DONE status=1 attempts=1 elapsed=64.82s worker=worker_0
+2026-12-06 20:11:46.249 INFO  [worker_0] [17/24 2401001140300] SCHEME START तिलहन बीज मिनीकिट वितरण योजना (Grant 011) (worker=worker_0)
+2026-12-06 20:11:46.256 INFO  [worker_0] [17/24 2401001140300] Start stagger: waiting 2.2s so workers do not hit the portal together
+2026-12-06 20:11:58.563 INFO  [worker_0] [17/24 2401001140300] Attempt 1/3 START
+2026-12-06 20:11:58.616 INFO  [worker_0] [17/24 2401001140300] HTTP GET main page (KoshvaniStatic.aspx) START
+2026-12-06 20:11:58.681 WARNING [worker_0] [17/24 2401001140300] HTTP GET main page (KoshvaniStatic.aspx) FAILED after 0.04s kind=connection-error: ConnectionError: HTTPSConnectionPool(host='koshvani.up.nic.in', port=443): Max retries exceeded with url: KoshvaniStatic.aspx (Caused by NameResolutionError("HTTPSConnection(host='koshvani.up.nic.in', port=443): Failed to resolve 'koshvani.up.nic.in' ([Errno 7] No address associated with hostname)"…
+2026-12-06 20:11:58.699 WARNING [worker_0] [17/24 2401001140300] Attempt 1/3 failed after 0.13s kind=connection-error: ConnectionError: HTTPSConnectionPool(host='koshvani.up.nic.in', port=443): Max retries exceeded with url: KoshvaniStatic.aspx (Caused by NameResolutionError("HTTPSConnection(host='koshvani.up.nic.in', port=443): Failed to resolve 'koshvani.up.nic.in' ([Errno 7] No address associated with hostname)"…
+2026-12-06 20:11:58.790 INFO  [MainThread] FILE WRITE index.json 14365 bytes 223 ms | overall=RUNNING successful=13 failed=1 unprocessed=10
+2026-12-06 20:11:58.861 INFO  [worker_0] [17/24 2401001140300] STATUS UPDATE scheme=2401001140300 status=-1 attempts=1 remark='ConnectionError: HTTPSConnectionPool(host=\'koshvani.up.nic.in\', port=443): Max retries exceeded with url: KoshvaniStatic.aspx (Caused by NameResolutionError("HTTPSConnection(host=\'koshvani.up.nic.in\', port=443): Failed to resolve \'koshvani.up.nic.in\' ([Errno 7] No address associated with hostname)"…' [crawler_status.json 2976 bytes, 161 ms]
+2026-12-06 20:11:58.872 INFO  [worker_0] [17/24 2401001140300] Waiting 12.8 seconds before retry...
+2026-12-06 20:12:00.692 INFO  [worker_2] [15/24 2401001130104] HTTP GET scheme report (Extra_plnDept.aspx) START
+2026-12-06 20:12:29.782 INFO  [worker_3] [12/24 2401001090300] PARSE report table: columns=9 district_rows=15 fin_year=2026-2027 months={'prev_month': 'November', 'current_month': 'December'}
+2026-12-06 20:12:29.783 INFO  [worker_3] [12/24 2401001090300] VALIDATE ok status=ok rows=15
+2026-12-06 20:12:29.797 INFO  [worker_3] [12/24 2401001090300] FILE WRITE agri-011-2401001090300.json 4491 bytes 8 ms (status=ok, rows=15)
+2026-12-06 20:12:29.800 INFO  [worker_3] [12/24 2401001090300] STATUS UPDATE scheme=2401001090300 status=1 attempts=1 remark='' [crawler_status.json 2976 bytes, 2 ms]
+2026-12-06 20:12:29.801 INFO  [worker_3] [12/24 2401001090300] Attempt 1/3 succeeded in 68.79s
+2026-12-06 20:12:29.801 INFO  [worker_3] [12/24 2401001090300] SCHEME DONE status=1 attempts=1 elapsed=71.95s worker=worker_3
+2026-12-06 20:12:29.801 INFO  [worker_3] [18/24 2401008000203] SCHEME START कृषि विकास योजनायें (के.60/रा.40-के.) (Grant 011) (worker=worker_3)
+2026-12-06 20:12:29.802 INFO  [worker_3] [18/24 2401008000203] Start stagger: waiting 3.0s so workers do not hit the portal together
+2026-12-06 20:12:29.835 INFO  [MainThread] FILE WRITE index.json 14365 bytes 6 ms | overall=RUNNING successful=14 failed=2 unprocessed=8
+2026-12-06 20:13:17.866 INFO  [worker_3] [18/24 2401008000203] Attempt 1/3 START
+2026-12-06 20:13:17.891 INFO  [worker_3] [18/24 2401008000203] HTTP GET main page (KoshvaniStatic.aspx) START
+2026-12-06 20:13:17.898 WARNING [worker_3] [18/24 2401008000203] HTTP GET main page (KoshvaniStatic.aspx) FAILED after 0.01s kind=connection-error: ConnectionError: HTTPSConnectionPool(host='koshvani.up.nic.in', port=443): Max retries exceeded with url: KoshvaniStatic.aspx (Caused by NameResolutionError("HTTPSConnection(host='koshvani.up.nic.in', port=443): Failed to resolve 'koshvani.up.nic.in' ([Errno 7] No address associated with hostname)"…
+2026-12-06 20:13:17.899 WARNING [worker_3] [18/24 2401008000203] Attempt 1/3 failed after 0.03s kind=connection-error: ConnectionError: HTTPSConnectionPool(host='koshvani.up.nic.in', port=443): Max retries exceeded with url: KoshvaniStatic.aspx (Caused by NameResolutionError("HTTPSConnection(host='koshvani.up.nic.in', port=443): Failed to resolve 'koshvani.up.nic.in' ([Errno 7] No address associated with hostname)"…
+2026-12-06 20:13:17.980 INFO  [worker_3] [18/24 2401008000203] STATUS UPDATE scheme=2401008000203 status=-1 attempts=1 remark='ConnectionError: HTTPSConnectionPool(host=\'koshvani.up.nic.in\', port=443): Max retries exceeded with url: KoshvaniStatic.aspx (Caused by NameResolutionError("HTTPSConnection(host=\'koshvani.up.nic.in\', port=443): Failed to resolve \'koshvani.up.nic.in\' ([Errno 7] No address associated with hostname)"…' [crawler_status.json 3281 bytes, 81 ms]
+2026-12-06 20:13:17.981 INFO  [worker_3] [18/24 2401008000203] Waiting 14.2 seconds before retry...
+2026-12-06 20:14:03.088 INFO  [worker_1] [16/24 2401001140101] Start stagger: waiting 1.6s so workers do not hit the portal together
+2026-12-06 20:14:20.400 INFO  [worker_1] [16/24 2401001140101] Attempt 2/3 START
+2026-12-06 20:14:20.453 INFO  [worker_1] [16/24 2401001140101] HTTP GET main page (KoshvaniStatic.aspx) START
+2026-12-06 20:14:20.460 WARNING [worker_1] [16/24 2401001140101] HTTP GET main page (KoshvaniStatic.aspx) FAILED after 0.01s kind=connection-error: ConnectionError: HTTPSConnectionPool(host='koshvani.up.nic.in', port=443): Max retries exceeded with url: KoshvaniStatic.aspx (Caused by NameResolutionError("HTTPSConnection(host='koshvani.up.nic.in', port=443): Failed to resolve 'koshvani.up.nic.in' ([Errno 7] No address associated with hostname)"…
+2026-12-06 20:14:20.462 WARNING [worker_1] [16/24 2401001140101] Attempt 2/3 failed after 0.06s kind=connection-error: ConnectionError: HTTPSConnectionPool(host='koshvani.up.nic.in', port=443): Max retries exceeded with url: KoshvaniStatic.aspx (Caused by NameResolutionError("HTTPSConnection(host='koshvani.up.nic.in', port=443): Failed to resolve 'koshvani.up.nic.in' ([Errno 7] No address associated with hostname)"…
+2026-12-06 20:14:20.477 INFO  [worker_1] [16/24 2401001140101] STATUS UPDATE scheme=2401001140101 status=-1 attempts=2 remark='ConnectionError: HTTPSConnectionPool(host=\'koshvani.up.nic.in\', port=443): Max retries exceeded with url: KoshvaniStatic.aspx (Caused by NameResolutionError("HTTPSConnection(host=\'koshvani.up.nic.in\', port=443): Failed to resolve \'koshvani.up.nic.in\' ([Errno 7] No address associated with hostname)"…' [crawler_status.json 3281 bytes, 14 ms]
+2026-12-06 20:14:20.478 INFO  [worker_1] [16/24 2401001140101] Waiting 24.2 seconds before retry...
+2026-12-06 20:14:22.044 INFO  [worker_0] [17/24 2401001140300] Start stagger: waiting 3.0s so workers do not hit the portal together
+2026-12-06 20:14:25.041 INFO  [worker_0] [17/24 2401001140300] Attempt 2/3 START
+2026-12-06 20:14:25.090 INFO  [worker_0] [17/24 2401001140300] HTTP GET main page (KoshvaniStatic.aspx) START
+2026-12-06 20:14:25.096 WARNING [worker_0] [17/24 2401001140300] HTTP GET main page (KoshvaniStatic.aspx) FAILED after 0.00s kind=connection-error: ConnectionError: HTTPSConnectionPool(host='koshvani.up.nic.in', port=443): Max retries exceeded with url: KoshvaniStatic.aspx (Caused by NameResolutionError("HTTPSConnection(host='koshvani.up.nic.in', port=443): Failed to resolve 'koshvani.up.nic.in' ([Errno 7] No address associated with hostname)"…
+2026-12-06 20:14:25.097 WARNING [worker_0] [17/24 2401001140300] Attempt 2/3 failed after 0.05s kind=connection-error: ConnectionError: HTTPSConnectionPool(host='koshvani.up.nic.in', port=443): Max retries exceeded with url: KoshvaniStatic.aspx (Caused by NameResolutionError("HTTPSConnection(host='koshvani.up.nic.in', port=443): Failed to resolve 'koshvani.up.nic.in' ([Errno 7] No address associated with hostname)"…
+2026-12-06 20:14:25.105 INFO  [worker_0] [17/24 2401001140300] STATUS UPDATE scheme=2401001140300 status=-1 attempts=2 remark='ConnectionError: HTTPSConnectionPool(host=\'koshvani.up.nic.in\', port=443): Max retries exceeded with url: KoshvaniStatic.aspx (Caused by NameResolutionError("HTTPSConnection(host=\'koshvani.up.nic.in\', port=443): Failed to resolve \'koshvani.up.nic.in\' ([Errno 7] No address associated with hostname)"…' [crawler_status.json 3281 bytes, 7 ms]
+2026-12-06 20:14:25.106 INFO  [worker_0] [17/24 2401001140300] Waiting 22.5 seconds before retry...
+2026-12-06 20:15:34.943 INFO  [worker_3] [18/24 2401008000203] Start stagger: waiting 1.4s so workers do not hit the portal together
+2026-12-06 20:16:05.800 INFO  [worker_3] [18/24 2401008000203] Attempt 2/3 START
+2026-12-06 20:16:05.826 INFO  [worker_3] [18/24 2401008000203] HTTP GET main page (KoshvaniStatic.aspx) START
+2026-12-06 20:16:05.833 WARNING [worker_3] [18/24 2401008000203] HTTP GET main page (KoshvaniStatic.aspx) FAILED after 0.01s kind=connection-error: ConnectionError: HTTPSConnectionPool(host='koshvani.up.nic.in', port=443): Max retries exceeded with url: KoshvaniStatic.aspx (Caused by NameResolutionError("HTTPSConnection(host='koshvani.up.nic.in', port=443): Failed to resolve 'koshvani.up.nic.in' ([Errno 7] No address associated with hostname)"…
+2026-12-06 20:16:05.834 WARNING [worker_3] [18/24 2401008000203] Attempt 2/3 failed after 0.03s kind=connection-error: ConnectionError: HTTPSConnectionPool(host='koshvani.up.nic.in', port=443): Max retries exceeded with url: KoshvaniStatic.aspx (Caused by NameResolutionError("HTTPSConnection(host='koshvani.up.nic.in', port=443): Failed to resolve 'koshvani.up.nic.in' ([Errno 7] No address associated with hostname)"…
+2026-12-06 20:16:05.913 INFO  [worker_3] [18/24 2401008000203] STATUS UPDATE scheme=2401008000203 status=-1 attempts=2 remark='ConnectionError: HTTPSConnectionPool(host=\'koshvani.up.nic.in\', port=443): Max retries exceeded with url: KoshvaniStatic.aspx (Caused by NameResolutionError("HTTPSConnection(host=\'koshvani.up.nic.in\', port=443): Failed to resolve \'koshvani.up.nic.in\' ([Errno 7] No address associated with hostname)"…' [crawler_status.json 3281 bytes, 79 ms]
+2026-12-06 20:16:05.914 INFO  [worker_3] [18/24 2401008000203] Waiting 25.4 seconds before retry...
+2026-12-06 20:18:12.772 INFO  [worker_1] [16/24 2401001140101] Attempt 3/3 START
+2026-12-06 20:18:12.797 INFO  [worker_1] [16/24 2401001140101] HTTP GET main page (KoshvaniStatic.aspx) START
+2026-12-06 20:18:12.804 WARNING [worker_1] [16/24 2401001140101] HTTP GET main page (KoshvaniStatic.aspx) FAILED after 0.01s kind=connection-error: ConnectionError: HTTPSConnectionPool(host='koshvani.up.nic.in', port=443): Max retries exceeded with url: KoshvaniStatic.aspx (Caused by NameResolutionError("HTTPSConnection(host='koshvani.up.nic.in', port=443): Failed to resolve 'koshvani.up.nic.in' ([Errno 7] No address associated with hostname)"…
+2026-12-06 20:18:12.806 WARNING [worker_1] [16/24 2401001140101] Attempt 3/3 failed after 0.03s kind=connection-error: ConnectionError: HTTPSConnectionPool(host='koshvani.up.nic.in', port=443): Max retries exceeded with url: KoshvaniStatic.aspx (Caused by NameResolutionError("HTTPSConnection(host='koshvani.up.nic.in', port=443): Failed to resolve 'koshvani.up.nic.in' ([Errno 7] No address associated with hostname)"…
+2026-12-06 20:18:12.809 INFO  [worker_1] [16/24 2401001140101] STATUS UPDATE scheme=2401001140101 status=-1 attempts=3 remark='ConnectionError: HTTPSConnectionPool(host=\'koshvani.up.nic.in\', port=443): Max retries exceeded with url: KoshvaniStatic.aspx (Caused by NameResolutionError("HTTPSConnection(host=\'koshvani.up.nic.in\', port=443): Failed to resolve \'koshvani.up.nic.in\' ([Errno 7] No address associated with hostname)"…' [crawler_status.json 3281 bytes, 3 ms]
+2026-12-06 20:18:12.810 WARNING [worker_1] [16/24 2401001140101] KEEPING last good data for agri-011-2401001140101 (from 2026-12-05T18:26:10+00:00); the failure is only recorded in crawler_status.json
+2026-12-06 20:18:12.811 INFO  [worker_1] [16/24 2401001140101] FINAL STATUS: FAILED after 3 attempts
+2026-12-06 20:18:12.811 WARNING [worker_1] [16/24 2401001140101] SCHEME DONE status=-1 attempts=3 elapsed=41.65s worker=worker_1
+2026-12-06 20:18:12.812 INFO  [worker_1] [19/24 2401008000400] SCHEME START कृषि क्षेत्र की क्षमता एवं कौशल विकास तथा उत्पादन वृद्धि की योजना (Grant 011) (worker=worker_1)
+2026-12-06 20:18:12.812 INFO  [worker_1] [19/24 2401008000400] Start stagger: waiting 4.3s so workers do not hit the portal together
+2026-12-06 20:18:12.830 INFO  [MainThread] FILE WRITE index.json 14366 bytes 5 ms | overall=RUNNING successful=14 failed=3 unprocessed=7
+2026-12-06 20:18:16.919 INFO  [worker_0] [17/24 2401001140300] Start stagger: waiting 6.9s so workers do not hit the portal together
+2026-12-06 20:18:39.070 INFO  [worker_1] [19/24 2401008000400] Attempt 1/3 START
+2026-12-06 20:18:39.095 INFO  [worker_1] [19/24 2401008000400] HTTP GET main page (KoshvaniStatic.aspx) START
+2026-12-06 20:18:39.100 WARNING [worker_1] [19/24 2401008000400] HTTP GET main page (KoshvaniStatic.aspx) FAILED after 0.00s kind=connection-error: ConnectionError: HTTPSConnectionPool(host='koshvani.up.nic.in', port=443): Max retries exceeded with url: KoshvaniStatic.aspx (Caused by NameResolutionError("HTTPSConnection(host='koshvani.up.nic.in', port=443): Failed to resolve 'koshvani.up.nic.in' ([Errno 7] No address associated with hostname)"…
+2026-12-06 20:18:39.101 WARNING [worker_1] [19/24 2401008000400] Attempt 1/3 failed after 0.03s kind=connection-error: ConnectionError: HTTPSConnectionPool(host='koshvani.up.nic.in', port=443): Max retries exceeded with url: KoshvaniStatic.aspx (Caused by NameResolutionError("HTTPSConnection(host='koshvani.up.nic.in', port=443): Failed to resolve 'koshvani.up.nic.in' ([Errno 7] No address associated with hostname)"…
+2026-12-06 20:18:39.180 INFO  [worker_1] [19/24 2401008000400] STATUS UPDATE scheme=2401008000400 status=-1 attempts=1 remark='ConnectionError: HTTPSConnectionPool(host=\'koshvani.up.nic.in\', port=443): Max retries exceeded with url: KoshvaniStatic.aspx (Caused by NameResolutionError("HTTPSConnection(host=\'koshvani.up.nic.in\', port=443): Failed to resolve \'koshvani.up.nic.in\' ([Errno 7] No address associated with hostname)"…' [crawler_status.json 3586 bytes, 78 ms]
+2026-12-06 20:18:39.181 INFO  [worker_1] [19/24 2401008000400] Waiting 7.4 seconds before retry...
+2026-12-06 20:20:08.758 INFO  [worker_0] [17/24 2401001140300] Attempt 3/3 START
+2026-12-06 20:20:08.783 INFO  [worker_0] [17/24 2401001140300] HTTP GET main page (KoshvaniStatic.aspx) START
+2026-12-06 20:20:08.790 WARNING [worker_0] [17/24 2401001140300] HTTP GET main page (KoshvaniStatic.aspx) FAILED after 0.01s kind=connection-error: ConnectionError: HTTPSConnectionPool(host='koshvani.up.nic.in', port=443): Max retries exceeded with url: KoshvaniStatic.aspx (Caused by NameResolutionError("HTTPSConnection(host='koshvani.up.nic.in', port=443): Failed to resolve 'koshvani.up.nic.in' ([Errno 7] No address associated with hostname)"…
+2026-12-06 20:20:08.791 WARNING [worker_0] [17/24 2401001140300] Attempt 3/3 failed after 0.03s kind=connection-error: ConnectionError: HTTPSConnectionPool(host='koshvani.up.nic.in', port=443): Max retries exceeded with url: KoshvaniStatic.aspx (Caused by NameResolutionError("HTTPSConnection(host='koshvani.up.nic.in', port=443): Failed to resolve 'koshvani.up.nic.in' ([Errno 7] No address associated with hostname)"…
+2026-12-06 20:20:08.871 INFO  [worker_0] [17/24 2401001140300] STATUS UPDATE scheme=2401001140300 status=-1 attempts=3 remark='ConnectionError: HTTPSConnectionPool(host=\'koshvani.up.nic.in\', port=443): Max retries exceeded with url: KoshvaniStatic.aspx (Caused by NameResolutionError("HTTPSConnection(host=\'koshvani.up.nic.in\', port=443): Failed to resolve \'koshvani.up.nic.in\' ([Errno 7] No address associated with hostname)"…' [crawler_status.json 3586 bytes, 79 ms]
+2026-12-06 20:20:08.873 WARNING [worker_0] [17/24 2401001140300] KEEPING last good data for agri-011-2401001140300 (from 2026-12-05T18:26:21+00:00); the failure is only recorded in crawler_status.json
+2026-12-06 20:20:08.874 INFO  [worker_0] [17/24 2401001140300] FINAL STATUS: FAILED after 3 attempts
+2026-12-06 20:20:08.874 WARNING [worker_0] [17/24 2401001140300] SCHEME DONE status=-1 attempts=3 elapsed=48.09s worker=worker_0
+2026-12-06 20:20:08.874 INFO  [worker_0] [20/24 2402001020109] SCHEME START नेशनल प्रोजेक्ट ऑन स्वायल हेल्थ फर्टिलिटी (के.60/रा.40-के.+ रा.) (Grant 011) (worker=worker_0)
+2026-12-06 20:20:08.875 INFO  [worker_0] [20/24 2402001020109] Start stagger: waiting 5.1s so workers do not hit the portal together
+2026-12-06 20:20:10.485 INFO  [MainThread] FILE WRITE index.json 14367 bytes 80 ms | overall=RUNNING successful=14 failed=4 unprocessed=6
+2026-12-06 20:20:39.574 INFO  [worker_3] [18/24 2401008000203] Start stagger: waiting 8.4s so workers do not hit the portal together
+2026-12-06 20:20:41.943 INFO  [worker_1] [19/24 2401008000400] Start stagger: waiting 12.9s so workers do not hit the portal together
+2026-12-06 20:21:42.665 INFO  [worker_0] [20/24 2402001020109] Attempt 1/3 START
+2026-12-06 20:21:42.690 INFO  [worker_0] [20/24 2402001020109] HTTP GET main page (KoshvaniStatic.aspx) START
+2026-12-06 20:21:42.696 WARNING [worker_0] [20/24 2402001020109] HTTP GET main page (KoshvaniStatic.aspx) FAILED after 0.01s kind=connection-error: ConnectionError: HTTPSConnectionPool(host='koshvani.up.nic.in', port=443): Max retries exceeded with url: KoshvaniStatic.aspx (Caused by NameResolutionError("HTTPSConnection(host='koshvani.up.nic.in', port=443): Failed to resolve 'koshvani.up.nic.in' ([Errno 7] No address associated with hostname)"…
+2026-12-06 20:21:42.698 WARNING [worker_0] [20/24 2402001020109] Attempt 1/3 failed after 0.03s kind=connection-error: ConnectionError: HTTPSConnectionPool(host='koshvani.up.nic.in', port=443): Max retries exceeded with url: KoshvaniStatic.aspx (Caused by NameResolutionError("HTTPSConnection(host='koshvani.up.nic.in', port=443): Failed to resolve 'koshvani.up.nic.in' ([Errno 7] No address associated with hostname)"…
+2026-12-06 20:21:42.779 INFO  [worker_0] [20/24 2402001020109] STATUS UPDATE scheme=2402001020109 status=-1 attempts=1 remark='ConnectionError: HTTPSConnectionPool(host=\'koshvani.up.nic.in\', port=443): Max retries exceeded with url: KoshvaniStatic.aspx (Caused by NameResolutionError("HTTPSConnection(host=\'koshvani.up.nic.in\', port=443): Failed to resolve \'koshvani.up.nic.in\' ([Errno 7] No address associated with hostname)"…' [crawler_status.json 3891 bytes, 81 ms]
+2026-12-06 20:21:42.780 INFO  [worker_0] [20/24 2402001020109] Waiting 13.4 seconds before retry...
+2026-12-06 20:22:35.933 INFO  [worker_3] [18/24 2401008000203] Attempt 3/3 START
+2026-12-06 20:22:35.957 INFO  [worker_3] [18/24 2401008000203] HTTP GET main page (KoshvaniStatic.aspx) START
+2026-12-06 20:22:35.963 WARNING [worker_3] [18/24 2401008000203] HTTP GET main page (KoshvaniStatic.aspx) FAILED after 0.00s kind=connection-error: ConnectionError: HTTPSConnectionPool(host='koshvani.up.nic.in', port=443): Max retries exceeded with url: KoshvaniStatic.aspx (Caused by NameResolutionError("HTTPSConnection(host='koshvani.up.nic.in', port=443): Failed to resolve 'koshvani.up.nic.in' ([Errno 7] No address associated with hostname)"…
+2026-12-06 20:22:35.965 WARNING [worker_3] [18/24 2401008000203] Attempt 3/3 failed after 0.03s kind=connection-error: ConnectionError: HTTPSConnectionPool(host='koshvani.up.nic.in', port=443): Max retries exceeded with url: KoshvaniStatic.aspx (Caused by NameResolutionError("HTTPSConnection(host='koshvani.up.nic.in', port=443): Failed to resolve 'koshvani.up.nic.in' ([Errno 7] No address associated with hostname)"…
+2026-12-06 20:22:36.046 INFO  [worker_3] [18/24 2401008000203] STATUS UPDATE scheme=2401008000203 status=-1 attempts=3 remark='ConnectionError: HTTPSConnectionPool(host=\'koshvani.up.nic.in\', port=443): Max retries exceeded with url: KoshvaniStatic.aspx (Caused by NameResolutionError("HTTPSConnection(host=\'koshvani.up.nic.in\', port=443): Failed to resolve \'koshvani.up.nic.in\' ([Errno 7] No address associated with hostname)"…' [crawler_status.json 3891 bytes, 80 ms]
+2026-12-06 20:22:36.047 WARNING [worker_3] [18/24 2401008000203] KEEPING last good data for agri-011-2401008000203 (from 2026-12-05T18:26:26+00:00); the failure is only recorded in crawler_status.json
+2026-12-06 20:22:36.048 INFO  [worker_3] [18/24 2401008000203] FINAL STATUS: FAILED after 3 attempts
+2026-12-06 20:22:36.048 WARNING [worker_3] [18/24 2401008000203] SCHEME DONE status=-1 attempts=3 elapsed=52.97s worker=worker_3
+2026-12-06 20:22:36.048 INFO  [worker_3] [21/24 2402001020111] SCHEME START नेशनल मिशन ऑन नेचुरल फार्मिग (के.60/रा.40-के.+ रा.) (Grant 011) (worker=worker_3)
+2026-12-06 20:22:36.049 INFO  [worker_3] [21/24 2402001020111] Start stagger: waiting 10.6s so workers do not hit the portal together
+2026-12-06 20:22:36.067 INFO  [MainThread] FILE WRITE index.json 14368 bytes 5 ms | overall=RUNNING successful=14 failed=5 unprocessed=5
+2026-12-06 20:23:47.808 INFO  [worker_1] [19/24 2401008000400] Attempt 2/3 START
+2026-12-06 20:23:47.833 INFO  [worker_1] [19/24 2401008000400] HTTP GET main page (KoshvaniStatic.aspx) START
+2026-12-06 20:23:47.840 WARNING [worker_1] [19/24 2401008000400] HTTP GET main page (KoshvaniStatic.aspx) FAILED after 0.01s kind=connection-error: ConnectionError: HTTPSConnectionPool(host='koshvani.up.nic.in', port=443): Max retries exceeded with url: KoshvaniStatic.aspx (Caused by NameResolutionError("HTTPSConnection(host='koshvani.up.nic.in', port=443): Failed to resolve 'koshvani.up.nic.in' ([Errno 7] No address associated with hostname)"…
+2026-12-06 20:23:47.841 WARNING [worker_1] [19/24 2401008000400] Attempt 2/3 failed after 0.03s kind=connection-error: ConnectionError: HTTPSConnectionPool(host='koshvani.up.nic.in', port=443): Max retries exceeded with url: KoshvaniStatic.aspx (Caused by NameResolutionError("HTTPSConnection(host='koshvani.up.nic.in', port=443): Failed to resolve 'koshvani.up.nic.in' ([Errno 7] No address associated with hostname)"…
+2026-12-06 20:23:47.922 INFO  [worker_1] [19/24 2401008000400] STATUS UPDATE scheme=2401008000400 status=-1 attempts=2 remark='ConnectionError: HTTPSConnectionPool(host=\'koshvani.up.nic.in\', port=443): Max retries exceeded with url: KoshvaniStatic.aspx (Caused by NameResolutionError("HTTPSConnection(host=\'koshvani.up.nic.in\', port=443): Failed to resolve \'koshvani.up.nic.in\' ([Errno 7] No address associated with hostname)"…' [crawler_status.json 3891 bytes, 80 ms]
+2026-12-06 20:23:47.924 INFO  [worker_1] [19/24 2401008000400] Waiting 29.6 seconds before retry...
+2026-12-06 20:23:51.053 INFO  [worker_0] [20/24 2402001020109] Start stagger: waiting 6.1s so workers do not hit the portal together
+2026-12-06 20:23:53.059 INFO  [worker_3] [21/24 2402001020111] Attempt 1/3 START
+2026-12-06 20:24:10.344 INFO  [worker_3] [21/24 2402001020111] HTTP GET main page (KoshvaniStatic.aspx) START
+2026-12-06 20:24:10.350 WARNING [worker_3] [21/24 2402001020111] HTTP GET main page (KoshvaniStatic.aspx) FAILED after 0.00s kind=connection-error: ConnectionError: HTTPSConnectionPool(host='koshvani.up.nic.in', port=443): Max retries exceeded with url: KoshvaniStatic.aspx (Caused by NameResolutionError("HTTPSConnection(host='koshvani.up.nic.in', port=443): Failed to resolve 'koshvani.up.nic.in' ([Errno 7] No address associated with hostname)"…
+2026-12-06 20:24:10.352 WARNING [worker_3] [21/24 2402001020111] Attempt 1/3 failed after 0.26s kind=connection-error: ConnectionError: HTTPSConnectionPool(host='koshvani.up.nic.in', port=443): Max retries exceeded with url: KoshvaniStatic.aspx (Caused by NameResolutionError("HTTPSConnection(host='koshvani.up.nic.in', port=443): Failed to resolve 'koshvani.up.nic.in' ([Errno 7] No address associated with hostname)"…
+2026-12-06 20:24:10.433 INFO  [worker_3] [21/24 2402001020111] STATUS UPDATE scheme=2402001020111 status=-1 attempts=1 remark='ConnectionError: HTTPSConnectionPool(host=\'koshvani.up.nic.in\', port=443): Max retries exceeded with url: KoshvaniStatic.aspx (Caused by NameResolutionError("HTTPSConnection(host=\'koshvani.up.nic.in\', port=443): Failed to resolve \'koshvani.up.nic.in\' ([Errno 7] No address associated with hostname)"…' [crawler_status.json 4196 bytes, 80 ms]
+2026-12-06 20:24:10.434 INFO  [worker_3] [21/24 2402001020111] Waiting 13.2 seconds before retry...
+2026-12-06 20:24:15.588 WARNING [worker_2] [15/24 2401001130104] HTTP GET scheme report (Extra_plnDept.aspx) FAILED after 66.69s kind=timeout: ReadTimeout: HTTPSConnectionPool(host='koshvani.up.nic.in', port=443): Read timed out. (read timeout=45)
+2026-12-06 20:24:15.594 WARNING [worker_2] [15/24 2401001130104] Attempt 1/3 failed after 115.46s kind=timeout: ReadTimeout: HTTPSConnectionPool(host='koshvani.up.nic.in', port=443): Read timed out. (read timeout=45)
+2026-12-06 20:24:15.679 INFO  [worker_2] [15/24 2401001130104] STATUS UPDATE scheme=2401001130104 status=-1 attempts=1 remark="ReadTimeout: HTTPSConnectionPool(host='koshvani.up.nic.in', port=443): Read timed out. (read timeout=45)" [crawler_status.json 4301 bytes, 81 ms]
+2026-12-06 20:24:15.681 INFO  [worker_2] [15/24 2401001130104] Waiting 13.5 seconds before retry...
+2026-12-06 20:24:46.652 INFO  [worker_0] [20/24 2402001020109] Attempt 2/3 START
+2026-12-06 20:24:46.677 INFO  [worker_0] [20/24 2402001020109] HTTP GET main page (KoshvaniStatic.aspx) START
+2026-12-06 20:24:46.684 WARNING [worker_0] [20/24 2402001020109] HTTP GET main page (KoshvaniStatic.aspx) FAILED after 0.01s kind=connection-error: ConnectionError: HTTPSConnectionPool(host='koshvani.up.nic.in', port=443): Max retries exceeded with url: KoshvaniStatic.aspx (Caused by NameResolutionError("HTTPSConnection(host='koshvani.up.nic.in', port=443): Failed to resolve 'koshvani.up.nic.in' ([Errno 7] No address associated with hostname)"…
+2026-12-06 20:24:46.685 WARNING [worker_0] [20/24 2402001020109] Attempt 2/3 failed after 0.03s kind=connection-error: ConnectionError: HTTPSConnectionPool(host='koshvani.up.nic.in', port=443): Max retries exceeded with url: KoshvaniStatic.aspx (Caused by NameResolutionError("HTTPSConnection(host='koshvani.up.nic.in', port=443): Failed to resolve 'koshvani.up.nic.in' ([Errno 7] No address associated with hostname)"…
+2026-12-06 20:24:46.766 INFO  [worker_0] [20/24 2402001020109] STATUS UPDATE scheme=2402001020109 status=-1 attempts=2 remark='ConnectionError: HTTPSConnectionPool(host=\'koshvani.up.nic.in\', port=443): Max retries exceeded with url: KoshvaniStatic.aspx (Caused by NameResolutionError("HTTPSConnection(host=\'koshvani.up.nic.in\', port=443): Failed to resolve \'koshvani.up.nic.in\' ([Errno 7] No address associated with hostname)"…' [crawler_status.json 4301 bytes, 80 ms]
+2026-12-06 20:24:46.767 INFO  [worker_0] [20/24 2402001020109] Waiting 27.9 seconds before retry...
+2026-12-06 20:27:21.301 INFO  [worker_3] [21/24 2402001020111] Attempt 2/3 START
+2026-12-06 20:27:21.326 INFO  [worker_3] [21/24 2402001020111] HTTP GET main page (KoshvaniStatic.aspx) START
+2026-12-06 20:27:21.333 WARNING [worker_3] [21/24 2402001020111] HTTP GET main page (KoshvaniStatic.aspx) FAILED after 0.01s kind=connection-error: ConnectionError: HTTPSConnectionPool(host='koshvani.up.nic.in', port=443): Max retries exceeded with url: KoshvaniStatic.aspx (Caused by NameResolutionError("HTTPSConnection(host='koshvani.up.nic.in', port=443): Failed to resolve 'koshvani.up.nic.in' ([Errno 7] No address associated with hostname)"…
+2026-12-06 20:27:21.334 WARNING [worker_3] [21/24 2402001020111] Attempt 2/3 failed after 0.03s kind=connection-error: ConnectionError: HTTPSConnectionPool(host='koshvani.up.nic.in', port=443): Max retries exceeded with url: KoshvaniStatic.aspx (Caused by NameResolutionError("HTTPSConnection(host='koshvani.up.nic.in', port=443): Failed to resolve 'koshvani.up.nic.in' ([Errno 7] No address associated with hostname)"…
+2026-12-06 20:27:21.371 INFO  [worker_3] [21/24 2402001020111] STATUS UPDATE scheme=2402001020111 status=-1 attempts=2 remark='ConnectionError: HTTPSConnectionPool(host=\'koshvani.up.nic.in\', port=443): Max retries exceeded with url: KoshvaniStatic.aspx (Caused by NameResolutionError("HTTPSConnection(host=\'koshvani.up.nic.in\', port=443): Failed to resolve \'koshvani.up.nic.in\' ([Errno 7] No address associated with hostname)"…' [crawler_status.json 4301 bytes, 36 ms]
+2026-12-06 20:27:21.372 INFO  [worker_3] [21/24 2402001020111] Waiting 16.6 seconds before retry...
+2026-12-06 20:27:52.044 INFO  [worker_2] [15/24 2401001130104] Start stagger: waiting 3.6s so workers do not hit the portal together
+2026-12-06 20:28:35.743 INFO  [worker_2] [15/24 2401001130104] Attempt 2/3 START
+2026-12-06 20:28:35.793 INFO  [worker_2] [15/24 2401001130104] HTTP GET main page (KoshvaniStatic.aspx) START
+2026-12-06 20:28:35.799 WARNING [worker_2] [15/24 2401001130104] HTTP GET main page (KoshvaniStatic.aspx) FAILED after 0.01s kind=connection-error: ConnectionError: HTTPSConnectionPool(host='koshvani.up.nic.in', port=443): Max retries exceeded with url: KoshvaniStatic.aspx (Caused by NameResolutionError("HTTPSConnection(host='koshvani.up.nic.in', port=443): Failed to resolve 'koshvani.up.nic.in' ([Errno 7] No address associated with hostname)"…
+2026-12-06 20:28:35.801 WARNING [worker_2] [15/24 2401001130104] Attempt 2/3 failed after 0.06s kind=connection-error: ConnectionError: HTTPSConnectionPool(host='koshvani.up.nic.in', port=443): Max retries exceeded with url: KoshvaniStatic.aspx (Caused by NameResolutionError("HTTPSConnection(host='koshvani.up.nic.in', port=443): Failed to resolve 'koshvani.up.nic.in' ([Errno 7] No address associated with hostname)"…
+2026-12-06 20:28:35.809 INFO  [worker_2] [15/24 2401001130104] STATUS UPDATE scheme=2401001130104 status=-1 attempts=2 remark='ConnectionError: HTTPSConnectionPool(host=\'koshvani.up.nic.in\', port=443): Max retries exceeded with url: KoshvaniStatic.aspx (Caused by NameResolutionError("HTTPSConnection(host=\'koshvani.up.nic.in\', port=443): Failed to resolve \'koshvani.up.nic.in\' ([Errno 7] No address associated with hostname)"…' [crawler_status.json 4501 bytes, 8 ms]
+2026-12-06 20:28:35.810 INFO  [worker_2] [15/24 2401001130104] Waiting 29.3 seconds before retry...
+2026-12-06 20:30:06.572 INFO  [worker_1] [19/24 2401008000400] Start stagger: waiting 0.0s so workers do not hit the portal together
+2026-12-06 20:30:06.577 INFO  [worker_1] [19/24 2401008000400] Attempt 3/3 START
+2026-12-06 20:30:06.601 INFO  [worker_1] [19/24 2401008000400] HTTP GET main page (KoshvaniStatic.aspx) START
+2026-12-06 20:30:06.668 WARNING [worker_1] [19/24 2401008000400] HTTP GET main page (KoshvaniStatic.aspx) FAILED after 0.07s kind=connection-error: ConnectionError: HTTPSConnectionPool(host='koshvani.up.nic.in', port=443): Max retries exceeded with url: KoshvaniStatic.aspx (Caused by NameResolutionError("HTTPSConnection(host='koshvani.up.nic.in', port=443): Failed to resolve 'koshvani.up.nic.in' ([Errno 7] No address associated with hostname)"…
+2026-12-06 20:30:06.670 WARNING [worker_1] [19/24 2401008000400] Attempt 3/3 failed after 0.09s kind=connection-error: ConnectionError: HTTPSConnectionPool(host='koshvani.up.nic.in', port=443): Max retries exceeded with url: KoshvaniStatic.aspx (Caused by NameResolutionError("HTTPSConnection(host='koshvani.up.nic.in', port=443): Failed to resolve 'koshvani.up.nic.in' ([Errno 7] No address associated with hostname)"…
+2026-12-06 20:30:06.750 INFO  [worker_1] [19/24 2401008000400] STATUS UPDATE scheme=2401008000400 status=-1 attempts=3 remark='ConnectionError: HTTPSConnectionPool(host=\'koshvani.up.nic.in\', port=443): Max retries exceeded with url: KoshvaniStatic.aspx (Caused by NameResolutionError("HTTPSConnection(host=\'koshvani.up.nic.in\', port=443): Failed to resolve \'koshvani.up.nic.in\' ([Errno 7] No address associated with hostname)"…' [crawler_status.json 4501 bytes, 80 ms]
+2026-12-06 20:30:06.752 WARNING [worker_1] [19/24 2401008000400] KEEPING last good data for agri-011-2401008000400 (from 2026-12-05T18:26:26+00:00); the failure is only recorded in crawler_status.json
+2026-12-06 20:30:06.752 INFO  [worker_1] [19/24 2401008000400] FINAL STATUS: FAILED after 3 attempts
+2026-12-06 20:30:06.753 WARNING [worker_1] [19/24 2401008000400] SCHEME DONE status=-1 attempts=3 elapsed=55.56s worker=worker_1
+2026-12-06 20:30:06.753 INFO  [worker_1] [22/24 4401001030300] SCHEME START प्रयोगात्मक प्रक्षेत्र प्रदर्शन और बीज वर्द्धन प्रक्षेत्र (जिला योजना) (Grant 011) (worker=worker_1)
+2026-12-06 20:30:06.753 INFO  [worker_1] [22/24 4401001030300] Start stagger: waiting 5.5s so workers do not hit the portal together
+2026-12-06 20:30:06.770 INFO  [MainThread] FILE WRITE index.json 14370 bytes 5 ms | overall=RUNNING successful=14 failed=7 unprocessed=3
+2026-12-06 20:31:08.129 INFO  [worker_3] [21/24 2402001020111] Start stagger: waiting 4.8s so workers do not hit the portal together
+2026-12-06 20:31:08.227 INFO  [worker_1] [22/24 4401001030300] Attempt 1/3 START
+2026-12-06 20:31:08.526 INFO  [worker_1] [22/24 4401001030300] HTTP GET main page (KoshvaniStatic.aspx) START
+2026-12-06 20:31:08.532 WARNING [worker_1] [22/24 4401001030300] HTTP GET main page (KoshvaniStatic.aspx) FAILED after 0.00s kind=connection-error: ConnectionError: HTTPSConnectionPool(host='koshvani.up.nic.in', port=443): Max retries exceeded with url: KoshvaniStatic.aspx (Caused by NameResolutionError("HTTPSConnection(host='koshvani.up.nic.in', port=443): Failed to resolve 'koshvani.up.nic.in' ([Errno 7] No address associated with hostname)"…
+2026-12-06 20:31:08.533 WARNING [worker_1] [22/24 4401001030300] Attempt 1/3 failed after 0.23s kind=connection-error: ConnectionError: HTTPSConnectionPool(host='koshvani.up.nic.in', port=443): Max retries exceeded with url: KoshvaniStatic.aspx (Caused by NameResolutionError("HTTPSConnection(host='koshvani.up.nic.in', port=443): Failed to resolve 'koshvani.up.nic.in' ([Errno 7] No address associated with hostname)"…
+2026-12-06 20:31:08.613 INFO  [worker_1] [22/24 4401001030300] STATUS UPDATE scheme=4401001030300 status=-1 attempts=1 remark='ConnectionError: HTTPSConnectionPool(host=\'koshvani.up.nic.in\', port=443): Max retries exceeded with url: KoshvaniStatic.aspx (Caused by NameResolutionError("HTTPSConnection(host=\'koshvani.up.nic.in\', port=443): Failed to resolve \'koshvani.up.nic.in\' ([Errno 7] No address associated with hostname)"…' [crawler_status.json 4806 bytes, 79 ms]
+2026-12-06 20:31:08.614 INFO  [worker_1] [22/24 4401001030300] Waiting 12.8 seconds before retry...
+2026-12-06 20:31:26.767 INFO  [worker_0] [20/24 2402001020109] Start stagger: waiting 7.2s so workers do not hit the portal together
+2026-12-06 20:32:09.643 INFO  [worker_3] [21/24 2402001020111] Attempt 3/3 START
+2026-12-06 20:32:09.668 INFO  [worker_3] [21/24 2402001020111] HTTP GET main page (KoshvaniStatic.aspx) START
+2026-12-06 20:32:09.674 WARNING [worker_3] [21/24 2402001020111] HTTP GET main page (KoshvaniStatic.aspx) FAILED after 0.01s kind=connection-error: ConnectionError: HTTPSConnectionPool(host='koshvani.up.nic.in', port=443): Max retries exceeded with url: KoshvaniStatic.aspx (Caused by NameResolutionError("HTTPSConnection(host='koshvani.up.nic.in', port=443): Failed to resolve 'koshvani.up.nic.in' ([Errno 7] No address associated with hostname)"…
+2026-12-06 20:32:09.675 WARNING [worker_3] [21/24 2402001020111] Attempt 3/3 failed after 0.03s kind=connection-error: ConnectionError: HTTPSConnectionPool(host='koshvani.up.nic.in', port=443): Max retries exceeded with url: KoshvaniStatic.aspx (Caused by NameResolutionError("HTTPSConnection(host='koshvani.up.nic.in', port=443): Failed to resolve 'koshvani.up.nic.in' ([Errno 7] No address associated with hostname)"…
+2026-12-06 20:32:09.726 INFO  [worker_3] [21/24 2402001020111] STATUS UPDATE scheme=2402001020111 status=-1 attempts=3 remark='ConnectionError: HTTPSConnectionPool(host=\'koshvani.up.nic.in\', port=443): Max retries exceeded with url: KoshvaniStatic.aspx (Caused by NameResolutionError("HTTPSConnection(host=\'koshvani.up.nic.in\', port=443): Failed to resolve \'koshvani.up.nic.in\' ([Errno 7] No address associated with hostname)"…' [crawler_status.json 4806 bytes, 50 ms]
+2026-12-06 20:32:09.728 WARNING [worker_3] [21/24 2402001020111] KEEPING last good data for agri-011-2402001020111 (from 2026-12-05T18:26:43+00:00); the failure is only recorded in crawler_status.json
+2026-12-06 20:32:09.728 INFO  [worker_3] [21/24 2402001020111] FINAL STATUS: FAILED after 3 attempts
+2026-12-06 20:32:09.728 WARNING [worker_3] [21/24 2402001020111] SCHEME DONE status=-1 attempts=3 elapsed=45.65s worker=worker_3
+2026-12-06 20:32:09.729 INFO  [worker_3] [23/24 4401001030401] SCHEME START खाद्यान्न/दलहन/तिलहन/बीज की लागत और प्रासंगिक व्यय (Grant 011) (worker=worker_3)
+2026-12-06 20:32:09.729 INFO  [worker_3] [23/24 4401001030401] Start stagger: waiting 9.2s so workers do not hit the portal together
+2026-12-06 20:32:13.025 INFO  [MainThread] FILE WRITE index.json 14371 bytes 308 ms | overall=RUNNING successful=14 failed=8 unprocessed=2
+2026-12-06 20:32:28.124 INFO  [worker_0] [20/24 2402001020109] Attempt 3/3 START
+2026-12-06 20:32:28.149 INFO  [worker_0] [20/24 2402001020109] HTTP GET main page (KoshvaniStatic.aspx) START
+2026-12-06 20:32:28.155 WARNING [worker_0] [20/24 2402001020109] HTTP GET main page (KoshvaniStatic.aspx) FAILED after 0.01s kind=connection-error: ConnectionError: HTTPSConnectionPool(host='koshvani.up.nic.in', port=443): Max retries exceeded with url: KoshvaniStatic.aspx (Caused by NameResolutionError("HTTPSConnection(host='koshvani.up.nic.in', port=443): Failed to resolve 'koshvani.up.nic.in' ([Errno 7] No address associated with hostname)"…
+2026-12-06 20:32:28.157 WARNING [worker_0] [20/24 2402001020109] Attempt 3/3 failed after 0.03s kind=connection-error: ConnectionError: HTTPSConnectionPool(host='koshvani.up.nic.in', port=443): Max retries exceeded with url: KoshvaniStatic.aspx (Caused by NameResolutionError("HTTPSConnection(host='koshvani.up.nic.in', port=443): Failed to resolve 'koshvani.up.nic.in' ([Errno 7] No address associated with hostname)"…
+2026-12-06 20:32:28.236 INFO  [worker_0] [20/24 2402001020109] STATUS UPDATE scheme=2402001020109 status=-1 attempts=3 remark='ConnectionError: HTTPSConnectionPool(host=\'koshvani.up.nic.in\', port=443): Max retries exceeded with url: KoshvaniStatic.aspx (Caused by NameResolutionError("HTTPSConnection(host=\'koshvani.up.nic.in\', port=443): Failed to resolve \'koshvani.up.nic.in\' ([Errno 7] No address associated with hostname)"…' [crawler_status.json 4806 bytes, 78 ms]
+2026-12-06 20:32:28.237 WARNING [worker_0] [20/24 2402001020109] KEEPING last good data for agri-011-2402001020109 (from 2026-12-05T18:26:37+00:00); the failure is only recorded in crawler_status.json
+2026-12-06 20:32:28.238 INFO  [worker_0] [20/24 2402001020109] FINAL STATUS: FAILED after 3 attempts
+2026-12-06 20:32:28.238 WARNING [worker_0] [20/24 2402001020109] SCHEME DONE status=-1 attempts=3 elapsed=60.14s worker=worker_0
+2026-12-06 20:32:28.239 INFO  [worker_0] [24/24 4401001030403] SCHEME START कपास और बिनोले के बीजों की लागत(प्रासंगिक व्यय सहित) (Grant 011) (worker=worker_0)
+2026-12-06 20:32:28.239 INFO  [worker_0] [24/24 4401001030403] Start stagger: waiting 10.7s so workers do not hit the portal together
+2026-12-06 20:32:34.888 INFO  [MainThread] FILE WRITE index.json 14371 bytes 82 ms | overall=RUNNING successful=14 failed=8 unprocessed=2
+2026-12-06 20:32:59.829 INFO  [worker_1] [22/24 4401001030300] Start stagger: waiting 11.8s so workers do not hit the portal together
+2026-12-06 20:33:00.685 INFO  [worker_3] [23/24 4401001030401] Attempt 1/3 START
+2026-12-06 20:33:00.710 INFO  [worker_3] [23/24 4401001030401] HTTP GET main page (KoshvaniStatic.aspx) START
+2026-12-06 20:33:00.716 WARNING [worker_3] [23/24 4401001030401] HTTP GET main page (KoshvaniStatic.aspx) FAILED after 0.00s kind=connection-error: ConnectionError: HTTPSConnectionPool(host='koshvani.up.nic.in', port=443): Max retries exceeded with url: KoshvaniStatic.aspx (Caused by NameResolutionError("HTTPSConnection(host='koshvani.up.nic.in', port=443): Failed to resolve 'koshvani.up.nic.in' ([Errno 7] No address associated with hostname)"…
+2026-12-06 20:33:00.718 WARNING [worker_3] [23/24 4401001030401] Attempt 1/3 failed after 0.03s kind=connection-error: ConnectionError: HTTPSConnectionPool(host='koshvani.up.nic.in', port=443): Max retries exceeded with url: KoshvaniStatic.aspx (Caused by NameResolutionError("HTTPSConnection(host='koshvani.up.nic.in', port=443): Failed to resolve 'koshvani.up.nic.in' ([Errno 7] No address associated with hostname)"…
+2026-12-06 20:33:00.799 INFO  [worker_3] [23/24 4401001030401] STATUS UPDATE scheme=4401001030401 status=-1 attempts=1 remark='ConnectionError: HTTPSConnectionPool(host=\'koshvani.up.nic.in\', port=443): Max retries exceeded with url: KoshvaniStatic.aspx (Caused by NameResolutionError("HTTPSConnection(host=\'koshvani.up.nic.in\', port=443): Failed to resolve \'koshvani.up.nic.in\' ([Errno 7] No address associated with hostname)"…' [crawler_status.json 5111 bytes, 80 ms]
+2026-12-06 20:33:00.800 INFO  [worker_3] [23/24 4401001030401] Waiting 12.4 seconds before retry...
+2026-12-06 20:33:04.514 INFO  [worker_2] [15/24 2401001130104] Start stagger: waiting 11.7s so workers do not hit the portal together
+2026-12-06 20:33:06.554 INFO  [worker_0] [24/24 4401001030403] Attempt 1/3 START
+2026-12-06 20:33:06.579 INFO  [worker_0] [24/24 4401001030403] HTTP GET main page (KoshvaniStatic.aspx) START
+2026-12-06 20:33:06.584 WARNING [worker_0] [24/24 4401001030403] HTTP GET main page (KoshvaniStatic.aspx) FAILED after 0.00s kind=connection-error: ConnectionError: HTTPSConnectionPool(host='koshvani.up.nic.in', port=443): Max retries exceeded with url: KoshvaniStatic.aspx (Caused by NameResolutionError("HTTPSConnection(host='koshvani.up.nic.in', port=443): Failed to resolve 'koshvani.up.nic.in' ([Errno 7] No address associated with hostname)"…
+2026-12-06 20:33:06.585 WARNING [worker_0] [24/24 4401001030403] Attempt 1/3 failed after 0.03s kind=connection-error: ConnectionError: HTTPSConnectionPool(host='koshvani.up.nic.in', port=443): Max retries exceeded with url: KoshvaniStatic.aspx (Caused by NameResolutionError("HTTPSConnection(host='koshvani.up.nic.in', port=443): Failed to resolve 'koshvani.up.nic.in' ([Errno 7] No address associated with hostname)"…
+2026-12-06 20:33:06.593 INFO  [worker_0] [24/24 4401001030403] STATUS UPDATE scheme=4401001030403 status=-1 attempts=1 remark='ConnectionError: HTTPSConnectionPool(host=\'koshvani.up.nic.in\', port=443): Max retries exceeded with url: KoshvaniStatic.aspx (Caused by NameResolutionError("HTTPSConnection(host=\'koshvani.up.nic.in\', port=443): Failed to resolve \'koshvani.up.nic.in\' ([Errno 7] No address associated with hostname)"…' [crawler_status.json 5416 bytes, 7 ms]
+2026-12-06 20:33:06.594 INFO  [worker_0] [24/24 4401001030403] Waiting 13.4 seconds before retry...
+2026-12-06 20:35:00.366 INFO  [worker_1] [22/24 4401001030300] Attempt 2/3 START
+2026-12-06 20:35:00.390 INFO  [worker_1] [22/24 4401001030300] HTTP GET main page (KoshvaniStatic.aspx) START
+2026-12-06 20:35:00.396 WARNING [worker_1] [22/24 4401001030300] HTTP GET main page (KoshvaniStatic.aspx) FAILED after 0.00s kind=connection-error: ConnectionError: HTTPSConnectionPool(host='koshvani.up.nic.in', port=443): Max retries exceeded with url: KoshvaniStatic.aspx (Caused by NameResolutionError("HTTPSConnection(host='koshvani.up.nic.in', port=443): Failed to resolve 'koshvani.up.nic.in' ([Errno 7] No address associated with hostname)"…
+2026-12-06 20:35:00.397 WARNING [worker_1] [22/24 4401001030300] Attempt 2/3 failed after 0.03s kind=connection-error: ConnectionError: HTTPSConnectionPool(host='koshvani.up.nic.in', port=443): Max retries exceeded with url: KoshvaniStatic.aspx (Caused by NameResolutionError("HTTPSConnection(host='koshvani.up.nic.in', port=443): Failed to resolve 'koshvani.up.nic.in' ([Errno 7] No address associated with hostname)"…
+2026-12-06 20:35:00.479 INFO  [worker_1] [22/24 4401001030300] STATUS UPDATE scheme=4401001030300 status=-1 attempts=2 remark='ConnectionError: HTTPSConnectionPool(host=\'koshvani.up.nic.in\', port=443): Max retries exceeded with url: KoshvaniStatic.aspx (Caused by NameResolutionError("HTTPSConnection(host=\'koshvani.up.nic.in\', port=443): Failed to resolve \'koshvani.up.nic.in\' ([Errno 7] No address associated with hostname)"…' [crawler_status.json 5416 bytes, 81 ms]
+2026-12-06 20:35:00.480 INFO  [worker_1] [22/24 4401001030300] Waiting 23.3 seconds before retry...
+2026-12-06 20:35:02.323 INFO  [worker_3] [23/24 4401001030401] Start stagger: waiting 8.0s so workers do not hit the portal together
+2026-12-06 20:35:44.737 INFO  [worker_2] [15/24 2401001130104] Attempt 3/3 START
+2026-12-06 20:35:44.762 INFO  [worker_2] [15/24 2401001130104] HTTP GET main page (KoshvaniStatic.aspx) START
+2026-12-06 20:35:44.769 WARNING [worker_2] [15/24 2401001130104] HTTP GET main page (KoshvaniStatic.aspx) FAILED after 0.01s kind=connection-error: ConnectionError: HTTPSConnectionPool(host='koshvani.up.nic.in', port=443): Max retries exceeded with url: KoshvaniStatic.aspx (Caused by NameResolutionError("HTTPSConnection(host='koshvani.up.nic.in', port=443): Failed to resolve 'koshvani.up.nic.in' ([Errno 7] No address associated with hostname)"…
+2026-12-06 20:35:44.770 WARNING [worker_2] [15/24 2401001130104] Attempt 3/3 failed after 0.03s kind=connection-error: ConnectionError: HTTPSConnectionPool(host='koshvani.up.nic.in', port=443): Max retries exceeded with url: KoshvaniStatic.aspx (Caused by NameResolutionError("HTTPSConnection(host='koshvani.up.nic.in', port=443): Failed to resolve 'koshvani.up.nic.in' ([Errno 7] No address associated with hostname)"…
+2026-12-06 20:35:44.774 INFO  [worker_2] [15/24 2401001130104] STATUS UPDATE scheme=2401001130104 status=-1 attempts=3 remark='ConnectionError: HTTPSConnectionPool(host=\'koshvani.up.nic.in\', port=443): Max retries exceeded with url: KoshvaniStatic.aspx (Caused by NameResolutionError("HTTPSConnection(host=\'koshvani.up.nic.in\', port=443): Failed to resolve \'koshvani.up.nic.in\' ([Errno 7] No address associated with hostname)"…' [crawler_status.json 5416 bytes, 3 ms]
+2026-12-06 20:35:44.775 WARNING [worker_2] [15/24 2401001130104] KEEPING last good data for agri-011-2401001130104 (from 2026-12-05T18:25:34+00:00); the failure is only recorded in crawler_status.json
+2026-12-06 20:35:44.776 INFO  [worker_2] [15/24 2401001130104] FINAL STATUS: FAILED after 3 attempts
+2026-12-06 20:35:44.776 WARNING [worker_2] [15/24 2401001130104] SCHEME DONE status=-1 attempts=3 elapsed=173.75s worker=worker_2
+2026-12-06 20:35:44.788 INFO  [MainThread] FILE WRITE index.json 14374 bytes 4 ms | overall=RUNNING successful=14 failed=10 unprocessed=0
+2026-12-06 20:37:06.783 INFO  [worker_0] [24/24 4401001030403] Start stagger: waiting 5.6s so workers do not hit the portal together
+2026-12-06 20:37:10.691 INFO  [worker_3] [23/24 4401001030401] Attempt 2/3 START
+2026-12-06 20:37:10.715 INFO  [worker_3] [23/24 4401001030401] HTTP GET main page (KoshvaniStatic.aspx) START
+2026-12-06 20:37:10.723 WARNING [worker_3] [23/24 4401001030401] HTTP GET main page (KoshvaniStatic.aspx) FAILED after 0.01s kind=connection-error: ConnectionError: HTTPSConnectionPool(host='koshvani.up.nic.in', port=443): Max retries exceeded with url: KoshvaniStatic.aspx (Caused by NameResolutionError("HTTPSConnection(host='koshvani.up.nic.in', port=443): Failed to resolve 'koshvani.up.nic.in' ([Errno 7] No address associated with hostname)"…
+2026-12-06 20:37:10.724 WARNING [worker_3] [23/24 4401001030401] Attempt 2/3 failed after 0.03s kind=connection-error: ConnectionError: HTTPSConnectionPool(host='koshvani.up.nic.in', port=443): Max retries exceeded with url: KoshvaniStatic.aspx (Caused by NameResolutionError("HTTPSConnection(host='koshvani.up.nic.in', port=443): Failed to resolve 'koshvani.up.nic.in' ([Errno 7] No address associated with hostname)"…
+2026-12-06 20:37:10.728 INFO  [worker_3] [23/24 4401001030401] STATUS UPDATE scheme=4401001030401 status=-1 attempts=2 remark='ConnectionError: HTTPSConnectionPool(host=\'koshvani.up.nic.in\', port=443): Max retries exceeded with url: KoshvaniStatic.aspx (Caused by NameResolutionError("HTTPSConnection(host=\'koshvani.up.nic.in\', port=443): Failed to resolve \'koshvani.up.nic.in\' ([Errno 7] No address associated with hostname)"…' [crawler_status.json 5416 bytes, 2 ms]
+2026-12-06 20:37:10.729 INFO  [worker_3] [23/24 4401001030401] Waiting 26 seconds before retry...
+2026-12-06 20:38:24.387 INFO  [worker_0] [24/24 4401001030403] Attempt 2/3 START
+2026-12-06 20:38:24.412 INFO  [worker_0] [24/24 4401001030403] HTTP GET main page (KoshvaniStatic.aspx) START
+2026-12-06 20:38:24.418 WARNING [worker_0] [24/24 4401001030403] HTTP GET main page (KoshvaniStatic.aspx) FAILED after 0.00s kind=connection-error: ConnectionError: HTTPSConnectionPool(host='koshvani.up.nic.in', port=443): Max retries exceeded with url: KoshvaniStatic.aspx (Caused by NameResolutionError("HTTPSConnection(host='koshvani.up.nic.in', port=443): Failed to resolve 'koshvani.up.nic.in' ([Errno 7] No address associated with hostname)"…
+2026-12-06 20:38:24.419 WARNING [worker_0] [24/24 4401001030403] Attempt 2/3 failed after 0.03s kind=connection-error: ConnectionError: HTTPSConnectionPool(host='koshvani.up.nic.in', port=443): Max retries exceeded with url: KoshvaniStatic.aspx (Caused by NameResolutionError("HTTPSConnection(host='koshvani.up.nic.in', port=443): Failed to resolve 'koshvani.up.nic.in' ([Errno 7] No address associated with hostname)"…
+2026-12-06 20:38:24.500 INFO  [worker_0] [24/24 4401001030403] STATUS UPDATE scheme=4401001030403 status=-1 attempts=2 remark='ConnectionError: HTTPSConnectionPool(host=\'koshvani.up.nic.in\', port=443): Max retries exceeded with url: KoshvaniStatic.aspx (Caused by NameResolutionError("HTTPSConnection(host=\'koshvani.up.nic.in\', port=443): Failed to resolve \'koshvani.up.nic.in\' ([Errno 7] No address associated with hostname)"…' [crawler_status.json 5416 bytes, 80 ms]
+2026-12-06 20:38:24.501 INFO  [worker_0] [24/24 4401001030403] Waiting 26.6 seconds before retry...
+2026-12-06 20:40:52.822 INFO  [worker_1] [22/24 4401001030300] Attempt 3/3 START
+2026-12-06 20:40:52.846 INFO  [worker_1] [22/24 4401001030300] HTTP GET main page (KoshvaniStatic.aspx) START
+2026-12-06 20:40:52.852 WARNING [worker_1] [22/24 4401001030300] HTTP GET main page (KoshvaniStatic.aspx) FAILED after 0.01s kind=connection-error: ConnectionError: HTTPSConnectionPool(host='koshvani.up.nic.in', port=443): Max retries exceeded with url: KoshvaniStatic.aspx (Caused by NameResolutionError("HTTPSConnection(host='koshvani.up.nic.in', port=443): Failed to resolve 'koshvani.up.nic.in' ([Errno 7] No address associated with hostname)"…
+2026-12-06 20:40:52.854 WARNING [worker_1] [22/24 4401001030300] Attempt 3/3 failed after 0.03s kind=connection-error: ConnectionError: HTTPSConnectionPool(host='koshvani.up.nic.in', port=443): Max retries exceeded with url: KoshvaniStatic.aspx (Caused by NameResolutionError("HTTPSConnection(host='koshvani.up.nic.in', port=443): Failed to resolve 'koshvani.up.nic.in' ([Errno 7] No address associated with hostname)"…
+2026-12-06 20:40:52.935 INFO  [worker_1] [22/24 4401001030300] STATUS UPDATE scheme=4401001030300 status=-1 attempts=3 remark='ConnectionError: HTTPSConnectionPool(host=\'koshvani.up.nic.in\', port=443): Max retries exceeded with url: KoshvaniStatic.aspx (Caused by NameResolutionError("HTTPSConnection(host=\'koshvani.up.nic.in\', port=443): Failed to resolve \'koshvani.up.nic.in\' ([Errno 7] No address associated with hostname)"…' [crawler_status.json 5416 bytes, 81 ms]
+2026-12-06 20:40:52.937 WARNING [worker_1] [22/24 4401001030300] KEEPING last good data for agri-011-4401001030300 (from 2026-12-05T18:26:45+00:00); the failure is only recorded in crawler_status.json
+2026-12-06 20:40:52.937 INFO  [worker_1] [22/24 4401001030300] FINAL STATUS: FAILED after 3 attempts
+2026-12-06 20:40:52.937 WARNING [worker_1] [22/24 4401001030300] SCHEME DONE status=-1 attempts=3 elapsed=54.18s worker=worker_1
+2026-12-06 20:40:59.174 INFO  [MainThread] FILE WRITE index.json 14374 bytes 294 ms | overall=RUNNING successful=14 failed=10 unprocessed=0
+2026-12-06 20:42:32.823 INFO  [worker_3] [23/24 4401001030401] Attempt 3/3 START
+2026-12-06 20:42:32.847 INFO  [worker_3] [23/24 4401001030401] HTTP GET main page (KoshvaniStatic.aspx) START
+2026-12-06 20:42:32.853 WARNING [worker_3] [23/24 4401001030401] HTTP GET main page (KoshvaniStatic.aspx) FAILED after 0.01s kind=connection-error: ConnectionError: HTTPSConnectionPool(host='koshvani.up.nic.in', port=443): Max retries exceeded with url: KoshvaniStatic.aspx (Caused by NameResolutionError("HTTPSConnection(host='koshvani.up.nic.in', port=443): Failed to resolve 'koshvani.up.nic.in' ([Errno 7] No address associated with hostname)"…
+2026-12-06 20:42:32.855 WARNING [worker_3] [23/24 4401001030401] Attempt 3/3 failed after 0.03s kind=connection-error: ConnectionError: HTTPSConnectionPool(host='koshvani.up.nic.in', port=443): Max retries exceeded with url: KoshvaniStatic.aspx (Caused by NameResolutionError("HTTPSConnection(host='koshvani.up.nic.in', port=443): Failed to resolve 'koshvani.up.nic.in' ([Errno 7] No address associated with hostname)"…
+2026-12-06 20:42:32.936 INFO  [worker_3] [23/24 4401001030401] STATUS UPDATE scheme=4401001030401 status=-1 attempts=3 remark='ConnectionError: HTTPSConnectionPool(host=\'koshvani.up.nic.in\', port=443): Max retries exceeded with url: KoshvaniStatic.aspx (Caused by NameResolutionError("HTTPSConnection(host=\'koshvani.up.nic.in\', port=443): Failed to resolve \'koshvani.up.nic.in\' ([Errno 7] No address associated with hostname)"…' [crawler_status.json 5416 bytes, 80 ms]
+2026-12-06 20:42:32.937 WARNING [worker_3] [23/24 4401001030401] KEEPING last good data for agri-011-4401001030401 (from 2026-12-05T18:26:48+00:00); the failure is only recorded in crawler_status.json
+2026-12-06 20:42:32.938 INFO  [worker_3] [23/24 4401001030401] FINAL STATUS: FAILED after 3 attempts
+2026-12-06 20:42:32.938 WARNING [worker_3] [23/24 4401001030401] SCHEME DONE status=-1 attempts=3 elapsed=55.86s worker=worker_3
+2026-12-06 20:42:32.952 INFO  [MainThread] FILE WRITE index.json 14374 bytes 4 ms | overall=RUNNING successful=14 failed=10 unprocessed=0
+2026-12-06 20:43:19.723 INFO  [worker_0] [24/24 4401001030403] Attempt 3/3 START
+2026-12-06 20:43:19.748 INFO  [worker_0] [24/24 4401001030403] HTTP GET main page (KoshvaniStatic.aspx) START
+2026-12-06 20:43:19.753 WARNING [worker_0] [24/24 4401001030403] HTTP GET main page (KoshvaniStatic.aspx) FAILED after 0.00s kind=connection-error: ConnectionError: HTTPSConnectionPool(host='koshvani.up.nic.in', port=443): Max retries exceeded with url: KoshvaniStatic.aspx (Caused by NameResolutionError("HTTPSConnection(host='koshvani.up.nic.in', port=443): Failed to resolve 'koshvani.up.nic.in' ([Errno 7] No address associated with hostname)"…
+2026-12-06 20:43:19.755 WARNING [worker_0] [24/24 4401001030403] Attempt 3/3 failed after 0.03s kind=connection-error: ConnectionError: HTTPSConnectionPool(host='koshvani.up.nic.in', port=443): Max retries exceeded with url: KoshvaniStatic.aspx (Caused by NameResolutionError("HTTPSConnection(host='koshvani.up.nic.in', port=443): Failed to resolve 'koshvani.up.nic.in' ([Errno 7] No address associated with hostname)"…
+2026-12-06 20:43:19.758 INFO  [worker_0] [24/24 4401001030403] STATUS UPDATE scheme=4401001030403 status=-1 attempts=3 remark='ConnectionError: HTTPSConnectionPool(host=\'koshvani.up.nic.in\', port=443): Max retries exceeded with url: KoshvaniStatic.aspx (Caused by NameResolutionError("HTTPSConnection(host=\'koshvani.up.nic.in\', port=443): Failed to resolve \'koshvani.up.nic.in\' ([Errno 7] No address associated with hostname)"…' [crawler_status.json 5416 bytes, 3 ms]
+2026-12-06 20:43:19.760 WARNING [worker_0] [24/24 4401001030403] KEEPING last good data for agri-011-4401001030403 (from 2026-12-05T18:26:53+00:00); the failure is only recorded in crawler_status.json
+2026-12-06 20:43:19.760 INFO  [worker_0] [24/24 4401001030403] FINAL STATUS: FAILED after 3 attempts
+2026-12-06 20:43:19.761 WARNING [worker_0] [24/24 4401001030403] SCHEME DONE status=-1 attempts=3 elapsed=56.68s worker=worker_0
+2026-12-06 20:43:19.772 INFO  [MainThread] FILE WRITE index.json 14374 bytes 3 ms | overall=RUNNING successful=14 failed=10 unprocessed=0
+2026-12-06 20:43:19.774 WARNING [MainThread] COOL-DOWN round 1/2: 10 scheme(s) still failed; waiting 300s for the portal to settle
+2026-12-06 21:18:46.852 INFO  [worker_2] [15/24 2401001130104] SCHEME START [cool-down round 1/2] प्रमोशन ऑफ एग्रीमल्चर मैकेनाइजेशन फार इनसीटू मैनेजमेंट ऑफ क्राप रेजडयू (CRM) (के.60/रा.40-के.+ रा.) (Grant 011) (worker=worker_2)
+2026-12-06 21:18:46.855 INFO  [worker_3] [17/24 2401001140300] SCHEME START [cool-down round 1/2] तिलहन बीज मिनीकिट वितरण योजना (Grant 011) (worker=worker_3)
+2026-12-06 21:18:46.856 INFO  [worker_1] [16/24 2401001140101] SCHEME START [cool-down round 1/2] नेशनल फूड सिक्योरिटी मिशन (ओ0एस0 / टी0बी0ओ0) (के.60/रा.40-के.+ रा.) (Grant 011) (worker=worker_1)
+2026-12-06 21:18:46.856 INFO  [worker_0] [18/24 2401008000203] SCHEME START [cool-down round 1/2] कृषि विकास योजनायें (के.60/रा.40-के.) (Grant 011) (worker=worker_0)
+2026-12-06 21:18:46.860 INFO  [worker_2] [15/24 2401001130104] Attempt 1/3 START
+2026-12-06 21:18:46.860 INFO  [worker_3] [17/24 2401001140300] Start stagger: waiting 6.0s so workers do not hit the portal together
+2026-12-06 21:18:46.861 INFO  [worker_1] [16/24 2401001140101] Start stagger: waiting 12.0s so workers do not hit the portal together
+2026-12-06 21:18:46.862 INFO  [worker_0] [18/24 2401008000203] Start stagger: waiting 16.3s so workers do not hit the portal together
+2026-12-06 21:18:46.912 INFO  [worker_2] [15/24 2401001130104] HTTP GET main page (KoshvaniStatic.aspx) START
+2026-12-06 21:18:48.192 INFO  [worker_2] [15/24 2401001130104] HTTP GET main page (KoshvaniStatic.aspx) END status=200 bytes=32533 elapsed=1.28s
+2026-12-06 21:18:48.345 INFO  [worker_2] [15/24 2401001130104] HTTP GET grant list (ExpGrant.aspx) START
+2026-12-06 21:18:48.928 INFO  [worker_2] [15/24 2401001130104] HTTP GET grant list (ExpGrant.aspx) END status=200 bytes=112813 elapsed=0.58s
+2026-12-06 21:18:49.167 INFO  [worker_2] [15/24 2401001130104] HTTP GET scheme list (Extra_plnDept.aspx) START
+2026-12-06 21:18:52.841 INFO  [worker_3] [17/24 2401001140300] Attempt 1/3 START
+2026-12-06 21:18:52.865 INFO  [worker_3] [17/24 2401001140300] HTTP GET main page (KoshvaniStatic.aspx) START
+2026-12-06 21:18:53.750 INFO  [worker_3] [17/24 2401001140300] HTTP GET main page (KoshvaniStatic.aspx) END status=200 bytes=32533 elapsed=0.88s
+2026-12-06 21:18:53.818 INFO  [worker_3] [17/24 2401001140300] HTTP GET grant list (ExpGrant.aspx) START
+2026-12-06 21:18:54.258 INFO  [worker_3] [17/24 2401001140300] HTTP GET grant list (ExpGrant.aspx) END status=200 bytes=112813 elapsed=0.44s
+2026-12-06 21:18:54.516 INFO  [worker_3] [17/24 2401001140300] HTTP GET scheme list (Extra_plnDept.aspx) START
+2026-12-06 21:18:56.072 INFO  [worker_2] [15/24 2401001130104] HTTP GET scheme list (Extra_plnDept.aspx) END status=200 bytes=729430 elapsed=6.90s redirects=1 final=ExpHead.aspx
+2026-12-06 21:18:58.841 INFO  [worker_1] [16/24 2401001140101] Attempt 1/3 START
+2026-12-06 21:18:58.883 INFO  [worker_1] [16/24 2401001140101] HTTP GET main page (KoshvaniStatic.aspx) START
+2026-12-06 21:19:00.031 INFO  [worker_2] [15/24 2401001130104] HTTP GET scheme report (Extra_plnDept.aspx) START
+2026-12-06 21:19:00.215 INFO  [worker_1] [16/24 2401001140101] HTTP GET main page (KoshvaniStatic.aspx) END status=200 bytes=32533 elapsed=1.33s
+2026-12-06 21:19:00.286 INFO  [worker_1] [16/24 2401001140101] HTTP GET grant list (ExpGrant.aspx) START
+2026-12-06 21:19:00.851 INFO  [worker_1] [16/24 2401001140101] HTTP GET grant list (ExpGrant.aspx) END status=200 bytes=112813 elapsed=0.56s
+2026-12-06 21:19:01.103 INFO  [worker_1] [16/24 2401001140101] HTTP GET scheme list (Extra_plnDept.aspx) START
+2026-12-06 21:19:02.808 INFO  [worker_3] [17/24 2401001140300] HTTP GET scheme list (Extra_plnDept.aspx) END status=200 bytes=729430 elapsed=8.29s redirects=1 final=ExpHead.aspx
+2026-12-06 21:19:03.193 INFO  [worker_0] [18/24 2401008000203] Attempt 1/3 START
+2026-12-06 21:19:03.231 INFO  [worker_0] [18/24 2401008000203] HTTP GET main page (KoshvaniStatic.aspx) START
+2026-12-06 21:19:04.123 INFO  [worker_0] [18/24 2401008000203] HTTP GET main page (KoshvaniStatic.aspx) END status=200 bytes=32533 elapsed=0.89s
+2026-12-06 21:19:04.518 INFO  [worker_0] [18/24 2401008000203] HTTP GET grant list (ExpGrant.aspx) START
+2026-12-06 21:19:04.934 INFO  [worker_0] [18/24 2401008000203] HTTP GET grant list (ExpGrant.aspx) END status=200 bytes=112813 elapsed=0.41s
+2026-12-06 21:19:06.046 INFO  [worker_0] [18/24 2401008000203] HTTP GET scheme list (Extra_plnDept.aspx) START
+2026-12-06 21:19:06.074 INFO  [worker_3] [17/24 2401001140300] HTTP GET scheme report (Extra_plnDept.aspx) START
+2026-12-06 21:19:06.639 INFO  [worker_2] [15/24 2401001130104] HTTP GET scheme report (Extra_plnDept.aspx) END status=200 bytes=121703 elapsed=6.61s redirects=1 final=ExpTreas.aspx
+2026-12-06 21:19:06.973 INFO  [worker_2] [15/24 2401001130104] PARSE report table: columns=9 district_rows=2 fin_year=2026-2027 months={'prev_month': 'November', 'current_month': 'December'}
+2026-12-06 21:19:06.974 INFO  [worker_2] [15/24 2401001130104] VALIDATE ok status=ok rows=2
+2026-12-06 21:19:06.988 INFO  [worker_2] [15/24 2401001130104] FILE WRITE agri-011-2401001130104.json 1662 bytes 8 ms (status=ok, rows=2)
+2026-12-06 21:19:06.991 INFO  [worker_2] [15/24 2401001130104] STATUS UPDATE scheme=2401001130104 status=1 attempts=4 remark='Recovered in cool-down round 1' [crawler_status.json 5141 bytes, 3 ms]
+2026-12-06 21:19:06.992 INFO  [worker_2] [15/24 2401001130104] Attempt 1/3 succeeded in 20.13s
+2026-12-06 21:19:06.992 INFO  [worker_2] [15/24 2401001130104] SCHEME DONE status=1 attempts=4 elapsed=20.14s worker=worker_2
+2026-12-06 21:19:06.993 INFO  [worker_2] [19/24 2401008000400] SCHEME START [cool-down round 1/2] कृषि क्षेत्र की क्षमता एवं कौशल विकास तथा उत्पादन वृद्धि की योजना (Grant 011) (worker=worker_2)
+2026-12-06 21:19:06.993 INFO  [worker_2] [19/24 2401008000400] Start stagger: waiting 0.7s so workers do not hit the portal together
+2026-12-06 21:19:07.013 INFO  [MainThread] FILE WRITE index.json 14372 bytes 4 ms | overall=RUNNING successful=15 failed=9 unprocessed=0
+2026-12-06 21:19:07.673 INFO  [worker_2] [19/24 2401008000400] Attempt 1/3 START
+2026-12-06 21:19:07.696 INFO  [worker_2] [19/24 2401008000400] HTTP GET main page (KoshvaniStatic.aspx) START
+2026-12-06 21:19:07.733 INFO  [worker_3] [17/24 2401001140300] HTTP GET scheme report (Extra_plnDept.aspx) END status=200 bytes=91199 elapsed=1.66s redirects=1 final=ExpTreas.aspx
+2026-12-06 21:19:07.970 INFO  [worker_1] [16/24 2401001140101] HTTP GET scheme list (Extra_plnDept.aspx) END status=200 bytes=729430 elapsed=6.87s redirects=1 final=ExpHead.aspx
+2026-12-06 21:19:07.973 INFO  [worker_3] [17/24 2401001140300] PARSE report table: columns=9 district_rows=1 fin_year=2026-2027 months={'prev_month': 'November', 'current_month': 'December'}
+2026-12-06 21:19:07.982 INFO  [worker_3] [17/24 2401001140300] VALIDATE ok status=ok rows=1
+2026-12-06 21:19:08.031 INFO  [worker_3] [17/24 2401001140300] FILE WRITE agri-011-2401001140300.json 1380 bytes 38 ms (status=ok, rows=1)
+2026-12-06 21:19:08.091 INFO  [worker_3] [17/24 2401001140300] STATUS UPDATE scheme=2401001140300 status=1 attempts=4 remark='Recovered in cool-down round 1' [crawler_status.json 4866 bytes, 58 ms]
+2026-12-06 21:19:08.107 INFO  [worker_3] [17/24 2401001140300] Attempt 1/3 succeeded in 15.27s
+2026-12-06 21:19:08.115 INFO  [worker_3] [17/24 2401001140300] SCHEME DONE status=1 attempts=4 elapsed=21.25s worker=worker_3
+2026-12-06 21:19:08.116 INFO  [worker_3] [20/24 2402001020109] SCHEME START [cool-down round 1/2] नेशनल प्रोजेक्ट ऑन स्वायल हेल्थ फर्टिलिटी (के.60/रा.40-के.+ रा.) (Grant 011) (worker=worker_3)
+2026-12-06 21:19:08.132 INFO  [worker_3] [20/24 2402001020109] Start stagger: waiting 5.4s so workers do not hit the portal together
+2026-12-06 21:19:08.976 INFO  [worker_2] [19/24 2401008000400] HTTP GET main page (KoshvaniStatic.aspx) END status=200 bytes=32533 elapsed=1.28s
+2026-12-06 21:19:09.530 INFO  [worker_2] [19/24 2401008000400] HTTP GET grant list (ExpGrant.aspx) START
+2026-12-06 21:19:09.562 INFO  [MainThread] FILE WRITE index.json 14371 bytes 131 ms | overall=RUNNING successful=16 failed=8 unprocessed=0
+2026-12-06 21:19:10.173 INFO  [worker_2] [19/24 2401008000400] HTTP GET grant list (ExpGrant.aspx) END status=200 bytes=112813 elapsed=0.62s
+2026-12-06 21:19:11.582 INFO  [worker_2] [19/24 2401008000400] HTTP GET scheme list (Extra_plnDept.aspx) START
+2026-12-06 21:19:11.903 INFO  [worker_1] [16/24 2401001140101] HTTP GET scheme report (Extra_plnDept.aspx) START
+2026-12-06 21:19:13.589 INFO  [worker_3] [20/24 2402001020109] Attempt 1/3 START
+2026-12-06 21:19:13.638 INFO  [worker_3] [20/24 2402001020109] HTTP GET main page (KoshvaniStatic.aspx) START
+2026-12-06 21:19:13.797 INFO  [worker_0] [18/24 2401008000203] HTTP GET scheme list (Extra_plnDept.aspx) END status=200 bytes=729430 elapsed=7.74s redirects=1 final=ExpHead.aspx
+2026-12-06 21:19:14.513 INFO  [worker_3] [20/24 2402001020109] HTTP GET main page (KoshvaniStatic.aspx) END status=200 bytes=32533 elapsed=0.87s
+2026-12-06 21:19:14.808 INFO  [worker_3] [20/24 2402001020109] HTTP GET grant list (ExpGrant.aspx) START
+2026-12-06 21:19:15.196 INFO  [worker_1] [16/24 2401001140101] HTTP GET scheme report (Extra_plnDept.aspx) END status=200 bytes=128337 elapsed=3.29s redirects=1 final=ExpTreas.aspx
+2026-12-06 21:19:15.313 INFO  [worker_3] [20/24 2402001020109] HTTP GET grant list (ExpGrant.aspx) END status=200 bytes=112813 elapsed=0.49s
+2026-12-06 21:19:18.011 INFO  [worker_3] [20/24 2402001020109] HTTP GET scheme list (Extra_plnDept.aspx) START
+2026-12-06 21:19:19.268 INFO  [worker_1] [16/24 2401001140101] PARSE report table: columns=9 district_rows=2 fin_year=2026-2027 months={'prev_month': 'November', 'current_month': 'December'}
+2026-12-06 21:19:19.276 INFO  [worker_1] [16/24 2401001140101] VALIDATE ok status=ok rows=2
+2026-12-06 21:19:19.376 INFO  [worker_1] [16/24 2401001140101] FILE WRITE agri-011-2401001140101.json 1643 bytes 73 ms (status=ok, rows=2)
+2026-12-06 21:19:19.463 INFO  [worker_1] [16/24 2401001140101] STATUS UPDATE scheme=2401001140101 status=1 attempts=4 remark='Recovered in cool-down round 1' [crawler_status.json 4591 bytes, 79 ms]
+2026-12-06 21:19:19.472 INFO  [worker_1] [16/24 2401001140101] Attempt 1/3 succeeded in 20.62s
+2026-12-06 21:19:19.479 INFO  [worker_1] [16/24 2401001140101] SCHEME DONE status=1 attempts=4 elapsed=32.62s worker=worker_1
+2026-12-06 21:19:19.487 INFO  [worker_1] [21/24 2402001020111] SCHEME START [cool-down round 1/2] नेशनल मिशन ऑन नेचुरल फार्मिग (के.60/रा.40-के.+ रा.) (Grant 011) (worker=worker_1)
+2026-12-06 21:19:19.548 INFO  [worker_1] [21/24 2402001020111] Attempt 1/3 START
+2026-12-06 21:19:19.563 INFO  [worker_0] [18/24 2401008000203] HTTP GET scheme report (Extra_plnDept.aspx) START
+2026-12-06 21:19:19.595 INFO  [MainThread] FILE WRITE index.json 14370 bytes 5 ms | overall=RUNNING successful=17 failed=7 unprocessed=0
+2026-12-06 21:19:19.614 INFO  [worker_1] [21/24 2402001020111] HTTP GET main page (KoshvaniStatic.aspx) START
+2026-12-06 21:19:20.486 INFO  [worker_1] [21/24 2402001020111] HTTP GET main page (KoshvaniStatic.aspx) END status=200 bytes=32533 elapsed=0.87s
+2026-12-06 21:19:20.546 INFO  [worker_1] [21/24 2402001020111] HTTP GET grant list (ExpGrant.aspx) START
+2026-12-06 21:19:20.996 INFO  [worker_1] [21/24 2402001020111] HTTP GET grant list (ExpGrant.aspx) END status=200 bytes=112813 elapsed=0.45s
+2026-12-06 21:19:21.257 INFO  [worker_1] [21/24 2402001020111] HTTP GET scheme list (Extra_plnDept.aspx) START
+2026-12-06 21:19:24.069 INFO  [worker_0] [18/24 2401008000203] HTTP GET scheme report (Extra_plnDept.aspx) END status=200 bytes=164691 elapsed=4.51s redirects=1 final=ExpTreas.aspx
+2026-12-06 21:19:24.570 INFO  [worker_0] [18/24 2401008000203] PARSE report table: columns=9 district_rows=3 fin_year=2026-2027 months={'prev_month': 'November', 'current_month': 'December'}
+2026-12-06 21:19:24.571 INFO  [worker_0] [18/24 2401008000203] VALIDATE ok status=ok rows=3
+2026-12-06 21:19:24.580 INFO  [worker_0] [18/24 2401008000203] FILE WRITE agri-011-2401008000203.json 1810 bytes 4 ms (status=ok, rows=3)
+2026-12-06 21:19:24.585 INFO  [worker_0] [18/24 2401008000203] STATUS UPDATE scheme=2401008000203 status=1 attempts=4 remark='Recovered in cool-down round 1' [crawler_status.json 4316 bytes, 4 ms]
+2026-12-06 21:19:24.586 INFO  [worker_0] [18/24 2401008000203] Attempt 1/3 succeeded in 21.39s
+2026-12-06 21:19:24.586 INFO  [worker_0] [18/24 2401008000203] SCHEME DONE status=1 attempts=4 elapsed=37.73s worker=worker_0
+2026-12-06 21:19:24.587 INFO  [worker_0] [22/24 4401001030300] SCHEME START [cool-down round 1/2] प्रयोगात्मक प्रक्षेत्र प्रदर्शन और बीज वर्द्धन प्रक्षेत्र (जिला योजना) (Grant 011) (worker=worker_0)
+2026-12-06 21:19:24.587 INFO  [worker_0] [22/24 4401001030300] Attempt 1/3 START
+2026-12-06 21:19:24.599 INFO  [MainThread] FILE WRITE index.json 14369 bytes 3 ms | overall=RUNNING successful=18 failed=6 unprocessed=0
+2026-12-06 21:19:24.611 INFO  [worker_0] [22/24 4401001030300] HTTP GET main page (KoshvaniStatic.aspx) START
+2026-12-06 21:19:25.818 INFO  [worker_0] [22/24 4401001030300] HTTP GET main page (KoshvaniStatic.aspx) END status=200 bytes=32533 elapsed=1.21s
+2026-12-06 21:19:25.888 INFO  [worker_0] [22/24 4401001030300] HTTP GET grant list (ExpGrant.aspx) START
+2026-12-06 21:19:26.483 INFO  [worker_0] [22/24 4401001030300] HTTP GET grant list (ExpGrant.aspx) END status=200 bytes=112813 elapsed=0.59s
+2026-12-06 21:19:26.730 INFO  [worker_0] [22/24 4401001030300] HTTP GET scheme list (Extra_plnDept.aspx) START
+2026-12-06 21:19:28.959 INFO  [worker_2] [19/24 2401008000400] HTTP GET scheme list (Extra_plnDept.aspx) END status=200 bytes=729430 elapsed=17.37s redirects=1 final=ExpHead.aspx
+2026-12-06 21:19:29.764 INFO  [worker_1] [21/24 2402001020111] HTTP GET scheme list (Extra_plnDept.aspx) END status=200 bytes=729430 elapsed=8.51s redirects=1 final=ExpHead.aspx
+2026-12-06 21:19:33.934 INFO  [worker_3] [20/24 2402001020109] HTTP GET scheme list (Extra_plnDept.aspx) END status=200 bytes=729430 elapsed=15.87s redirects=1 final=ExpHead.aspx
+2026-12-06 21:19:35.427 INFO  [worker_2] [19/24 2401008000400] HTTP GET scheme report (Extra_plnDept.aspx) START
+2026-12-06 21:19:37.121 INFO  [worker_0] [22/24 4401001030300] HTTP GET scheme list (Extra_plnDept.aspx) END status=200 bytes=729430 elapsed=10.39s redirects=1 final=ExpHead.aspx
+2026-12-06 21:19:38.785 INFO  [worker_2] [19/24 2401008000400] HTTP GET scheme report (Extra_plnDept.aspx) END status=200 bytes=110625 elapsed=3.34s redirects=1 final=ExpTreas.aspx
+2026-12-06 21:19:42.282 INFO  [worker_2] [19/24 2401008000400] PARSE report table: columns=9 district_rows=2 fin_year=2026-2027 months={'prev_month': 'November', 'current_month': 'December'}
+2026-12-06 21:19:42.302 INFO  [worker_2] [19/24 2401008000400] VALIDATE ok status=ok rows=2
+2026-12-06 21:19:42.477 INFO  [worker_2] [19/24 2401008000400] FILE WRITE agri-011-2401008000400.json 1668 bytes 79 ms (status=ok, rows=2)
+2026-12-06 21:19:42.573 INFO  [worker_2] [19/24 2401008000400] STATUS UPDATE scheme=2401008000400 status=1 attempts=4 remark='Recovered in cool-down round 1' [crawler_status.json 4041 bytes, 88 ms]
+2026-12-06 21:19:42.575 INFO  [worker_2] [19/24 2401008000400] Attempt 1/3 succeeded in 34.90s
+2026-12-06 21:19:42.598 INFO  [worker_2] [19/24 2401008000400] SCHEME DONE status=1 attempts=4 elapsed=35.58s worker=worker_2
+2026-12-06 21:19:42.599 INFO  [worker_2] [23/24 4401001030401] SCHEME START [cool-down round 1/2] खाद्यान्न/दलहन/तिलहन/बीज की लागत और प्रासंगिक व्यय (Grant 011) (worker=worker_2)
+2026-12-06 21:19:42.601 INFO  [worker_2] [23/24 4401001030401] Attempt 1/3 START
+2026-12-06 21:19:42.666 INFO  [worker_2] [23/24 4401001030401] HTTP GET main page (KoshvaniStatic.aspx) START
+2026-12-06 21:19:43.138 INFO  [MainThread] FILE WRITE index.json 14368 bytes 37 ms | overall=RUNNING successful=19 failed=5 unprocessed=0
+2026-12-06 21:19:43.794 INFO  [worker_1] [21/24 2402001020111] HTTP GET scheme report (Extra_plnDept.aspx) START
+2026-12-06 21:19:44.105 INFO  [worker_2] [23/24 4401001030401] HTTP GET main page (KoshvaniStatic.aspx) END status=200 bytes=32533 elapsed=1.42s
+2026-12-06 21:19:44.345 INFO  [worker_2] [23/24 4401001030401] HTTP GET grant list (ExpGrant.aspx) START
+2026-12-06 21:19:45.055 INFO  [worker_2] [23/24 4401001030401] HTTP GET grant list (ExpGrant.aspx) END status=200 bytes=112813 elapsed=0.69s
+2026-12-06 21:19:45.687 INFO  [worker_3] [20/24 2402001020109] HTTP GET scheme report (Extra_plnDept.aspx) START
+2026-12-06 21:19:46.700 INFO  [worker_2] [23/24 4401001030401] HTTP GET scheme list (Extra_plnDept.aspx) START
+2026-12-06 21:19:47.006 INFO  [worker_1] [21/24 2402001020111] HTTP GET scheme report (Extra_plnDept.aspx) END status=200 bytes=121713 elapsed=3.20s redirects=1 final=ExpTreas.aspx
+2026-12-06 21:19:48.221 INFO  [worker_1] [21/24 2402001020111] PARSE report table: columns=9 district_rows=2 fin_year=2026-2027 months={'prev_month': 'November', 'current_month': 'December'}
+2026-12-06 21:19:48.229 INFO  [worker_1] [21/24 2402001020111] VALIDATE ok status=ok rows=2
+2026-12-06 21:19:48.321 INFO  [worker_1] [21/24 2402001020111] FILE WRITE agri-011-2402001020111.json 1546 bytes 61 ms (status=ok, rows=2)
+2026-12-06 21:19:48.386 INFO  [worker_0] [22/24 4401001030300] HTTP GET scheme report (Extra_plnDept.aspx) START
+2026-12-06 21:19:48.392 INFO  [worker_1] [21/24 2402001020111] STATUS UPDATE scheme=2402001020111 status=1 attempts=4 remark='Recovered in cool-down round 1' [crawler_status.json 3766 bytes, 64 ms]
+2026-12-06 21:19:48.396 INFO  [worker_1] [21/24 2402001020111] Attempt 1/3 succeeded in 28.84s
+2026-12-06 21:19:48.398 INFO  [worker_1] [21/24 2402001020111] SCHEME DONE status=1 attempts=4 elapsed=28.91s worker=worker_1
+2026-12-06 21:19:48.400 INFO  [worker_1] [24/24 4401001030403] SCHEME START [cool-down round 1/2] कपास और बिनोले के बीजों की लागत(प्रासंगिक व्यय सहित) (Grant 011) (worker=worker_1)
+2026-12-06 21:19:48.404 INFO  [worker_1] [24/24 4401001030403] Attempt 1/3 START
+2026-12-06 21:19:48.437 INFO  [MainThread] FILE WRITE index.json 14367 bytes 7 ms | overall=RUNNING successful=20 failed=4 unprocessed=0
+2026-12-06 21:19:48.453 INFO  [worker_1] [24/24 4401001030403] HTTP GET main page (KoshvaniStatic.aspx) START
+2026-12-06 21:19:49.688 INFO  [worker_1] [24/24 4401001030403] HTTP GET main page (KoshvaniStatic.aspx) END status=200 bytes=32533 elapsed=1.23s
+2026-12-06 21:19:49.747 INFO  [worker_1] [24/24 4401001030403] HTTP GET grant list (ExpGrant.aspx) START
+2026-12-06 21:19:49.977 INFO  [worker_0] [22/24 4401001030300] HTTP GET scheme report (Extra_plnDept.aspx) END status=200 bytes=52127 elapsed=1.59s redirects=1 final=ExpTreas.aspx
+2026-12-06 21:19:50.105 INFO  [worker_0] [22/24 4401001030300] PARSE report table: columns=9 district_rows=1 fin_year=2026-2027 months={'prev_month': 'November', 'current_month': 'December'}
+2026-12-06 21:19:50.105 INFO  [worker_0] [22/24 4401001030300] VALIDATE ok status=ok rows=1
+2026-12-06 21:19:50.113 INFO  [worker_0] [22/24 4401001030300] FILE WRITE agri-011-4401001030300.json 1460 bytes 3 ms (status=ok, rows=1)
+2026-12-06 21:19:50.116 INFO  [worker_0] [22/24 4401001030300] STATUS UPDATE scheme=4401001030300 status=1 attempts=4 remark='Recovered in cool-down round 1' [crawler_status.json 3491 bytes, 2 ms]
+2026-12-06 21:19:50.117 INFO  [worker_0] [22/24 4401001030300] Attempt 1/3 succeeded in 25.53s
+2026-12-06 21:19:50.117 INFO  [worker_0] [22/24 4401001030300] SCHEME DONE status=1 attempts=4 elapsed=25.53s worker=worker_0
+2026-12-06 21:19:50.135 INFO  [MainThread] FILE WRITE index.json 14366 bytes 4 ms | overall=RUNNING successful=21 failed=3 unprocessed=0
+2026-12-06 21:19:50.489 INFO  [worker_3] [20/24 2402001020109] HTTP GET scheme report (Extra_plnDept.aspx) END status=200 bytes=104501 elapsed=4.79s redirects=1 final=ExpTreas.aspx
+2026-12-06 21:19:50.521 INFO  [worker_1] [24/24 4401001030403] HTTP GET grant list (ExpGrant.aspx) END status=200 bytes=112813 elapsed=0.77s
+2026-12-06 21:19:51.323 INFO  [worker_3] [20/24 2402001020109] PARSE report table: columns=9 district_rows=1 fin_year=2026-2027 months={'prev_month': 'November', 'current_month': 'December'}
+2026-12-06 21:19:51.330 INFO  [worker_3] [20/24 2402001020109] VALIDATE ok status=ok rows=1
+2026-12-06 21:19:51.407 INFO  [worker_3] [20/24 2402001020109] FILE WRITE agri-011-2402001020109.json 1354 bytes 51 ms (status=ok, rows=1)
+2026-12-06 21:19:51.428 INFO  [worker_1] [24/24 4401001030403] HTTP GET scheme list (Extra_plnDept.aspx) START
+2026-12-06 21:19:51.436 INFO  [worker_3] [20/24 2402001020109] STATUS UPDATE scheme=2402001020109 status=1 attempts=4 remark='Recovered in cool-down round 1' [crawler_status.json 3216 bytes, 22 ms]
+2026-12-06 21:19:51.437 INFO  [worker_3] [20/24 2402001020109] Attempt 1/3 succeeded in 37.85s
+2026-12-06 21:19:51.438 INFO  [worker_3] [20/24 2402001020109] SCHEME DONE status=1 attempts=4 elapsed=43.32s worker=worker_3
+2026-12-06 21:19:51.448 INFO  [MainThread] FILE WRITE index.json 14365 bytes 3 ms | overall=RUNNING successful=22 failed=2 unprocessed=0
+2026-12-06 21:19:54.603 INFO  [worker_2] [23/24 4401001030401] HTTP GET scheme list (Extra_plnDept.aspx) END status=200 bytes=729430 elapsed=7.90s redirects=1 final=ExpHead.aspx
+2026-12-06 21:19:57.687 INFO  [worker_2] [23/24 4401001030401] HTTP GET scheme report (Extra_plnDept.aspx) START
+2026-12-06 21:19:58.392 INFO  [worker_1] [24/24 4401001030403] HTTP GET scheme list (Extra_plnDept.aspx) END status=200 bytes=729430 elapsed=6.96s redirects=1 final=ExpHead.aspx
+2026-12-06 21:19:59.521 INFO  [worker_2] [23/24 4401001030401] HTTP GET scheme report (Extra_plnDept.aspx) END status=200 bytes=88112 elapsed=1.83s redirects=1 final=ExpTreas.aspx
+2026-12-06 21:20:00.490 INFO  [worker_2] [23/24 4401001030401] PARSE report table: columns=9 district_rows=1 fin_year=2026-2027 months={'prev_month': 'November', 'current_month': 'December'}
+2026-12-06 21:20:00.503 INFO  [worker_2] [23/24 4401001030401] VALIDATE ok status=ok rows=1
+2026-12-06 21:20:00.609 INFO  [worker_2] [23/24 4401001030401] FILE WRITE agri-011-4401001030401.json 1381 bytes 82 ms (status=ok, rows=1)
+2026-12-06 21:20:00.670 INFO  [worker_2] [23/24 4401001030401] STATUS UPDATE scheme=4401001030401 status=1 attempts=4 remark='Recovered in cool-down round 1' [crawler_status.json 2941 bytes, 55 ms]
+2026-12-06 21:20:00.676 INFO  [worker_2] [23/24 4401001030401] Attempt 1/3 succeeded in 18.08s
+2026-12-06 21:20:00.683 INFO  [worker_2] [23/24 4401001030401] SCHEME DONE status=1 attempts=4 elapsed=18.08s worker=worker_2
+2026-12-06 21:20:01.322 INFO  [worker_1] [24/24 4401001030403] HTTP GET scheme report (Extra_plnDept.aspx) START
+2026-12-06 21:20:01.327 INFO  [MainThread] FILE WRITE index.json 14364 bytes 68 ms | overall=RUNNING successful=23 failed=1 unprocessed=0
+2026-12-06 21:20:02.841 INFO  [worker_1] [24/24 4401001030403] HTTP GET scheme report (Extra_plnDept.aspx) END status=200 bytes=85011 elapsed=1.52s redirects=1 final=ExpTreas.aspx
+2026-12-06 21:20:03.033 INFO  [worker_1] [24/24 4401001030403] PARSE report table: columns=9 district_rows=1 fin_year=2026-2027 months={'prev_month': 'November', 'current_month': 'December'}
+2026-12-06 21:20:03.034 INFO  [worker_1] [24/24 4401001030403] VALIDATE ok status=ok rows=1
+2026-12-06 21:20:03.048 INFO  [worker_1] [24/24 4401001030403] FILE WRITE agri-011-4401001030403.json 1338 bytes 7 ms (status=ok, rows=1)
+2026-12-06 21:20:03.050 INFO  [worker_1] [24/24 4401001030403] STATUS UPDATE scheme=4401001030403 status=1 attempts=4 remark='Recovered in cool-down round 1' [crawler_status.json 2666 bytes, 2 ms]
+2026-12-06 21:20:03.051 INFO  [worker_1] [24/24 4401001030403] Attempt 1/3 succeeded in 14.65s
+2026-12-06 21:20:03.051 INFO  [worker_1] [24/24 4401001030403] SCHEME DONE status=1 attempts=4 elapsed=14.65s worker=worker_1
+2026-12-06 21:20:03.068 INFO  [MainThread] FILE WRITE index.json 14363 bytes 4 ms | overall=RUNNING successful=24 failed=0 unprocessed=0
+2026-12-06 21:20:03.073 INFO  [MainThread] STATUS FINAL overall=SUCCESS fatal=no [crawler_status.json 2689 bytes, 2 ms]
+2026-12-06 21:20:03.083 INFO  [MainThread] FILE WRITE index.json 14363 bytes 3 ms | overall=SUCCESS successful=24 failed=0 unprocessed=0
+2026-12-06 21:20:03.084 INFO  [MainThread] ==================================================
+2026-12-06 21:20:03.084 INFO  [MainThread] KOSHVANI CRAWLER SUMMARY
+2026-12-06 21:20:03.084 INFO  [MainThread] ==================================================
+2026-12-06 21:20:03.084 INFO  [MainThread] Execution ID: 20261206-200722-52b9eb
+2026-12-06 21:20:03.085 INFO  [MainThread] Total schemes: 24
+2026-12-06 21:20:03.085 INFO  [MainThread] Successful: 24
+2026-12-06 21:20:03.085 INFO  [MainThread] Failed: 0
+2026-12-06 21:20:03.085 INFO  [MainThread] Unprocessed: 0
+2026-12-06 21:20:03.085 INFO  [MainThread] Recovered by retry: 10
+2026-12-06 21:20:03.085 INFO  [MainThread] Fatal crawler error: No
+2026-12-06 21:20:03.085 INFO  [MainThread] Execution status: SUCCESS
+2026-12-06 21:20:03.086 INFO  [MainThread] Wall time: 719.4s | workers: 4 | max attempts per scheme: 3
+2026-12-06 21:20:03.086 INFO  [MainThread] Scheme time: min 14.7s | avg 46.8s | max 173.8s
+2026-12-06 21:20:03.086 INFO  [MainThread] Slowest schemes: 2401001130104 173.8s (attempts 3, worker_2), 2401001070300 77.6s (attempts 1, worker_1), 2401001030300 73.9s (attempts 1, worker_3)
+2026-12-06 21:20:03.087 INFO  [MainThread] Worker utilisation: 55% | worker_0: 9 schemes 406s, worker_1: 9 schemes 402s, worker_2: 8 schemes 381s, worker_3: 8 schemes 402s
+2026-12-06 21:20:03.087 INFO  [MainThread] HTTP requests: 129 (ok 99, failed 30) | downloaded 26361 KB
+2026-12-06 21:20:03.087 INFO  [MainThread] Request latency: avg 4.00s | p95 14.21s | max 66.69s
+2026-12-06 21:20:03.087 INFO  [MainThread] Attempt failures by kind: connection-error=29, timeout=1
+2026-12-06 21:20:03.088 INFO  [MainThread] Time spent waiting between retries: 379.0s (summed over workers)
+2026-12-06 21:20:03.088 INFO  [MainThread] Start stagger / bounce hold: 35 waits, 231.0s (summed over workers) | portal bounces seen: 0
+2026-12-06 21:20:03.088 WARNING [MainThread] DEVICE SUSPENDED: this run took 4357s of real time but only 719s of running time - the device was frozen for about 3637s in between (connections dropped on wake-up are counted above as timeouts / resets). On Termux, run_daily.sh holds a wake lock to prevent this.
+2026-12-06 21:20:03.088 INFO  [MainThread] ==================================================
+2026-12-06 21:20:03 INFO  [run_daily] SCRAPER END exit_code=0 elapsed=4358s
+
+2026-12-06 21:20:03 INFO  [run_daily] Koshvani scraper completed.
+
+2026-12-06 21:20:03 INFO  [run_daily] [4/6] Checking for data changes...
+2026-12-06 21:20:03 INFO  [run_daily] Data changes detected:
+ M docs/data/agri-011-2401000010500.json
+ M docs/data/agri-011-2401001020103.json
+ M docs/data/agri-011-2401001020129.json
+ M docs/data/agri-011-2401001030300.json
+ M docs/data/agri-011-2401001030500.json
+ M docs/data/agri-011-2401001030600.json
+ M docs/data/agri-011-2401001070300.json
+ M docs/data/agri-011-2401001070400.json
+ M docs/data/agri-011-2401001090103.json
+ M docs/data/agri-011-2401001090104.json
+ M docs/data/agri-011-2401001090105.json
+ M docs/data/agri-011-2401001090300.json
+ M docs/data/agri-011-2401001090700.json
+ M docs/data/agri-011-2401001090900.json
+ M docs/data/agri-011-2401001130104.json
+ M docs/data/agri-011-2401001140101.json
+ M docs/data/agri-011-2401001140300.json
+ M docs/data/agri-011-2401008000203.json
+ M docs/data/agri-011-2401008000400.json
+ M docs/data/agri-011-2402001020109.json
+ M docs/data/agri-011-2402001020111.json
+ M docs/data/agri-011-4401001030300.json
+ M docs/data/agri-011-4401001030401.json
+ M docs/data/agri-011-4401001030403.json
+ M docs/data/crawler_status.json
+ M docs/data/index.json
+
+2026-12-06 21:20:03 INFO  [run_daily] [5/6] Committing updated Koshvani data...
+2026-12-06 21:20:03 INFO  [run_daily] GIT add data: START
+2026-12-06 21:20:04 INFO  [run_daily] GIT add data: END exit_code=0 elapsed=1s
+2026-12-06 21:20:04 INFO  [run_daily] GIT commit data: START
+[main 1990d20] Update Koshvani data
+ 26 files changed, 74 insertions(+), 74 deletions(-)
+2026-12-06 21:20:04 INFO  [run_daily] GIT commit data: END exit_code=0 elapsed=0s
+2026-12-06 21:20:04 INFO  [run_daily] Commit successful: 1990d20 Update Koshvani data
+ 26 files changed, 74 insertions(+), 74 deletions(-)
+
+2026-12-06 21:20:04 INFO  [run_daily] Pushing to GitHub...
+2026-12-06 21:20:04 INFO  [run_daily] GIT push data: START
+To https://github.com/abhi24me/koshvani-dashboard.git
+   3c8a0fc..1990d20  main -> main
+2026-12-06 21:20:06 INFO  [run_daily] GIT push data: END exit_code=0 elapsed=2s
+
+2026-12-06 21:20:06 INFO  [run_daily] GitHub push successful: HEAD=1990d20 origin/main=1990d20
+
+2026-12-06 21:20:06 INFO  [run_daily] [6/6] Validating scheme results and sending the Gmail report...
+2026-12-06 21:20:11.093 INFO  [gmail_alert] Email notification sent successfully to 2 recipient(s).
+2026-12-06 21:20:11.128 INFO  [gmail_alert] Report e-mailed (success).
+2026-12-06 21:20:11 INFO  [run_daily] GMAIL report step finished (exit_code=0)
+
+2026-12-06 21:20:11 INFO  [run_daily] ========================================
+2026-12-06 21:20:11 INFO  [run_daily] KOSHVANI JOB COMPLETED
+2026-12-06 21:20:11 INFO  [run_daily] FINAL STATUS: SUCCESS
+2026-12-06 21:20:11 INFO  [run_daily] elapsed=4369s
+2026-12-06 21:20:11 INFO  [run_daily] ========================================
+2026-12-06 21:20:11 INFO  [run_daily] LOG PUBLISH: workflow_exit_code=0 - this log is now being committed and pushed (that outcome is on screen only)
