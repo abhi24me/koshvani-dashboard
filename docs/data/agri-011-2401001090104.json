@@ -5,7 +5,7 @@
   "scheme_code": "2401001090104",
   "district": "G.B.NAGAR",
   "fin_year": "2026-2027",
-  "generated_at": "2026-12-09T15:20:20+00:00",
+  "generated_at": "2026-12-15T14:42:03+00:00",
   "status": "ok",
   "message": null,
   "prev_month": "November",
@@ -39,11 +39,11 @@
         "27-सब्सिडी",
         "N",
         "V",
-        "6000000.00",
+        "8500000.00",
         "1433380.00",
         "0.00",
         "1433380.00",
-        "23.89"
+        "16.86"
       ]
     },
     {
@@ -61,10 +61,10 @@
     }
   ],
   "totals": {
-    "progressive_allotment": 6025000.0,
+    "progressive_allotment": 8525000.0,
     "expenditure_upto_prev_month": 1433380.0,
     "current_month_expenditure": 0.0,
     "total_expenditure_upto_month": 1433380.0,
-    "pct_expenditure_of_allotment": 23.79
+    "pct_expenditure_of_allotment": 16.81
   }
 }
